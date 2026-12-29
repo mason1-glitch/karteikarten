@@ -1,0 +1,1234 @@
+# BWL Zusammenfassung Kapitel 1–2: Einleitung und Grundlagen
+# Quelle: „BWL: Das Wichtigste aus Kapitel 1 bis 6“ (36 Seiten); Folienangaben (F.) = Vorlesungsskript WiSe 2026/27.
+# Bauen:  python3 werkzeuge/karten.py bauen bwl/quellen/kap1-2_zusammenfassung_karten.yaml
+# Prüfen: python3 werkzeuge/karten.py pruefen bwl/quellen/kap1-2_zusammenfassung_karten.yaml --skript <zusammenfassung.pdf> --urls
+fach: bwl
+csv: bwl/karten/kap1-2_zusammenfassung-grundlagen.csv
+matrix: bwl/quellen/kap1-2_zusammenfassung_abdeckung.md
+titel: 'BWL Zusammenfassung Kapitel 1–2: Einleitung und Grundlagen'
+folien_praefix: Zsf. S.
+fragen_titel: Selbsttest-Fragen (Seite 8)
+inhalte:
+- {id: faden, folie: 3, text: 'Roter Faden: Knappheit → Wirtschaften → Prinzip → Betrieb → Ziele'}
+- {id: i1.knappheit, folie: 3, text: 'Güter knapp, Bedürfnisse unbegrenzt → wirtschaften'}
+- {id: i1.def, folie: 3, text: Definition Wirtschaften (kurz)}
+- {id: i1.bausteine, folie: 3, text: Vier Bausteine der ausführlichen Definition}
+- {id: i1.mittel, folie: 3, text: 'Knapp im Unternehmen: Material, Kapazitäten, Personal, Finanzmittel'}
+- {id: i1.effizienz, folie: 3, text: 'Effizienz: Bedeutung und Formel'}
+- {id: i2.def, folie: 3, text: Definition Betrieb}
+- {id: i2.kennzeichen, folie: 3, text: Drei Kennzeichen des Betriebs mit Bedeutung}
+- {id: i2.bwl, folie: 3, text: 'BWL: beschreibend und entscheidungsorientiert'}
+- {id: i2.vwl, folie: 3, text: Abgrenzung VWL}
+- {id: i2.erfolg, folie: 3, text: Schlüssel zum Erfolg}
+- {id: i2.misserfolg, folie: 3, text: 'Schlüssel zum Misserfolg, Ausnahme Monopolist'}
+- {id: i2.insolvenz, folie: 3, text: Häufige Insolvenzursachen}
+- {id: i3.def, folie: 4, text: Ökonomisches Prinzip (= Wirtschaftlichkeitsprinzip)}
+- {id: i3.max, folie: 4, text: Maximumprinzip}
+- {id: i3.min, folie: 4, text: Minimumprinzip}
+- {id: i3.opt, folie: 4, text: Optimumprinzip}
+- {id: i3.falle, folie: 4, text: '„Minimaler Aufwand, maximaler Ertrag“ ist keine Ausprägung'}
+- {id: i4.def, folie: 4, text: Definition Markt}
+- {id: i4.beispiele, folie: 4, text: 'Wochenmarkt, Börse, Onlineplattform sind Märkte'}
+- {id: i4.akteure, folie: 4, text: 'Anbieter und Nachfrager, Abstimmung über den Preis'}
+- {id: i4.kurven, folie: 4, text: Verlauf von Angebot und Nachfrage}
+- {id: i4.gleichgewicht, folie: 4, text: Marktgleichgewicht}
+- {id: i4.ueberhang, folie: 4, text: Angebots- und Nachfrageüberhang mit Preiswirkung}
+- {id: i4.elastizitaet, folie: 4, text: Preiselastizität}
+- {id: i4.skizze, folie: 4, text: Marktdiagramm}
+- {id: i5.def, folie: 5, text: Transformationsprozess/Wertschöpfung}
+- {id: i5.faktoren, folie: 5, text: Vier Produktionsfaktoren mit Beispielen}
+- {id: i5.output, folie: 5, text: 'Output: Halb- und Fertigfabrikate, Sach- und Dienstleistungen'}
+- {id: i5.geld, folie: 5, text: 'Input verursacht Kosten, Output ist die Leistung'}
+- {id: i5.skizze, folie: 5, text: Schaubild Input – Transformation – Output}
+- {id: i6.maerkte, folie: 5, text: Drei Märkte um das Unternehmen}
+- {id: i6.gegen, folie: 5, text: Güter- und Geldstrom gegenläufig}
+- {id: i6.schritte, folie: 5, text: Fünf Schritte des Umsatzprozesses}
+- {id: i6.zahlungen, folie: 5, text: Ausgaben/Einnahmen vs. Aufwand/Ertrag}
+- {id: i6.bereiche, folie: 5, text: 'Güterstrom, Geldstrom, übergreifende Funktionen'}
+- {id: i6.skizze, folie: 5, text: Skizze güter- und finanzwirtschaftlicher Umsatzprozess}
+- {id: i7.def, folie: 6, text: Stakeholder}
+- {id: i7.shareholder, folie: 6, text: Shareholder = Eigentümer}
+- {id: i7.intern, folie: 6, text: Interne Stakeholder mit Interessen}
+- {id: i7.extern, folie: 6, text: Externe Stakeholder mit Interessen}
+- {id: i7.konflikt, folie: 6, text: Interessenkonflikte}
+- {id: i8.kriterien, folie: 6, text: 'Branche, Größe, Rechtsform mit Beispielen'}
+- {id: i8.weitere, folie: 6, text: 'Weitere Kriterien: Eigentümer, Gewinnorientierung, Produktionsfaktor'}
+- {id: i8.kmu, folie: 6, text: KMU-Grenzen der EU}
+- {id: i8.regel, folie: 6, text: 'Regel: Beschäftigte UND (Umsatz ODER Bilanzsumme)'}
+- {id: i8.kmubegriff, folie: 6, text: 'KMU = quantitative Abgrenzung, Förderprogramme'}
+- {id: i8.mittelstand, folie: 6, text: 'Mittelständisch = Struktur, auch große Firmen'}
+- {id: i9.personen, folie: 7, text: 'Personengesellschaften: Haftung, Mindestpersonen, kein Mindestkapital'}
+- {id: i9.kapital, folie: 7, text: 'Kapitalgesellschaften: Haftung, juristische Person, Mindestkapital'}
+- {id: i9.tabelle, folie: 7, text: 'Haftung, Leitung, Mindestkapital je Rechtsform'}
+- {id: i9.kg, folie: 7, text: Komplementär und Kommanditist}
+- {id: i9.finanzierung, folie: 7, text: Finanzierung wird leichter mit mehr Kapitalgebern}
+- {id: i9.wahl, folie: 7, text: Kriterien für die Wahl der Rechtsform}
+- {id: i10.formal, folie: 7, text: Formalziele}
+- {id: i10.sach, folie: 7, text: Sachziele}
+- {id: i10.beispiele, folie: 7, text: Sachziele je Funktionsbereich}
+- {id: i10.pyramide, folie: 7, text: Zusammenhang Formalziele → Sachziele → Tätigkeiten}
+- {id: i11.produktivitaet, folie: 8, text: Produktivität}
+- {id: i11.wirtschaftlichkeit, folie: 8, text: Wirtschaftlichkeit}
+- {id: i11.gewinn, folie: 8, text: Gewinn}
+- {id: i11.rentabilitaet, folie: 8, text: 'Rentabilität, Ø Kapital'}
+- {id: i11.vergleiche, folie: 8, text: Vergleiche machen Kennzahlen aussagekräftig}
+- {id: i11.prozentpunkte, folie: 8, text: Prozent oder Prozentpunkte}
+wiederholungsfragen:
+- {id: W01, folie: '27', frage: 'Was ist Wirtschaften?', braucht: [i1.def, i1.bausteine]}
+- {id: W02, folie: '19', frage: Nenne drei Kennzeichen von Betrieben., braucht: [i2.kennzeichen]}
+- {id: W03, folie: '28', frage: Erläutere das ökonomische Prinzip und seine drei Ausprägungen., braucht: [i3.def,
+    i3.max, i3.min, i3.opt]}
+- {id: W04, folie: 29–30, frage: 'Was ist ein Markt?', braucht: [i4.def, i4.akteure]}
+- {id: W05, folie: '31', frage: 'Wodurch wird der Marktpreis eines Produktes bestimmt?', braucht: [i4.gleichgewicht,
+    i4.kurven]}
+- {id: W06, folie: '33', frage: 'Was versteht man unter dem betrieblichen Transformationsprozess?', braucht: [i5.def,
+    i5.faktoren, i5.output]}
+- {id: W07, folie: '34', frage: Skizziere den güter- und finanzwirtschaftlichen Umsatzprozess., braucht: [i6.skizze,
+    i6.schritte, i6.maerkte]}
+- {id: W08, folie: 35–36, frage: 'Was sind Stakeholder? Nenne mindestens vier Beispiele.', braucht: [i7.def, i7.intern,
+    i7.extern]}
+- {id: W09, folie: '38', frage: 'Nenne drei Kriterien zur Einteilung von Unternehmen, je zwei Beispiele.', braucht: [
+    i8.kriterien]}
+- {id: W10, folie: 40–41, frage: 'Was versteht man unter kleinen und mittleren Unternehmen?', braucht: [i8.kmu,
+    i8.regel, i8.kmubegriff]}
+- {id: W11, folie: '42', frage: 'Wodurch sind mittelständische Unternehmen gekennzeichnet?', braucht: [i8.mittelstand]}
+- {id: W12, folie: 45–46, frage: 'Wie haften Personengesellschaften, wie Kapitalgesellschaften?', braucht: [i9.personen,
+    i9.kapital]}
+- {id: W13, folie: '47, 50', frage: 'Welche zwei Zielkategorien gibt es? Beschreibe sie und nenne Beispiele.', braucht: [
+    i10.formal, i10.sach, i10.beispiele]}
+karten:
+- typ: aufzaehlung
+  folien: [3]
+  quelle: Überblick
+  deckt: [faden]
+  frage: |-
+    Kapitel 1–2 in fünf Stationen: Wie führt der rote Faden von der **Knappheit** bis zu den **Zielen**?
+  antwort: |-
+    1. **Knappheit:** Die Güter reichen nie für alle Bedürfnisse.
+    2. **Wirtschaften:** Über knappe Mittel muss man gezielt entscheiden.
+    3. **Prinzip:** Maßstab ist das Verhältnis von Output zu Input.
+    4. **Betrieb:** Er macht aus Input Output und verkauft ihn am Markt.
+    5. **Ziele:** Kennzahlen zeigen, ob sich das Ganze lohnt.
+- typ: fakt
+  folien: [3]
+  quelle: Kernidee 1 · Skript F. 7, 27
+  deckt: [i1.knappheit]
+  frage: |-
+    Warum muss man überhaupt **wirtschaften**?
+  antwort: |-
+    Güter sind **knapp**, Bedürfnisse **unbegrenzt**. Die Güter reichen nie für alle Bedürfnisse, also muss man gezielt entscheiden.
+- typ: definition
+  folien: [3]
+  quelle: Kernidee 1 · Skript F. 27 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i1.def]
+  w: W01
+  frage: |-
+    Was ist **Wirtschaften**? (Kurzdefinition, Wortlaut)
+  antwort: |-
+    Wirtschaften bedeutet, „anhand von Zielen Entscheidungen über knappe Ressourcen zu treffen“.
+- typ: aufzaehlung
+  folien: [3]
+  quelle: Kernidee 1 · Skript F. 27 · Wiederholungsfrage der Vorlesung
+  deckt: [i1.bausteine]
+  w: W01
+  frage: |-
+    Ausführliche Definition von **Wirtschaften**: Beantworte die vier Fragen Wer? Wie? Was? Wozu?
+  antwort: |-
+    - **Wer?** Wirtschaftseinheiten
+    - **Wie?** gezielt und wirtschaftlich
+    - **Was?** Einsatz knapper Mittel
+    - **Wozu?** Bedürfnisbefriedigung
+- typ: luecke
+  folien: [3]
+  quelle: Kernidee 1 · Skript F. 27
+  deckt: [i1.bausteine]
+  frage: |-
+    Wirtschaften ist der von **?** gezielt und wirtschaftlich durchgeführte Einsatz **?** Mittel zum Zweck der **?**.
+  antwort: |-
+    Wirtschaftseinheiten · knapper · Bedürfnisbefriedigung
+- typ: aufzaehlung
+  folien: [3]
+  quelle: Kernidee 1 · Skript F. 8
+  deckt: [i1.mittel]
+  frage: |-
+    Welche vier Mittel sind im **Unternehmen** vor allem knapp?
+  antwort: |-
+    - Material
+    - Kapazitäten
+    - Personal
+    - Finanzmittel
+- typ: formel
+  folien: [3]
+  quelle: Kernidee 1 · Skript F. 7
+  stern: true
+  deckt: [i1.effizienz]
+  frage: |-
+    **Effizienz**: Wie lautet die Formel?
+  antwort: |-
+    **Effizienz = Erfolg / Aufwand**
+- typ: fakt
+  folien: [3]
+  quelle: Kernidee 1 · Skript F. 7
+  deckt: [i1.effizienz]
+  frage: |-
+    Was fordert **Effizienz** in Worten?
+  antwort: |-
+    Mit **begrenztem Aufwand** den **größtmöglichen Erfolg** erreichen.
+- typ: definition
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 19
+  stern: true
+  deckt: [i2.def]
+  frage: |-
+    Was ist ein **Betrieb**?
+  antwort: |-
+    Eine Wirtschaftseinheit, in der „zur Deckung fremder Bedarfe Güter produziert und abgesetzt werden“.
+
+    *Merke: **fremde** Bedarfe. Wer nur für sich selbst produziert, ist kein Betrieb.*
+- typ: aufzaehlung
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 19 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i2.kennzeichen]
+  w: W02
+  frage: |-
+    Nenne die drei **Kennzeichen von Betrieben**.
+  antwort: |-
+    1. Kombination von Produktionsfaktoren
+    2. Wirtschaftlichkeitsprinzip
+    3. Finanzielles Gleichgewicht (Liquidität)
+- typ: fakt
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 19
+  deckt: [i2.kennzeichen]
+  frage: |-
+    Kennzeichen von Betrieben: Was bedeutet **finanzielles Gleichgewicht (Liquidität)**?
+  antwort: |-
+    Fällige Rechnungen können **jederzeit bezahlt** werden.
+- typ: fakt
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 19
+  deckt: [i2.kennzeichen]
+  frage: |-
+    Kennzeichen von Betrieben: Was wird bei der **Kombination von Produktionsfaktoren** kombiniert?
+  antwort: |-
+    Arbeit, Maschinen, Material und Informationen wirken zusammen.
+- typ: rueckwaerts
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 19
+  deckt: [i2.kennzeichen]
+  frage: |-
+    Welches Kennzeichen von Betrieben ist gemeint: Output und Input stehen im **bestmöglichen Verhältnis**?
+  antwort: |-
+    Das **Wirtschaftlichkeitsprinzip**.
+- typ: verwechslung
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 18
+  stern: true
+  deckt: [i2.bwl]
+  frage: |-
+    Die BWL ist **beschreibend** und **entscheidungsorientiert**. Was steckt jeweils dahinter?
+  antwort: |-
+    - **beschreibend:** untersucht Strukturen und Prozesse einzelner Betriebe
+    - **entscheidungsorientiert:** leitet aus den erkannten Regeln Empfehlungen für wirtschaftliches Handeln ab
+- typ: verwechslung
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 18
+  deckt: [i2.vwl]
+  frage: |-
+    **BWL** oder **VWL**: Was betrachten die beiden Fächer jeweils?
+  antwort: |-
+    - **BWL:** einzelne Betriebe
+    - **VWL:** die Wirtschaft als Ganzes
+- typ: fakt
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 20
+  deckt: [i2.erfolg]
+  frage: |-
+    Was ist der **Schlüssel zum Erfolg** eines Unternehmens?
+  antwort: |-
+    **Kundenwünsche erfüllen und damit Geld verdienen.**
+
+    Dazu braucht es ein Angebot, das besser oder günstiger ist als das der Konkurrenz, beherrschte Kosten und gesicherte Liquidität.
+- typ: fakt
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 21
+  deckt: [i2.misserfolg]
+  frage: |-
+    Was führt garantiert in die Pleite, und wer übersteht es trotzdem?
+  antwort: |-
+    **Kundenwünsche ignorieren.** Das übersteht nur ein **Monopolist**, weil seine Kunden nicht ausweichen können.
+- typ: aufzaehlung
+  folien: [3]
+  quelle: Kernidee 2 · Skript F. 21 (nur als Frage)
+  deckt: [i2.insolvenz]
+  frage: |-
+    Nenne vier häufige **Insolvenzursachen**.
+  antwort: |-
+    - fehlendes Controlling
+    - Finanzierungslücken
+    - schlechtes Forderungsmanagement
+    - autoritäre Führung
+- typ: definition
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28
+  stern: true
+  deckt: [i3.def]
+  frage: |-
+    Was verlangt das **ökonomische Prinzip**? (Wortlaut)
+  antwort: |-
+    Es verlangt, „das Verhältnis aus Produktionsergebnis (Output, Ertrag) und Produktionseinsatz (Input, Aufwand) zu optimieren“.
+- typ: rueckwaerts
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28
+  deckt: [i3.def]
+  frage: |-
+    Unter welchem **zweiten Namen** ist das ökonomische Prinzip bekannt?
+  antwort: |-
+    **Wirtschaftlichkeitsprinzip**
+- typ: klausurfrage
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i3.def, i3.max, i3.min, i3.opt]
+  w: W03
+  frage: |-
+    Erläutere das **ökonomische Prinzip** und seine drei Ausprägungen.
+  antwort: |-
+    Das Verhältnis aus Output (Ertrag) und Input (Aufwand) soll optimiert werden.
+
+    - **Maximumprinzip:** Input gegeben, Output maximieren
+    - **Minimumprinzip:** Output gegeben, Input minimieren
+    - **Optimumprinzip:** beides offen, Ertrag − Aufwand maximieren
+
+    {{bild:kap2_zf-oekonomisches-prinzip|Drei Ausprägungen des ökonomischen Prinzips}}
+- typ: maske
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28
+  deckt: [i3.max]
+  frage: |-
+    Welche Ausprägung des ökonomischen Prinzips zeigt das Bild?
+
+    {{bild:kap2_zf-prinzip-a|Säulen Input und Output, Input fest}}
+  antwort: |-
+    **Maximumprinzip:** Der Input ist gegeben, der Output wird maximiert.
+- typ: maske
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28
+  deckt: [i3.min]
+  frage: |-
+    Welche Ausprägung des ökonomischen Prinzips zeigt das Bild?
+
+    {{bild:kap2_zf-prinzip-b|Säulen Input und Output, Output fest}}
+  antwort: |-
+    **Minimumprinzip:** Der Output ist gegeben, der Input wird minimiert.
+- typ: maske
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28
+  deckt: [i3.opt]
+  frage: |-
+    Welche Ausprägung des ökonomischen Prinzips zeigt das Bild?
+
+    {{bild:kap2_zf-prinzip-c|Säulen Input und Output, beide beweglich}}
+  antwort: |-
+    **Optimumprinzip:** Beides ist offen, die Differenz Ertrag − Aufwand (Gewinn) wird maximiert.
+- typ: anwendung
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28
+  deckt: [i3.max]
+  frage: |-
+    Ein Werk hat **8.000 Montagestunden** und soll damit möglichst viele Motoren bauen. Welches Prinzip?
+  antwort: |-
+    **Maximumprinzip:** Die Stunden (Input) stehen fest.
+- typ: anwendung
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28
+  deckt: [i3.min]
+  frage: |-
+    Ein Werk soll **12.000 Motoren** mit möglichst wenigen Stunden bauen. Welches Prinzip?
+  antwort: |-
+    **Minimumprinzip:** Die Stückzahl (Output) steht fest.
+- typ: anwendung
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28
+  deckt: [i3.opt]
+  frage: |-
+    Ein Werk wählt **Stückzahl und Personal** so, dass der Gewinn am größten ist. Welches Prinzip?
+  antwort: |-
+    **Optimumprinzip:** Weder Input noch Output stehen fest.
+- typ: falle
+  folien: [4]
+  quelle: Kernidee 3 · Skript F. 28
+  deckt: [i3.falle]
+  frage: |-
+    Warum ist „mit minimalem Aufwand maximalen Ertrag erzielen“ **keine** Ausprägung des ökonomischen Prinzips?
+  antwort: |-
+    Es muss entweder **eine Größe feststehen** (Maximum-, Minimumprinzip) oder das **Verhältnis beider** optimiert werden (Optimumprinzip). Beides zugleich ans Extrem zu treiben, geht nicht.
+- typ: definition
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 29–30 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i4.def]
+  w: W04
+  frage: |-
+    Was ist ein **Markt**? (Wortlaut)
+  antwort: |-
+    „der abstrakte Ort des Tausches, an dem Angebot und Nachfrage zusammentreffen“
+- typ: anwendung
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 29
+  deckt: [i4.beispiele]
+  frage: |-
+    Wochenmarkt, Börse, Onlineplattform: Was davon ist ein **Markt**, und warum?
+  antwort: |-
+    **Alle drei.** Der Markt ist ein *abstrakter* Ort des Tausches, ein Gebäude oder Platz ist nicht nötig.
+- typ: verwechslung
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 30
+  deckt: [i4.akteure]
+  frage: |-
+    Wer sind auf dem Markt die **Anbieter**, wer die **Nachfrager**, und worüber stimmen sie sich ab?
+  antwort: |-
+    - **Anbieter:** Unternehmen
+    - **Nachfrager:** Konsumenten *und andere Unternehmen*
+    - Abgestimmt wird über den **Preis**.
+- typ: klausurfrage
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 31 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i4.gleichgewicht, i4.kurven]
+  w: W05
+  frage: |-
+    Wodurch wird der **Marktpreis** eines Produktes bestimmt?
+  antwort: |-
+    Durch **Angebot und Nachfrage**. Der Preis pendelt sich im **Marktgleichgewicht** ein, dem Schnittpunkt von Angebots- und Nachfragefunktion.
+- typ: fakt
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 31
+  deckt: [i4.kurven]
+  frage: |-
+    Wie verlaufen **Nachfrage-** und **Angebotskurve** im Preis-Mengen-Diagramm, und warum?
+  antwort: |-
+    - **Nachfrage fällt:** Je billiger, desto mehr wird gekauft.
+    - **Angebot steigt:** Je teurer, desto mehr wird angeboten.
+- typ: maske
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 31
+  stern: true
+  deckt: [i4.gleichgewicht, i4.kurven, i4.skizze]
+  frage: |-
+    Marktdiagramm: Benenne **A**, **B** und **C**.
+
+    {{bild:kap2_zf-markt-ohne-kurven|Marktdiagramm mit verdeckten Namen}}
+  antwort: |-
+    - **A** Angebot
+    - **B** Nachfrage
+    - **C** Marktgleichgewicht
+- typ: maske
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 31
+  deckt: [i4.ueberhang, i4.skizze]
+  frage: |-
+    Marktdiagramm: Was entsteht bei **A** (Preis zu hoch) und **B** (Preis zu niedrig)?
+
+    {{bild:kap2_zf-markt-ohne-ueberhang|Marktdiagramm mit verdeckten Überhängen}}
+  antwort: |-
+    - **A** Angebotsüberhang
+    - **B** Nachfrageüberhang
+
+    {{bild:kap2_zf-markt|Marktdiagramm vollständig}}
+- typ: anwendung
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 31
+  deckt: [i4.ueberhang]
+  frage: |-
+    Der Preis liegt **über** dem Gleichgewichtspreis. Was entsteht, und wohin bewegt sich der Preis?
+  antwort: |-
+    Ein **Angebotsüberhang** (mehr angeboten als nachgefragt). Der Preis **sinkt**.
+- typ: anwendung
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 31
+  deckt: [i4.ueberhang]
+  frage: |-
+    Der Preis liegt **unter** dem Gleichgewichtspreis. Was entsteht, und wohin bewegt sich der Preis?
+  antwort: |-
+    Ein **Nachfrageüberhang** (mehr nachgefragt als angeboten). Der Preis **steigt**.
+- typ: definition
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 31
+  deckt: [i4.elastizitaet]
+  frage: |-
+    Was misst die **Preiselastizität**?
+  antwort: |-
+    Wie stark die **Nachfrage auf Preisänderungen** reagiert.
+- typ: skizze
+  folien: [4]
+  quelle: Kernidee 4 · Skript F. 31
+  deckt: [i4.skizze]
+  frage: |-
+    Zeichne das **Marktdiagramm**: Achsen, beide Kurven, Gleichgewicht, Gleichgewichtsmenge, beide Überhänge.
+  antwort: |-
+    {{bild:kap2_zf-markt|Marktdiagramm vollständig}}
+- typ: definition
+  folien: [5]
+  quelle: Kernidee 5 · Skript F. 33
+  stern: true
+  deckt: [i5.def]
+  frage: |-
+    Was passiert beim betrieblichen **Transformationsprozess**? (Wortlaut)
+  antwort: |-
+    „Der Betrieb wandelt einen Input (Produktionsfaktoren) in einen Output (Güter) um.“
+
+    Anderer Name: **Wertschöpfung**
+- typ: klausurfrage
+  folien: [5]
+  quelle: Kernidee 5 · Skript F. 33 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i5.def, i5.faktoren, i5.output, i5.geld, i5.skizze]
+  w: W06
+  frage: |-
+    Was versteht man unter dem betrieblichen **Transformationsprozess**? Erkläre ihn mit Schaubild.
+  antwort: |-
+    Der Betrieb wandelt einen Input (Produktionsfaktoren) in einen Output (Güter) um. Der Input verursacht **Kosten**, der Output ist die **Leistung**.
+
+    {{bild:kap2_zf-transformation|Input, Transformation, Output}}
+- typ: maske
+  folien: [5]
+  quelle: Kernidee 5 · Skript F. 33
+  deckt: [i5.faktoren, i5.skizze]
+  frage: |-
+    Welche vier **Produktionsfaktoren** sind verdeckt? Die Beispiele rechts helfen.
+
+    {{bild:kap2_zf-transformation-ohne-faktoren|Transformationsprozess, Faktoren verdeckt}}
+  antwort: |-
+    1. Arbeitsleistungen
+    2. Potenzialfaktoren
+    3. Repetierfaktoren
+    4. Informationen
+- typ: verwechslung
+  folien: [5]
+  quelle: Kernidee 5 · Skript F. 33
+  deckt: [i5.faktoren]
+  frage: |-
+    **Potenzialfaktor** oder **Repetierfaktor**: Worin liegt der Unterschied? Je ein Beispiel.
+  antwort: |-
+    - **Potenzialfaktor:** wird *genutzt*, z. B. Maschinen
+    - **Repetierfaktor:** wird *verbraucht*, z. B. Material
+
+    *Eselsbrücke: Repetierfaktoren müssen wiederholt (repetiert) beschafft werden.*
+- typ: anwendung
+  folien: [5]
+  quelle: Kernidee 5 · Skript F. 33
+  deckt: [i5.faktoren]
+  frage: |-
+    Ordne den Produktionsfaktoren zu: **Montage · Fräsmaschine · Stahlblech · Zeichnung**
+  antwort: |-
+    - Montage → Arbeitsleistung
+    - Fräsmaschine → Potenzialfaktor
+    - Stahlblech → Repetierfaktor
+    - Zeichnung → Information
+- typ: fakt
+  folien: [5]
+  quelle: Kernidee 5 · Skript F. 33
+  deckt: [i5.output]
+  frage: |-
+    Woraus besteht der **Output** des Transformationsprozesses?
+  antwort: |-
+    Aus **Gütern**: Halb- und Fertigfabrikate sowie Sach- und Dienstleistungen.
+- typ: maske
+  folien: [5]
+  quelle: Kernidee 5 · Skript F. 33
+  deckt: [i5.geld, i5.skizze]
+  frage: |-
+    Transformationsprozess in Geld betrachtet: Was steht bei **A** (Input) und **B** (Output)?
+
+    {{bild:kap2_zf-transformation-ohne-geld|Transformationsprozess, Geldgrößen verdeckt}}
+  antwort: |-
+    - **A** Kosten
+    - **B** Leistung
+- typ: skizze
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i6.skizze, i6.schritte, i6.maerkte, i6.gegen]
+  w: W07
+  frage: |-
+    Skizziere den **güter- und finanzwirtschaftlichen Umsatzprozess** mit drei Märkten, zwei Prozessen und den Schritten 1–5.
+  antwort: |-
+    {{bild:kap2_zf-umsatzprozess|Güter- und finanzwirtschaftlicher Umsatzprozess}}
+
+    1 Beschaffung finanzieller Mittel · 2 Beschaffung von Produktionsfaktoren · 3 Kombination der Produktionsfaktoren · 4 Absatz der erstellten Güter · 5 Rückzahlung der finanziellen Mittel
+- typ: maske
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34
+  deckt: [i6.maerkte, i6.skizze]
+  frage: |-
+    Umsatzprozess: Welche drei **Märkte** stehen bei A, B und C?
+
+    {{bild:kap2_zf-umsatzprozess-ohne-maerkte|Umsatzprozess, Märkte verdeckt}}
+  antwort: |-
+    - **A** Beschaffungsmarkt
+    - **B** Absatzmarkt
+    - **C** Kredit- und Kapitalmarkt
+- typ: maske
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34
+  deckt: [i6.skizze, i6.gegen]
+  frage: |-
+    Umsatzprozess: Wie heißen die beiden **Prozesse** A und B im Unternehmen?
+
+    {{bild:kap2_zf-umsatzprozess-ohne-prozesse|Umsatzprozess, Prozessnamen verdeckt}}
+  antwort: |-
+    - **A** Realgüterwirtschaftlicher Prozess
+    - **B** Finanzwirtschaftlicher Prozess
+- typ: maske
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34
+  deckt: [i6.zahlungen, i6.skizze]
+  frage: |-
+    Umsatzprozess: Welche **Zahlungen** fließen bei A (an den Beschaffungsmarkt) und B (vom Absatzmarkt)?
+
+    {{bild:kap2_zf-umsatzprozess-ohne-zahlungen|Umsatzprozess, Zahlungen verdeckt}}
+  antwort: |-
+    - **A** Ausgaben
+    - **B** Einnahmen
+- typ: maske
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34
+  deckt: [i6.skizze]
+  frage: |-
+    Umsatzprozess: Was gehört in die Felder **A bis D**?
+
+    {{bild:kap2_zf-umsatzprozess-ohne-inhalt|Umsatzprozess, Felder verdeckt}}
+  antwort: |-
+    - **A** Arbeitsleistungen, Potenzialfaktoren, Repetierfaktoren, Informationen
+    - **B** Transformationsprozess der Produktion
+    - **C** Halb- und Fertigfabrikate
+    - **D** Finanzielle Mittel
+- typ: aufzaehlung
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34
+  stern: true
+  deckt: [i6.schritte]
+  frage: |-
+    Nenne die **fünf Schritte** des Umsatzprozesses in der richtigen Reihenfolge.
+  antwort: |-
+    1. Beschaffung finanzieller Mittel
+    2. Beschaffung von Produktionsfaktoren
+    3. Kombination der Produktionsfaktoren
+    4. Absatz der erstellten Güter
+    5. Rückzahlung der finanziellen Mittel
+- typ: luecke
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34
+  deckt: [i6.schritte]
+  frage: |-
+    Umsatzprozess: 1 Beschaffung finanzieller Mittel → 2 **?** → 3 Kombination der Produktionsfaktoren → 4 **?** → 5 Rückzahlung der finanziellen Mittel
+  antwort: |-
+    2 Beschaffung von Produktionsfaktoren · 4 Absatz der erstellten Güter
+- typ: anwendung
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34
+  deckt: [i6.schritte]
+  frage: |-
+    Ein Maschinenbauer **tilgt seinen Bankkredit**. Welcher Schritt des Umsatzprozesses ist das, und an welchem Markt?
+  antwort: |-
+    **Schritt 5:** Rückzahlung der finanziellen Mittel, am **Kredit- und Kapitalmarkt**.
+- typ: fakt
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34
+  deckt: [i6.gegen]
+  frage: |-
+    In welchem Verhältnis stehen **Güterstrom** und **Geldstrom** im Umsatzprozess?
+  antwort: |-
+    Sie laufen **gegenläufig**: Güter fließen zum Kunden, Geld fließt zurück.
+- typ: verwechslung
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 34
+  deckt: [i6.zahlungen]
+  frage: |-
+    **Ausgaben/Einnahmen** oder **Aufwand/Ertrag**: Was messen die Begriffspaare im Umsatzprozess?
+  antwort: |-
+    - **Ausgaben und Einnahmen:** Zahlungen an die Märkte und von den Märkten
+    - **Aufwand/Kosten und Ertrag/Leistung:** Werte, die im Unternehmen verbraucht werden und entstehen
+- typ: aufzaehlung
+  folien: [5]
+  quelle: Kernidee 6 · Skript F. 11
+  deckt: [i6.bereiche]
+  frage: |-
+    Welche Unternehmensbereiche gehören zum **Güterstrom**, welche zum **Geldstrom**, welche stehen **über beiden**?
+  antwort: |-
+    - **Güterstrom:** Materialwirtschaft, Produktion, Marketing
+    - **Geldstrom:** Rechnungswesen, Investition, Finanzierung
+    - **Über beiden:** Personal, Management, Organisation
+- typ: definition
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 35
+  stern: true
+  deckt: [i7.def]
+  frage: |-
+    Was sind **Stakeholder**? (Wortlaut)
+  antwort: |-
+    „Anspruchsgruppen, die mehr oder weniger berechtigte Ansprüche an das Unternehmen herantragen oder ein Interesse an ihm haben“
+- typ: klausurfrage
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 35–36 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i7.def, i7.intern, i7.extern]
+  w: W08
+  frage: |-
+    Was sind **Stakeholder**? Nenne mindestens vier Beispiele.
+  antwort: |-
+    Anspruchsgruppen mit mehr oder weniger berechtigten Ansprüchen an das Unternehmen oder einem Interesse an ihm.
+
+    - **intern:** Eigentümer, Management, Mitarbeiter, Aufsichtsrat, Betriebsrat
+    - **extern:** Fremdkapitalgeber, Lieferanten, Kunden, Konkurrenten, Staat/Gesellschaft
+- typ: verwechslung
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 36
+  deckt: [i7.shareholder]
+  frage: |-
+    **Stakeholder** oder **Shareholder**: Worin liegt der Unterschied?
+  antwort: |-
+    - **Stakeholder:** alle Anspruchsgruppen
+    - **Shareholder** (Aktionäre): nur eine davon, die **Eigentümer**
+- typ: aufzaehlung
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 36
+  deckt: [i7.intern]
+  frage: |-
+    Nenne die fünf **internen** Stakeholder.
+  antwort: |-
+    Eigentümer · Management · Mitarbeiter · Aufsichtsrat · Betriebsrat
+- typ: aufzaehlung
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 36
+  deckt: [i7.extern]
+  frage: |-
+    Nenne die fünf **externen** Stakeholder.
+  antwort: |-
+    Fremdkapitalgeber · Lieferanten · Kunden · Konkurrenten · Staat und Gesellschaft
+- typ: fakt
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 36
+  deckt: [i7.intern]
+  frage: |-
+    Was wollen **Eigentümer**, **Management** und **Mitarbeiter** vor allem vom Unternehmen?
+  antwort: |-
+    - **Eigentümer:** Gewinn, Wertsteigerung
+    - **Management:** Einkommen, Macht, Prestige
+    - **Mitarbeiter:** Einkommen, Sicherheit
+- typ: verwechslung
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 36
+  deckt: [i7.intern]
+  frage: |-
+    **Aufsichtsrat** oder **Betriebsrat**: Was wollen sie jeweils vor allem?
+  antwort: |-
+    - **Aufsichtsrat:** Kontrolle, Information
+    - **Betriebsrat:** Mitbestimmung, Kontrolle
+- typ: fakt
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 36
+  deckt: [i7.extern]
+  frage: |-
+    Was wollen **Fremdkapitalgeber**, **Lieferanten** und **Kunden** vor allem?
+  antwort: |-
+    - **Fremdkapitalgeber:** Sicherheit, gute Verzinsung
+    - **Lieferanten:** Zahlungsfähigkeit, Stabilität
+    - **Kunden:** gute Qualität, Service
+- typ: fakt
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 36
+  deckt: [i7.extern]
+  frage: |-
+    Was wollen **Konkurrenten** sowie **Staat und Gesellschaft** vor allem?
+  antwort: |-
+    - **Konkurrenten:** Fairness, Kooperation
+    - **Staat, Gesellschaft:** Steuern, Arbeitsplätze
+- typ: fakt
+  folien: [6]
+  quelle: Kernidee 7 · Skript F. 36
+  deckt: [i7.konflikt]
+  frage: |-
+    Nenne ein Beispiel für einen **Interessenkonflikt** zwischen Stakeholdern.
+  antwort: |-
+    Kunden wollen **niedrige Preise**, Eigentümer **hohen Gewinn**.
+- typ: aufzaehlung
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 38 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i8.kriterien]
+  w: W09
+  frage: |-
+    Nenne drei **Kriterien zur Einteilung von Unternehmen** mit je zwei Beispielen.
+  antwort: |-
+    - **Branche:** Industrie, Handel, Verkehr, Banken
+    - **Größe:** kleine, mittlere, große Unternehmen
+    - **Rechtsform:** GbR, OHG, KG, GmbH, AG, SE, eG
+- typ: aufzaehlung
+  folien: [6]
+  quelle: Kernidee 8 · nicht im Skript
+  deckt: [i8.weitere]
+  frage: |-
+    Neben Branche, Größe und Rechtsform: Welche drei **weiteren Kriterien** ordnen Unternehmen?
+  antwort: |-
+    - **Eigentümer:** privat, öffentlich
+    - **Gewinnorientierung:** gewinnorientiert, gemeinnützig
+    - **wichtigster Produktionsfaktor:** arbeits-, anlagen-, materialintensiv
+- typ: fakt
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 41
+  stern: true
+  deckt: [i8.kmu]
+  frage: |-
+    EU-Grenzen für **Kleinstunternehmen**: Beschäftigte, Umsatz, Bilanzsumme?
+  antwort: |-
+    **unter 10** Beschäftigte **und** (Umsatz bis **2 Mio. €** *oder* Bilanzsumme bis **2 Mio. €**)
+- typ: fakt
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 41
+  stern: true
+  deckt: [i8.kmu]
+  frage: |-
+    EU-Grenzen für **kleine Unternehmen**: Beschäftigte, Umsatz, Bilanzsumme?
+  antwort: |-
+    **10 bis 49** Beschäftigte **und** (Umsatz bis **10 Mio. €** *oder* Bilanzsumme bis **10 Mio. €**)
+- typ: fakt
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 41
+  stern: true
+  deckt: [i8.kmu]
+  frage: |-
+    EU-Grenzen für **mittlere Unternehmen**: Beschäftigte, Umsatz, Bilanzsumme?
+  antwort: |-
+    **50 bis 249** Beschäftigte **und** (Umsatz bis **50 Mio. €** *oder* Bilanzsumme bis **43 Mio. €**)
+
+    *Achtung: Nur hier unterscheiden sich die beiden Geldgrenzen.*
+- typ: klausurfrage
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 40–41 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i8.kmu, i8.regel, i8.kmubegriff]
+  w: W10
+  frage: |-
+    Was versteht man unter **kleinen und mittleren Unternehmen (KMU)**? Nenne alle Grenzen.
+  antwort: |-
+    Quantitative EU-Abgrenzung nach Beschäftigten, Umsatz und Bilanzsumme:
+
+    | | Beschäftigte | Umsatz | Bilanzsumme |
+    |---|---|---|---|
+    | Kleinst | unter 10 | bis 2 Mio. € | bis 2 Mio. € |
+    | Klein | 10 bis 49 | bis 10 Mio. € | bis 10 Mio. € |
+    | Mittel | 50 bis 249 | bis 50 Mio. € | bis 43 Mio. € |
+
+    Die Beschäftigten müssen passen, von den Geldgrenzen genügt **eine**.
+- typ: fakt
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 41
+  deckt: [i8.regel]
+  frage: |-
+    KMU-Abgrenzung: Welche der drei Grenzen (Beschäftigte, Umsatz, Bilanzsumme) **muss** immer eingehalten sein?
+  antwort: |-
+    Die **Beschäftigtenzahl**. Von den beiden Geldgrenzen genügt eine.
+
+    Wer die Grenzen nicht einhält, ist ein **Großunternehmen**.
+- typ: anwendung
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 41
+  deckt: [i8.regel]
+  frage: |-
+    Größenklasse nach EU? **180 Beschäftigte · 62 Mio. € Umsatz · 38 Mio. € Bilanzsumme**
+  antwort: |-
+    **mittleres Unternehmen**
+
+    180 liegt in 50–249 ✓ · Umsatz über 50 Mio. € ✗ · Bilanzsumme bis 43 Mio. € ✓ → eine Geldgrenze genügt.
+  rechnung:
+  - {art: kmu, beschaeftigte: 180, umsatz: 62.0, bilanzsumme: 38.0, ergebnis: mittleres Unternehmen}
+- typ: anwendung
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 41
+  deckt: [i8.regel]
+  frage: |-
+    Größenklasse nach EU? **260 Beschäftigte · 30 Mio. € Umsatz · 20 Mio. € Bilanzsumme**
+  antwort: |-
+    **Großunternehmen**
+
+    Die Geldgrenzen passen, aber 260 Beschäftigte sind mehr als 249. Die Beschäftigtenzahl muss immer passen.
+  rechnung:
+  - {art: kmu, beschaeftigte: 260, umsatz: 30.0, bilanzsumme: 20.0, ergebnis: Großunternehmen}
+- typ: anwendung
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 41
+  deckt: [i8.regel]
+  frage: |-
+    Größenklasse nach EU? **35 Beschäftigte · 14 Mio. € Umsatz · 9 Mio. € Bilanzsumme**
+  antwort: |-
+    **kleines Unternehmen**
+
+    35 liegt in 10–49 ✓ · Umsatz über 10 Mio. € ✗ · Bilanzsumme bis 10 Mio. € ✓
+  rechnung:
+  - {art: kmu, beschaeftigte: 35, umsatz: 14.0, bilanzsumme: 9.0, ergebnis: kleines Unternehmen}
+- typ: verwechslung
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 41–42
+  deckt: [i8.kmubegriff, i8.mittelstand]
+  frage: |-
+    **KMU** oder **mittelständisch**: Worin liegt der Unterschied?
+  antwort: |-
+    - **KMU:** eine Frage der **Zahlen** (quantitativ). Entscheidet vor allem über Förderprogramme.
+    - **Mittelständisch:** eine Frage der **Struktur** (qualitativ).
+- typ: aufzaehlung
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 42 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i8.mittelstand]
+  w: W11
+  frage: |-
+    Wodurch sind **mittelständische Unternehmen** gekennzeichnet? (3 Merkmale)
+  antwort: |-
+    1. Einheit von Eigentum, Haftung und Führung
+    2. Konzernunabhängigkeit
+    3. Verantwortung des Unternehmers für wichtige Entscheidungen
+- typ: falle
+  folien: [6]
+  quelle: Kernidee 8 · Skript F. 42
+  deckt: [i8.mittelstand]
+  frage: |-
+    Miele und TRUMPF sind riesig. Warum zählen sie trotzdem als **mittelständisch**?
+  antwort: |-
+    Weil „mittelständisch“ nach der **Struktur** geht (Eigentum, Haftung und Führung in einer Hand, konzernunabhängig), nicht nach der Größe.
+- typ: verwechslung
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 45–46 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i9.personen, i9.kapital]
+  w: W12
+  frage: |-
+    Wie haften **Personengesellschaften**, wie **Kapitalgesellschaften**?
+  antwort: |-
+    - **Personengesellschaft:** „Die Gesellschafter haften uneingeschränkt“, auch mit ihrem Privatvermögen. Ausnahme: der Kommanditist der KG.
+    - **Kapitalgesellschaft:** „Die Gesellschaft haftet uneingeschränkt, die Gesellschafter nur eingeschränkt.“
+- typ: fakt
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 43, 45
+  deckt: [i9.personen]
+  frage: |-
+    Wie viele Personen und wie viel Mindestkapital braucht eine **Personengesellschaft**?
+  antwort: |-
+    Mindestens **zwei Personen**, aber **kein Mindestkapital**.
+- typ: fakt
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 43
+  deckt: [i9.kapital]
+  frage: |-
+    Kapitalgesellschaften sind **juristische Personen**. Was heißt das?
+  antwort: |-
+    Sie sind **selbst Träger von Rechten und Pflichten**.
+- typ: fakt
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 46
+  stern: true
+  deckt: [i9.kapital, i9.tabelle]
+  frage: |-
+    Wie hoch ist das **Mindestkapital** von GmbH, AG und SE?
+  antwort: |-
+    - **GmbH:** 25.000 €
+    - **AG:** 50.000 €
+    - **SE:** 120.000 €
+- typ: aufzaehlung
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 45
+  deckt: [i9.tabelle]
+  frage: |-
+    Welche drei Rechtsformen aus der Tabelle brauchen **kein Mindestkapital**?
+  antwort: |-
+    Einzelunternehmen, OHG und KG.
+- typ: aufzaehlung
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 45–46
+  deckt: [i9.tabelle]
+  frage: |-
+    **Wer leitet?** Einzelunternehmen · OHG · KG · GmbH · AG · SE
+  antwort: |-
+    | Rechtsform | Leitung |
+    |---|---|
+    | Einzelunternehmen | Inhaber |
+    | OHG | Gesellschafter |
+    | KG | Komplementär |
+    | GmbH | Geschäftsführer |
+    | AG | Vorstand |
+    | SE | Vorstand oder Board |
+- typ: fakt
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 45
+  deckt: [i9.tabelle]
+  frage: |-
+    Wer haftet bei **Einzelunternehmen** und **OHG** uneingeschränkt?
+  antwort: |-
+    - **Einzelunternehmen:** der Inhaber
+    - **OHG:** alle Gesellschafter
+
+    Eingeschränkt haftet bei beiden niemand.
+- typ: fakt
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 46
+  deckt: [i9.tabelle]
+  frage: |-
+    Wer haftet bei **GmbH, AG und SE** uneingeschränkt, wer nur eingeschränkt?
+  antwort: |-
+    - **uneingeschränkt:** die Gesellschaft
+    - **eingeschränkt:** die Gesellschafter (GmbH) bzw. Aktionäre (AG, SE)
+- typ: verwechslung
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 45
+  deckt: [i9.kg, i9.tabelle]
+  frage: |-
+    KG: **Komplementär** oder **Kommanditist**? Wer haftet wie, und wer leitet?
+  antwort: |-
+    - **Komplementär:** haftet uneingeschränkt und leitet die KG
+    - **Kommanditist:** haftet eingeschränkt, gibt nur Kapital, leitet nicht
+
+    *Eselsbrücke: Der **Komple**mentär haftet **komple**tt.*
+- typ: fakt
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 45–46
+  deckt: [i9.finanzierung]
+  frage: |-
+    Bei welcher Rechtsform ist die **Finanzierung** am leichtesten, und welche Regel steckt dahinter?
+  antwort: |-
+    Bei der **AG** mit Zugang zur Börse.
+
+    Regel: Je mehr Kapitalgeber einsteigen können, desto leichter (Einzelunternehmen → OHG → KG → AG).
+- typ: aufzaehlung
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 44
+  deckt: [i9.wahl]
+  frage: |-
+    Nenne die sechs **Kriterien für die Wahl der Rechtsform**.
+  antwort: |-
+    1. Leitung und Kontrolle
+    2. Haftung
+    3. Gewinn- und Verlustbeteiligung
+    4. Finanzierung
+    5. Publizität und Prüfung
+    6. Mitbestimmung
+- typ: luecke
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 44
+  deckt: [i9.wahl]
+  frage: |-
+    Kriterien für die Wahl der Rechtsform: Leitung und Kontrolle · **?** · Gewinn- und Verlustbeteiligung · **?** · Publizität und Prüfung · **?**
+  antwort: |-
+    Haftung · Finanzierung · Mitbestimmung
+- typ: anwendung
+  folien: [7]
+  quelle: Kernidee 9 · Skript F. 45–46
+  deckt: [i9.tabelle]
+  frage: |-
+    Zwei Ingenieure gründen. Beide wollen ihr **Privatvermögen schützen**, und sie haben zusammen **30.000 €**. Welche Rechtsform aus der Tabelle passt?
+  antwort: |-
+    Die **GmbH:** Gesellschafter haften nur eingeschränkt, das Mindestkapital von 25.000 € ist gedeckt. Für eine AG (50.000 €) reicht das Geld nicht.
+- typ: definition
+  folien: [7]
+  quelle: Kernidee 10 · Skript F. 47
+  deckt: [i10.formal]
+  frage: |-
+    Was sind **Formalziele (Erfolgsziele)**?
+  antwort: |-
+    Übergeordnete Ziele, am **unmittelbaren Erfolg** ausgerichtet. Ausgangspunkt ist das **ökonomische Prinzip**.
+- typ: aufzaehlung
+  folien: [7]
+  quelle: Kernidee 10 · Skript F. 47
+  stern: true
+  deckt: [i10.formal]
+  frage: |-
+    Nenne die vier klassischen **Formalziele**.
+  antwort: |-
+    Gewinn · Produktivität · Wirtschaftlichkeit · Rentabilität
+- typ: definition
+  folien: [7]
+  quelle: Kernidee 10 · Skript F. 47, 50
+  deckt: [i10.sach]
+  frage: |-
+    Was sind **Sachziele**?
+  antwort: |-
+    Konkrete **Handlungsziele der einzelnen Funktionsbereiche**. Sie richten sich an den Formalzielen aus und steuern das Unternehmen.
+- typ: maske
+  folien: [7]
+  quelle: Kernidee 10 · Skript F. 50
+  deckt: [i10.beispiele, i10.pyramide]
+  frage: |-
+    Welche **Sachziele** gehören zu A Marketing, B Beschaffung, C Produktion und D Forschung und Entwicklung?
+
+    {{bild:kap2_zf-ziele-ohne-sachziele|Zielpyramide, Sachziele verdeckt}}
+  antwort: |-
+    - **A** Umsatz, Bekanntheit, Kundenzufriedenheit
+    - **B** Kosten senken, Prozesse vereinfachen
+    - **C** Effizienz, Produktivität
+    - **D** neue Technologien, neue Produkte
+- typ: klausurfrage
+  folien: [7]
+  quelle: Kernidee 10 · Skript F. 47, 50 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i10.formal, i10.sach, i10.beispiele, i10.pyramide]
+  w: W13
+  frage: |-
+    Welche zwei **Zielkategorien** gibt es? Beschreibe sie und nenne Beispiele.
+  antwort: |-
+    - **Formalziele:** übergeordnete Erfolgsziele, z. B. Gewinn, Rentabilität
+    - **Sachziele:** konkrete Handlungsziele der Funktionsbereiche, z. B. Umsatz (Marketing), Kosten senken (Beschaffung)
+
+    {{bild:kap2_zf-ziele|Formalziele, Sachziele, betriebliche Tätigkeiten}}
+- typ: fakt
+  folien: [7]
+  quelle: Kernidee 10 · Skript F. 50
+  deckt: [i10.pyramide]
+  frage: |-
+    Wie hängen **Formalziele**, **Sachziele** und **betriebliche Tätigkeiten** zusammen?
+  antwort: |-
+    Formalziele **geben die Richtung vor** → Sachziele **steuern** → betriebliche Tätigkeiten
+- typ: anwendung
+  folien: [7]
+  quelle: Kernidee 10 · Skript F. 47, 50
+  deckt: [i10.formal, i10.sach]
+  frage: |-
+    Formalziel oder Sachziel? **a)** Rentabilität auf 12 % steigern **b)** Bekanntheit der Marke erhöhen
+  antwort: |-
+    - **a)** Formalziel (Rentabilität)
+    - **b)** Sachziel (Marketing)
+- typ: formel
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  stern: true
+  deckt: [i11.produktivitaet]
+  frage: |-
+    **Produktivität**: Formel, und worin wird gerechnet?
+  antwort: |-
+    **Produktivität = Output / Input**, gerechnet in **Mengen** (z. B. Stk/h).
+- typ: formel
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  stern: true
+  deckt: [i11.wirtschaftlichkeit]
+  frage: |-
+    **Wirtschaftlichkeit**: Formel, und worin wird gerechnet?
+  antwort: |-
+    **Wirtschaftlichkeit = Ertrag / Aufwand**, gerechnet in **Geld** (ohne Einheit).
+- typ: formel
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  stern: true
+  deckt: [i11.gewinn]
+  frage: |-
+    **Gewinn**: Formel und Einheit?
+  antwort: |-
+    **Gewinn = Erlöse − Kosten**, eine Differenz in Euro.
+- typ: formel
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  stern: true
+  deckt: [i11.rentabilitaet]
+  frage: |-
+    **Rentabilität**: Formel? Und wie berechnet man das durchschnittliche Kapital?
+  antwort: |-
+    **Rentabilität = Gewinn / Ø Kapital** (in %)
+
+    Ø Kapital = (Kapital am Jahresanfang + Kapital am Jahresende) / 2
+- typ: verwechslung
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  deckt: [i11.produktivitaet, i11.wirtschaftlichkeit]
+  frage: |-
+    **Produktivität** oder **Wirtschaftlichkeit**: Woran erkennst du in der Aufgabe, was gefragt ist?
+  antwort: |-
+    - **Produktivität:** Mengen und Stunden (Stk/h)
+    - **Wirtschaftlichkeit:** Geldbeträge (Ertrag und Aufwand in €)
+- typ: rechnen
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  deckt: [i11.produktivitaet]
+  frage: |-
+    Ein Betrieb baut **12.000 Motoren in 8.000 Stunden**. Berechne und deute die **Produktivität**.
+  antwort: |-
+    12.000 Stk / 8.000 h = **1,5 Stk/h**
+
+    Je Arbeitsstunde entstehen 1,5 Motoren.
+  rechnung:
+  - {art: formel, formel: 12000/8000, ergebnis: '1,5 Stk/h'}
+- typ: rechnen
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  deckt: [i11.wirtschaftlichkeit]
+  frage: |-
+    **Ertrag 6,0 Mio. €, Aufwand 5,4 Mio. €**. Berechne und deute die **Wirtschaftlichkeit**.
+  antwort: |-
+    6,0 Mio. € / 5,4 Mio. € ≈ **1,11**
+
+    Über 1: Der Ertrag übersteigt den Aufwand.
+  rechnung:
+  - {art: formel, formel: 6.0/5.4, ergebnis: '1,11'}
+- typ: rechnen
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  deckt: [i11.gewinn, i11.rentabilitaet]
+  frage: |-
+    **Erlöse 6,0 Mio. €, Kosten 5,4 Mio. €**, Kapital am Jahresanfang 4,6 Mio. €, am Jahresende 5,4 Mio. €. Berechne **Gewinn** und **Rentabilität**.
+  antwort: |-
+    1. Gewinn = 6,0 − 5,4 = **0,6 Mio. €**
+    2. Ø Kapital = (4,6 + 5,4) / 2 = **5,0 Mio. €**
+    3. Rentabilität = 0,6 / 5,0 = **12 %**
+  rechnung:
+  - {art: formel, formel: 6.0-5.4, ergebnis: '0,6 Mio. €'}
+  - {art: formel, formel: (4.6+5.4)/2, ergebnis: '5,0 Mio. €'}
+  - {art: formel, formel: (6.0-5.4)/((4.6+5.4)/2)*100, ergebnis: 12 %}
+- typ: rechnen
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  deckt: [i11.produktivitaet, i11.wirtschaftlichkeit, i11.gewinn, i11.rentabilitaet]
+  frage: |-
+    Alle vier Kennzahlen: **3.000 Pumpen in 1.200 h**, Ertrag 900.000 €, Aufwand 750.000 €, Ø Kapital 1.000.000 €.
+  antwort: |-
+    - Produktivität: 3.000 / 1.200 = **2,5 Stk/h**
+    - Wirtschaftlichkeit: 900.000 / 750.000 = **1,2**
+    - Gewinn: 900.000 − 750.000 = **150.000 €**
+    - Rentabilität: 150.000 / 1.000.000 = **15 %**
+  rechnung:
+  - {art: formel, formel: 3000/1200, ergebnis: '2,5 Stk/h'}
+  - {art: formel, formel: 900000/750000, ergebnis: '1,2'}
+  - {art: formel, formel: 900000-750000, ergebnis: 150.000 €}
+  - {art: formel, formel: (900000-750000)/1000000*100, ergebnis: 15 %}
+- typ: fakt
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 48
+  deckt: [i11.wirtschaftlichkeit]
+  frage: |-
+    Was bedeutet eine **Wirtschaftlichkeit** von genau 1, über 1 und unter 1?
+  antwort: |-
+    - **= 1:** Ertrag deckt gerade den Aufwand
+    - **> 1:** Ertrag übersteigt den Aufwand (Gewinn)
+    - **< 1:** Aufwand übersteigt den Ertrag (Verlust)
+- typ: aufzaehlung
+  folien: [8]
+  quelle: Kernidee 11 · Skript F. 49
+  stern: true
+  deckt: [i11.vergleiche]
+  frage: |-
+    Kennzahlen werden erst durch **Vergleiche** aussagekräftig. Nenne vier Arten.
+  antwort: |-
+    Soll-Ist-Vergleich · Betriebsvergleich · Branchenvergleich · Periodenvergleich
+
+    *Dazu kommen Opportunitätskosten und Risiko.*
+- typ: falle
+  folien: [8]
+  quelle: Kernidee 11 · nicht im Skript
+  deckt: [i11.prozentpunkte]
+  frage: |-
+    Die Rentabilität steigt von **10 % auf 12 %**. Wie viele **Prozentpunkte** und wie viel **Prozent** sind das?
+  antwort: |-
+    - 12 − 10 = **2 Prozentpunkte**
+    - 2 / 10 = **20 % mehr**
+  rechnung:
+  - {art: formel, formel: 12-10, ergebnis: 2 Prozentpunkte}
+  - {art: formel, formel: (12-10)/10*100, ergebnis: 20 %}

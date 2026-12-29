@@ -9,7 +9,9 @@ Maschinenbau, Ostfalia (BM1b, PO2025). Karteikarten zum Import in die App StudyC
 werkzeuge/       stil.py – einheitlicher Diagrammstil
                  codebilder.py – Code-Blöcke als farbige Bilder (Syntax-Highlighting)
                  karten.py – CSV aus YAML bauen und prüfen (Abdeckung, LaTeX, Rechnungen, Wortlaut, Links; `code` führt Code-Karten aus)
-                 folienbilder.py – Schaubilder aus dem Skript-PDF ausschneiden und Felder verdecken
+                 folienbilder.py – Schaubilder aus dem Skript-PDF ausschneiden und Felder verdecken (auf Wunsch im Dunkelmodus)
+                 htmlbilder.py – breite Schaubilder handybreit (400 px, große Schrift) neu zeichnen, mit verdeckten Varianten;
+                                 Beispiel: bwl/quellen/zusammenfassung_schaubilder.py
                  inventar.py – Sprachelemente in Python-Code auflisten (Stoff/Labor/Ergänzung) und prüfen,
                                ob es zu jedem eine Karte gibt; prüft auch, ob Ergänzungen auf Karten markiert sind
 ```

@@ -13,6 +13,13 @@ Die Bildliste steht in einer YAML-Datei je Kapitel (z. B. bwl/quellen/kap1-2_bil
         masken:                                     # optional: je Maske ein weiteres PNG
           beschaffungsmarkt: [372, 1000, 502, 1680] # -> kap1_bezugsrahmen-ohne-beschaffungsmarkt.png
           personal: [[700, 840, 960, 940], [1105, 840, 1490, 940]]  # mehrere Rechtecke = ein Feld
+          maerkte: {A: [372, 1000, 502, 1680], B: [2980, 1000, 3110, 1680]}  # mehrere Felder in einem
+                                                    # Bild, jedes mit eigener Beschriftung statt „?“
+
+Weitere optionale Schlüssel (für PDFs mit sauberer Vektorgrafik, z. B. eigene Zusammenfassungen):
+    dunkel: true            Helligkeit umkehren (Farbtöne bleiben) – passend zum Dunkelmodus der App
+    koordinaten_dpi: 100    alle Koordinaten sind bei dieser Auflösung gemessen (Standard: dpi)
+    je Bild  dpi: 700       eigene Auflösung, z. B. für kleine Symbole
 
 Aufruf (aus dem Repo-Wurzelordner):
 
@@ -27,6 +34,7 @@ import subprocess
 import sys
 import tempfile
 
+import numpy as np
 import yaml
 from PIL import Image, ImageDraw, ImageFont
 
@@ -37,7 +45,7 @@ SCHRIFT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 
 def rendere_folie(pdf, folie, dpi, ordner):
-    ziel = os.path.join(ordner, f"f{folie:03d}")
+    ziel = os.path.join(ordner, f"f{folie:03d}_{dpi}")
     pfad = ziel + ".png"
     if not os.path.exists(pfad):
         subprocess.run(
@@ -45,6 +53,26 @@ def rendere_folie(pdf, folie, dpi, ordner):
             check=True,
         )
     return Image.open(pfad).convert("RGB")
+
+
+# OKLab: Helligkeit umkehren, ohne den Farbton zu verändern
+_M1 = np.array([[0.4122214708, 0.5363325363, 0.0514459929], [0.2119034982, 0.6806995451, 0.1073969566],
+                [0.0883024619, 0.2817188376, 0.6299787005]])
+_M2 = np.array([[0.2104542553, 0.7936177850, -0.0040720468], [1.9779984951, -2.4285922050, 0.4505937099],
+                [0.0259040371, 0.7827717662, -0.8086757660]])
+
+
+def dunkelmodus(bild):
+    """Weiß wird schwarz, dunkle Schrift hell; helle Flächen bleiben als dunkle Tönung erkennbar."""
+    c = np.asarray(bild, dtype=np.float32) / 255
+    linear = np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4)
+    lab = np.cbrt(linear @ _M1.T) @ _M2.T
+    x = np.clip(1 - lab[..., 0], 0, 1)
+    x[x < 0.004] = 0
+    lab[..., 0] = np.clip(1.03 * x ** 0.45, 0, 0.97)
+    linear = np.clip(((lab @ np.linalg.inv(_M2).T) ** 3) @ np.linalg.inv(_M1).T, 0, 1)
+    c = np.where(linear <= 0.0031308, linear * 12.92, 1.055 * linear ** (1 / 2.4) - 0.055)
+    return Image.fromarray((np.clip(c, 0, 1) * 255).round().astype(np.uint8))
 
 
 def als_rechtecke(wert):
@@ -61,32 +89,45 @@ def schrift(groesse):
         return ImageFont.load_default()
 
 
-def maskiere(bild, rechtecke):
+def als_felder(wert, faktor=1.0):
+    """Maske -> Liste (Beschriftung, Rechteck); ein dict gibt jedem Feld seine Beschriftung, sonst „?“."""
+    paare = wert.items() if isinstance(wert, dict) else [("?", wert)]
+    return [(str(text), [round(v * faktor) for v in r]) for text, w in paare for r in als_rechtecke(w)]
+
+
+def maskiere(bild, felder):
     bild = bild.copy()
     zeichnen = ImageDraw.Draw(bild)
-    for x0, y0, x1, y1 in rechtecke:
+    for text, (x0, y0, x1, y1) in felder:
         zeichnen.rectangle([x0, y0, x1, y1], fill=MASKE_FUELLUNG, outline=MASKE_RAND, width=5)
         groesse = int(max(28, min(140, (y1 - y0) * 0.75, (x1 - x0) * 0.75)))
         f = schrift(groesse)
-        bx0, by0, bx1, by1 = zeichnen.textbbox((0, 0), "?", font=f)
+        bx0, by0, bx1, by1 = zeichnen.textbbox((0, 0), text, font=f)
         zeichnen.text(
             ((x0 + x1) / 2 - (bx1 - bx0) / 2 - bx0, (y0 + y1) / 2 - (by1 - by0) / 2 - by0),
-            "?", fill="#000000", font=f,
+            text, fill="#000000", font=f,
         )
     return bild
 
 
-def baue(seite, ausschnitte, masken_rechtecke=None):
-    """Schneidet die Ausschnitte aus, maskiert (in Seitenkoordinaten) und setzt sie untereinander."""
-    if masken_rechtecke:
-        seite = maskiere(seite, masken_rechtecke)
+def schneide(seite, ausschnitte, dunkel=False):
+    """Ausschnitte der Seite, auf Wunsch gleich im Dunkelmodus."""
     teile = [seite.crop(tuple(r)) for r in ausschnitte]
+    return [dunkelmodus(t) for t in teile] if dunkel else teile
+
+
+def baue(teile, ausschnitte, felder=None, grund="white"):
+    """Maskiert die Ausschnitte (Felder in Seitenkoordinaten) und setzt sie untereinander."""
+    if felder:
+        teile = [maskiere(t, [(text, (x0 - r[0], y0 - r[1], x1 - r[0], y1 - r[1]))
+                              for text, (x0, y0, x1, y1) in felder])
+                 for t, r in zip(teile, ausschnitte)]
     if len(teile) == 1:
         return teile[0]
     luecke = 24
     breite = max(t.width for t in teile)
     hoehe = sum(t.height for t in teile) + luecke * (len(teile) - 1)
-    gesamt = Image.new("RGB", (breite, hoehe), "white")
+    gesamt = Image.new("RGB", (breite, hoehe), grund)
     y = 0
     for t in teile:
         gesamt.paste(t, (0, y))
@@ -120,12 +161,18 @@ def main():
         for b in spec["bilder"]:
             if args.nur and b["name"] != args.nur:
                 continue
-            seite = rendere_folie(args.skript, b["folie"], dpi, tmp)
-            ausschnitte = als_rechtecke(b["ausschnitt"])
-            erzeugt.append(speichere(baue(seite, ausschnitte), os.path.join(ziel_ordner, b["name"] + ".png"), max_breite))
-            for feld, rechtecke in (b.get("masken") or {}).items():
+            bild_dpi = b.get("dpi", dpi)
+            faktor = bild_dpi / spec["koordinaten_dpi"] if spec.get("koordinaten_dpi") else 1.0
+            seite = rendere_folie(args.skript, b["folie"], bild_dpi, tmp)
+            grund = "black" if spec.get("dunkel") else "white"
+            ausschnitte = [r for _, r in als_felder(b["ausschnitt"], faktor)]
+            teile = schneide(seite, ausschnitte, spec.get("dunkel", False))
+            del seite
+            erzeugt.append(speichere(baue(teile, ausschnitte, grund=grund),
+                                     os.path.join(ziel_ordner, b["name"] + ".png"), max_breite))
+            for feld, maske in (b.get("masken") or {}).items():
                 pfad = os.path.join(ziel_ordner, f"{b['name']}-ohne-{feld}.png")
-                erzeugt.append(speichere(baue(seite, ausschnitte, als_rechtecke(rechtecke)), pfad, max_breite))
+                erzeugt.append(speichere(baue(teile, ausschnitte, als_felder(maske, faktor), grund), pfad, max_breite))
     for p in erzeugt:
         print(os.path.relpath(p, WURZEL))
     print(f"{len(erzeugt)} Bilder erzeugt.", file=sys.stderr)

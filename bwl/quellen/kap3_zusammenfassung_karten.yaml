@@ -1,0 +1,1297 @@
+# BWL Zusammenfassung Kapitel 3: Marketing
+# Quelle: „BWL: Das Wichtigste aus Kapitel 1 bis 6“ (36 Seiten); Folienangaben (F.) = Vorlesungsskript WiSe 2026/27.
+# Bauen:  python3 werkzeuge/karten.py bauen bwl/quellen/kap3_zusammenfassung_karten.yaml
+# Prüfen: python3 werkzeuge/karten.py pruefen bwl/quellen/kap3_zusammenfassung_karten.yaml --skript <zusammenfassung.pdf> --urls
+fach: bwl
+csv: bwl/karten/kap3_zusammenfassung-marketing.csv
+matrix: bwl/quellen/kap3_zusammenfassung_abdeckung.md
+titel: 'BWL Zusammenfassung Kapitel 3: Marketing'
+folien_praefix: Zsf. S.
+fragen_titel: Selbsttest-Fragen (Seite 15)
+inhalte:
+- {id: i1.def, folie: 9, text: Definition Marketing}
+- {id: i1.prozess, folie: 9, text: Marketingprozess in sechs Schritten mit Leitfragen}
+- {id: i1.strategisch, folie: 9, text: Strategisches und operatives Marketing}
+- {id: i1.plan, folie: 9, text: Marketingplan}
+- {id: i2.def, folie: 9, text: 'Strategisches Dreieck: Bedeutung'}
+- {id: i2.skizze, folie: 9, text: 'Strategisches Dreieck: Skizze'}
+- {id: i2.beduerfnis, folie: 9, text: 'Bedürfnisse je Käufer (Sportwagen, Industrieroboter)'}
+- {id: i3.richtungen, folie: 10, text: 'Marktabgrenzung sachlich, räumlich, zeitlich'}
+- {id: i3.sachlich, folie: 10, text: Produktorientiert oder nutzenorientiert}
+- {id: i3.beispiele, folie: 10, text: Beispiele Pressen und weißer Spargel}
+- {id: i4.potenzial, folie: 10, text: Marktpotenzial}
+- {id: i4.volumen, folie: 10, text: Marktvolumen}
+- {id: i4.absatz, folie: 10, text: Absatzvolumen}
+- {id: i4.masse, folie: 10, text: 'Messung in Menge oder Geld, Größen bauen aufeinander auf'}
+- {id: i4.anteil, folie: 10, text: 'Absoluter Marktanteil: Formel und Beispiel'}
+- {id: i4.fallen, folie: 10, text: 'Nenner Marktvolumen, gleiche Grundlage'}
+- {id: i4.relativ, folie: 10, text: Relativer Marktanteil}
+- {id: i5.def, folie: 11, text: 'Marketingziele: Definition'}
+- {id: i5.arten, folie: 11, text: Psychografische und ökonomische Ziele}
+- {id: i5.vorgelagert, folie: 11, text: Psychografische Ziele sind vorgelagert}
+- {id: i5.db, folie: 11, text: Deckungsbeitrag = Erlös − variable Kosten}
+- {id: i5.vier, folie: 11, text: Vier Fragen eines vollständigen Ziels}
+- {id: i6.def, folie: 11, text: Marketingstrategie}
+- {id: i6.vergleich, folie: 11, text: Qualitäts- und Kostenführerschaft im Vergleich}
+- {id: i6.namen, folie: 11, text: Andere Namen der Qualitätsführerschaft}
+- {id: i6.klar, folie: 11, text: Klar entscheiden}
+- {id: i6.nische, folie: 11, text: Nischenstrategie}
+- {id: i7.mix, folie: 12, text: 'Marketing-Mix, passt zueinander und zur Strategie'}
+- {id: i7.p, folie: 12, text: Vier P’s mit deutschem Begriff}
+- {id: i7.inhalt, folie: 12, text: Aufgabe der vier P’s}
+- {id: i7.beispiele, folie: 12, text: Beispiele zu den vier P’s}
+- {id: i8.herz, folie: 12, text: 'Produktpolitik als Herz des Marketings, Zusatzleistungen'}
+- {id: i8.felder, folie: 12, text: Fünf Aufgabenfelder der Produktpolitik mit VW-Golf-Beispielen}
+- {id: i8.variation, folie: 12, text: 'Variation ersetzt, Differenzierung ergänzt; gesättigte Märkte'}
+- {id: i8.breite, folie: 12, text: Programmbreite und Programmtiefe}
+- {id: i8.dreimal, folie: 12, text: Drei Bedeutungen von „Differenzierung“}
+- {id: i9.def, folie: 13, text: 'Produktlebenszyklus: Definition'}
+- {id: i9.phasen, folie: 13, text: Phasen und ihre Kennzeichen}
+- {id: i9.punkte, folie: 13, text: 'Time-to-Market, Break-Even-Point, Pay-off-Time'}
+- {id: i9.flaechen, folie: 13, text: Flächen A und B}
+- {id: i9.skizze, folie: 13, text: Kurven Umsatz und Gewinn}
+- {id: i10.wege, folie: 13, text: Direkter und indirekter Vertrieb}
+- {id: i10.stufen, folie: 13, text: 'Einstufig, mehrstufig, Beispiele'}
+- {id: i10.multi, folie: 13, text: Multichannel-Vertrieb}
+- {id: i10.mittler, folie: 13, text: Absatzmittler und Absatzhelfer}
+- {id: i10.seiten, folie: 13, text: Akquisitorische und logistische Distribution}
+- {id: i11.rolle, folie: 14, text: 'Besondere Stellung des Preises, Konditionen'}
+- {id: i11.paf, folie: 14, text: Preis-Absatz-Funktion mit Prohibitivpreis und Sättigungsmenge}
+- {id: i11.elastizitaet, folie: 14, text: 'Preiselastizität der Nachfrage: Definition und Formel'}
+- {id: i11.arten, folie: 14, text: Elastische und unelastische Nachfrage}
+- {id: i11.folgen, folie: 14, text: Folgen für den Umsatz}
+- {id: i11.marke, folie: 14, text: Starke Marken}
+- {id: i12.drei, folie: 14, text: Drei Wege der Preisfestlegung}
+- {id: i12.untergrenze, folie: 14, text: Kurz- und langfristige Preisuntergrenze}
+- {id: i12.differenzierung, folie: 14, text: Preisdifferenzierung}
+- {id: i13.ziele, folie: 15, text: Drei Beeinflussungsziele}
+- {id: i13.instrumente, folie: 15, text: Sechs Kommunikationsinstrumente}
+- {id: i13.auswahl, folie: 15, text: Auswahlkriterien}
+- {id: i13.tkp, folie: 15, text: Tausender-Kontaktpreis}
+- {id: i14.def, folie: 15, text: 'Marketing-Controlling: Effektivität und Effizienz'}
+- {id: i14.kennzahlen, folie: 15, text: Kennzahlen je Bereich}
+wiederholungsfragen:
+- {id: W01, folie: '56', frage: 'Erläutere das strategische Dreieck als Leitidee, mit Skizze.', braucht: [i2.def,
+    i2.skizze]}
+- {id: W02, folie: '64', frage: 'Erkläre Marktvolumen, Absatzvolumen und Marktanteil mit Rechnung.', braucht: [
+    i4.volumen, i4.absatz, i4.anteil]}
+- {id: W03, folie: '71', frage: Nenne die 4 P’s mit deutschem Fachbegriff und je zwei Beispielen., braucht: [i7.p,
+    i7.beispiele]}
+- {id: W04, folie: '92', frage: Nenne die drei Beeinflussungsziele der Kommunikation., braucht: [i13.ziele]}
+- {id: W05, folie: '68', frage: Vergleiche Qualitäts- und Kostenführerschaft., braucht: [i6.vergleich]}
+- {id: W06, folie: '78', frage: 'Was unterscheidet Break-Even-Point und Pay-off-Time?', braucht: [i9.punkte]}
+- {id: W07, folie: '88', frage: 'Wann steigert eine Preiserhöhung den Umsatz?', braucht: [i11.folgen]}
+- {id: W08, folie: '89', frage: 'Welche Preisuntergrenze gilt kurzfristig, welche langfristig?', braucht: [i12.untergrenze]}
+karten:
+- typ: definition
+  folien: [9]
+  quelle: Kernidee 1 · Skript F. 55
+  stern: true
+  deckt: [i1.def]
+  frage: |-
+    Was ist **Marketing**? (zwei Teile: Denkhaltung und Ausrichtung)
+  antwort: |-
+    Marketing ist „eine unternehmerische Denkhaltung und ein umfassendes Leitkonzept des Managements“.
+
+    Es bedeutet „die konsequente Ausrichtung der Unternehmensleistungen an den Erfordernissen des Marktes“, um die wirtschaftlichen Unternehmensziele zu erreichen.
+- typ: falle
+  folien: [9]
+  quelle: Kernidee 1 · Skript F. 55
+  deckt: [i1.def]
+  frage: |-
+    „Marketing ist Werbung.“ Was ist daran falsch?
+  antwort: |-
+    Marketing ist eine **Denkhaltung** und ein Leitkonzept des Managements. Werbung ist nur ein **Werkzeug** davon.
+- typ: aufzaehlung
+  folien: [9]
+  quelle: Kernidee 1 · Skript F. 59
+  deckt: [i1.prozess]
+  frage: |-
+    Nenne die **sechs Schritte des Marketingprozesses** in der richtigen Reihenfolge.
+  antwort: |-
+    1. **Analyse:** Wie sieht unser Markt aus?
+    2. **Ziele:** Was wollen wir erreichen?
+    3. **Strategien:** Welcher Weg führt dorthin?
+    4. **Mix:** Welche Mittel setzen wir ein?
+    5. **Umsetzung:** Das Konzept geht an den Markt.
+    6. **Kontrolle:** Hat es gewirkt?
+- typ: luecke
+  folien: [9]
+  quelle: Kernidee 1 · Skript F. 59
+  deckt: [i1.prozess]
+  frage: |-
+    Marketingprozess: Analyse → **?** → Strategien → **?** → Umsetzung → **?**
+  antwort: |-
+    Ziele · Mix · Kontrolle
+- typ: anwendung
+  folien: [9]
+  quelle: Kernidee 1 · Skript F. 59
+  deckt: [i1.prozess]
+  frage: |-
+    Zu welchem Schritt des Marketingprozesses gehört die Frage? **a)** Welcher Weg führt dorthin? **b)** Wie sieht unser Markt aus? **c)** Welche Mittel setzen wir ein?
+  antwort: |-
+    - **a)** Strategien
+    - **b)** Analyse
+    - **c)** Mix
+- typ: verwechslung
+  folien: [9]
+  quelle: Kernidee 1 · Skript F. 59
+  deckt: [i1.strategisch]
+  frage: |-
+    **Strategisches** oder **operatives** Marketing: Welche Schritte des Marketingprozesses gehören wohin?
+  antwort: |-
+    - **strategisch:** Ziele und Strategien
+    - **operativ:** Mix und Umsetzung
+- typ: fakt
+  folien: [9]
+  quelle: Kernidee 1 · Skript F. 59
+  deckt: [i1.plan]
+  frage: |-
+    Wo wird das Vorgehen im Marketingprozess **schriftlich festgehalten**?
+  antwort: |-
+    Im **Marketingplan**.
+- typ: definition
+  folien: [9]
+  quelle: Kernidee 2 · Skript F. 56
+  stern: true
+  deckt: [i2.def]
+  frage: |-
+    Was zeigt das **strategische Dreieck**, und was steht im Mittelpunkt?
+  antwort: |-
+    Es zeigt „die Beziehungen zwischen Kunden, eigenem Unternehmen und Wettbewerbern“ und macht Wettbewerbsvorteile und -nachteile sichtbar.
+
+    „Im Mittelpunkt stehen die Kundenbedürfnisse.“
+- typ: skizze
+  folien: [9]
+  quelle: Kernidee 2 · Skript F. 56 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i2.def, i2.skizze]
+  w: W01
+  frage: |-
+    Erläutere das **strategische Dreieck** als Leitidee des Marketings und zeichne es.
+  antwort: |-
+    {{bild:kap3_zf-strategisches-dreieck|Strategisches Dreieck}}
+
+    Kunden, eigenes Unternehmen und Wettbewerber stehen in Beziehung. Im Mittelpunkt stehen die Kundenbedürfnisse. Das Dreieck macht Wettbewerbsvorteile und -nachteile sichtbar.
+- typ: maske
+  folien: [9]
+  quelle: Kernidee 2 · Skript F. 56
+  stern: true
+  deckt: [i2.skizze]
+  frage: |-
+    Strategisches Dreieck: Welche drei **Orientierungen** stehen bei A, B und C?
+
+    {{bild:kap3_zf-strategisches-dreieck-ohne-orientierung|Strategisches Dreieck, Orientierungen verdeckt}}
+  antwort: |-
+    - **A** Kundenorientierung
+    - **B** Potenzialorientierung
+    - **C** Wettbewerbsorientierung
+- typ: maske
+  folien: [9]
+  quelle: Kernidee 2 · Skript F. 56
+  deckt: [i2.skizze]
+  frage: |-
+    Strategisches Dreieck: Was steht in den drei **Ecken** A, B und C?
+
+    {{bild:kap3_zf-strategisches-dreieck-ohne-ecken|Strategisches Dreieck, Ecken verdeckt}}
+  antwort: |-
+    - **A** Bedürfnisse (Probleme) der **Kunden**
+    - **B** eigenes Problemlösungs-Know-how (Leistung) des **Anbieters (Wir)**
+    - **C** Problemlösungs-Know-how (Leistung) der **Wettbewerber**
+- typ: maske
+  folien: [9]
+  quelle: Kernidee 2 · Skript F. 56
+  deckt: [i2.skizze]
+  frage: |-
+    Strategisches Dreieck: Was steht an den **Verbindungen** A, B und C?
+
+    {{bild:kap3_zf-strategisches-dreieck-ohne-kanten|Strategisches Dreieck, Verbindungen verdeckt}}
+  antwort: |-
+    - **A** und **B**: Preis/Leistung
+    - **C**: Wettbewerbsstrategien
+- typ: verwechslung
+  folien: [9]
+  quelle: Kernidee 2 · Skript F. 57–58
+  deckt: [i2.beduerfnis]
+  frage: |-
+    Kunden kaufen die Lösung für ein Bedürfnis. Welche Bedürfnisse stecken hinter dem Kauf eines **Sportwagens** und eines **Industrieroboters**?
+  antwort: |-
+    - **Sportwagen (Privatkunde):** eher *emotional*, z. B. Fahrspaß, Prestige, Design
+    - **Industrieroboter (Geschäftskunde):** eher *rational*, z. B. niedrige Stückkosten, konstante Qualität
+- typ: aufzaehlung
+  folien: [10]
+  quelle: Kernidee 3 · Skript F. 62
+  stern: true
+  deckt: [i3.richtungen]
+  frage: |-
+    In welche drei Richtungen grenzt man den **relevanten Markt** ab?
+  antwort: |-
+    **sachlich** (produkt- oder nutzenorientiert), **räumlich** und **zeitlich**
+- typ: verwechslung
+  folien: [10]
+  quelle: Kernidee 3 · Skript F. 62
+  stern: true
+  deckt: [i3.sachlich]
+  frage: |-
+    Sachliche Marktabgrenzung: Wer gehört bei **produktorientierter** und wer bei **nutzenorientierter** Sicht zum Markt?
+  antwort: |-
+    - **produktorientiert:** wer ein technisch ähnliches Produkt anbietet (Material, Qualität, Funktion)
+    - **nutzenorientiert:** wer dasselbe Bedürfnis befriedigt, egal mit welchem Produkt
+- typ: fakt
+  folien: [10]
+  quelle: Kernidee 3 · Skript F. 62
+  deckt: [i3.richtungen]
+  frage: |-
+    Was legen die **räumliche** und die **zeitliche** Marktabgrenzung fest?
+  antwort: |-
+    - **räumlich:** wer im relevanten Gebiet anbietet oder kauft
+    - **zeitlich:** wer im selben Zeitraum handeln will
+- typ: anwendung
+  folien: [10]
+  quelle: Kernidee 3 · Skript F. 63
+  deckt: [i3.beispiele]
+  frage: |-
+    Grenze den Markt für **weißen Spargel** ab: produktorientiert, nutzenorientiert, räumlich, zeitlich.
+  antwort: |-
+    - **produktorientiert:** Markt für weißen Spargel
+    - **nutzenorientiert:** frisches Gemüse als Beilage
+    - **räumlich:** Region Niedersachsen
+    - **zeitlich:** April bis Juni
+- typ: anwendung
+  folien: [10]
+  quelle: Kernidee 3 · Skript F. 63
+  deckt: [i3.beispiele]
+  frage: |-
+    Grenze den Markt für **Pressen** ab: produktorientiert, nutzenorientiert, räumlich, zeitlich.
+  antwort: |-
+    - **produktorientiert:** Markt für Pressen
+    - **nutzenorientiert:** günstiges Tiefziehen vieler Blechteile
+    - **räumlich:** weltweit
+    - **zeitlich:** keine Grenze
+- typ: fakt
+  folien: [10]
+  quelle: Kernidee 3 · nicht im Skript
+  deckt: [i3.sachlich]
+  frage: |-
+    Welcher Markt ist meist größer, der **produktorientierte** oder der **nutzenorientierte**? Beispiel?
+  antwort: |-
+    Der **nutzenorientierte**. Spargel konkurriert dort auch mit grünen Bohnen.
+- typ: definition
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64
+  stern: true
+  deckt: [i4.potenzial]
+  frage: |-
+    Was ist das **Marktpotenzial**?
+  antwort: |-
+    „maximale Aufnahmefähigkeit des Marktes“
+
+    Es lässt sich nur **schätzen**.
+- typ: definition
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64
+  stern: true
+  deckt: [i4.volumen]
+  frage: |-
+    Was ist das **Marktvolumen**?
+  antwort: |-
+    „tatsächlich realisierter Absatz aller Anbieter“
+- typ: definition
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64
+  stern: true
+  deckt: [i4.absatz]
+  frage: |-
+    Was ist das **Absatzvolumen**?
+  antwort: |-
+    „tatsächlich realisierter Absatz eines Unternehmens“
+- typ: maske
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64
+  deckt: [i4.potenzial, i4.volumen, i4.absatz, i4.masse]
+  frage: |-
+    Drei Marktgrößen, jede ist Teil der vorherigen. Wie heißen **A, B und C**?
+
+    {{bild:kap3_zf-marktgroessen-ohne-namen|Marktgrößen am Beispiel Pilsbier, Namen verdeckt}}
+  antwort: |-
+    - **A** Marktpotenzial
+    - **B** Marktvolumen
+    - **C** Absatzvolumen
+- typ: fakt
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64
+  deckt: [i4.masse]
+  frage: |-
+    In welchen zwei Einheiten kann man **Marktgrößen** messen?
+  antwort: |-
+    In **Menge** (Absatz) oder in **Geld** (Umsatz).
+- typ: formel
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64
+  stern: true
+  deckt: [i4.anteil]
+  frage: |-
+    **Absoluter Marktanteil**: Formel?
+  antwort: |-
+    **Absoluter Marktanteil = Absatzvolumen / Marktvolumen · 100** (in %)
+- typ: rechnen
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64
+  deckt: [i4.anteil]
+  frage: |-
+    Pilsbier 2025: Marktpotenzial **78 Mio. hl**, Marktvolumen **39 Mio. hl**, Krombacher **4,1 Mio. hl**. Berechne den absoluten Marktanteil.
+  antwort: |-
+    4,1 / 39 · 100 = **10,5 %**
+
+    *Das Marktpotenzial wird nicht gebraucht.*
+  rechnung:
+  - {art: formel, formel: 4.1/39*100, ergebnis: '10,5 %'}
+- typ: klausurfrage
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i4.volumen, i4.absatz, i4.anteil]
+  w: W02
+  frage: |-
+    Erkläre **Marktvolumen, Absatzvolumen und absoluten Marktanteil** und rechne ein Beispiel.
+  antwort: |-
+    - **Marktvolumen:** tatsächlich realisierter Absatz *aller* Anbieter
+    - **Absatzvolumen:** tatsächlich realisierter Absatz *eines* Unternehmens
+    - **Absoluter Marktanteil** = Absatzvolumen / Marktvolumen · 100
+
+    Beispiel: 4,1 Mio. hl / 39 Mio. hl · 100 = **10,5 %**
+
+    {{bild:kap3_zf-marktgroessen|Marktgrößen am Beispiel Pilsbier}}
+  rechnung:
+  - {art: formel, formel: 4.1/39*100, ergebnis: '10,5 %'}
+- typ: rechnen
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64
+  deckt: [i4.anteil, i4.fallen]
+  frage: |-
+    Ein Hersteller verkauft **18.000 E-Bikes**. Alle Anbieter zusammen verkaufen 240.000, möglich wären 600.000. Wie hoch ist der **absolute Marktanteil**?
+  antwort: |-
+    18.000 / 240.000 · 100 = **7,5 %**
+
+    *Falle: 600.000 ist das Marktpotenzial und gehört nicht in den Nenner.*
+  rechnung:
+  - {art: formel, formel: 18000/240000*100, ergebnis: '7,5 %'}
+- typ: falle
+  folien: [10]
+  quelle: Kernidee 4 · Skript F. 64
+  deckt: [i4.fallen]
+  frage: |-
+    Marktanteil berechnen: Was steht im **Nenner**, und was müssen Zähler und Nenner gemeinsam haben?
+  antwort: |-
+    Im Nenner steht das **Marktvolumen**, nie das Marktpotenzial.
+
+    Beide Werte brauchen den **gleichen Markt, gleichen Zeitraum und die gleiche Einheit**.
+- typ: formel
+  folien: [10]
+  quelle: Kernidee 4 · nicht im Skript
+  deckt: [i4.relativ]
+  frage: |-
+    **Relativer Marktanteil**: Wie berechnet man ihn, und was bedeutet ein Wert über 1?
+  antwort: |-
+    **Eigener Marktanteil / Marktanteil des größten Konkurrenten**
+
+    Über 1 ist man selbst **Marktführer**.
+- typ: rechnen
+  folien: [10]
+  quelle: Kernidee 4 · nicht im Skript
+  deckt: [i4.relativ, i4.anteil]
+  frage: |-
+    Eigener Marktanteil **24 %**, größter Konkurrent **16 %**. Berechne und deute den **relativen Marktanteil**.
+  antwort: |-
+    24 % / 16 % = **1,5**
+
+    Über 1, also ist das Unternehmen selbst Marktführer.
+  rechnung:
+  - {art: formel, formel: 24/16, ergebnis: '1,5'}
+- typ: definition
+  folien: [11]
+  quelle: Kernidee 5 · Skript F. 67
+  stern: true
+  deckt: [i5.def]
+  frage: |-
+    Was geben **Marketingziele** vor? (Wortlaut)
+  antwort: |-
+    „einen geplanten Erreichungsgrad für eine Marketingzielgröße“, meist für ein bestimmtes Marktsegment
+- typ: aufzaehlung
+  folien: [11]
+  quelle: Kernidee 5 · Skript F. 67
+  stern: true
+  deckt: [i5.arten]
+  frage: |-
+    Nenne je drei **psychografische** und **ökonomische** Marketingziele.
+  antwort: |-
+    - **psychografisch:** Bekanntheit, Kundenzufriedenheit, Kaufpräferenz
+    - **ökonomisch:** Umsatz, Marktanteil, Deckungsbeitrag
+- typ: maske
+  folien: [11]
+  quelle: Kernidee 5 · Skript F. 67
+  deckt: [i5.arten]
+  frage: |-
+    Welche Zielgrößen stehen bei **A bis F**? Die Beispiele helfen.
+
+    {{bild:kap3_zf-marketingziele-ohne-namen|Marketingziele, Zielgrößen verdeckt}}
+  antwort: |-
+    - **A** Bekanntheit · **B** Kundenzufriedenheit · **C** Kaufpräferenz
+    - **D** Umsatz · **E** Marktanteil · **F** Deckungsbeitrag
+
+    {{bild:kap3_zf-marketingziele|Psychografische und ökonomische Marketingziele}}
+- typ: fakt
+  folien: [11]
+  quelle: Kernidee 5 · Skript F. 67
+  deckt: [i5.vorgelagert]
+  frage: |-
+    Psychografische Ziele sind den ökonomischen **vorgelagert**. Was heißt das?
+  antwort: |-
+    Sie müssen zuerst erreicht werden: Wer die Marke nicht kennt oder nicht mag, bringt später auch **keinen Umsatz**.
+- typ: anwendung
+  folien: [11]
+  quelle: Kernidee 5 · Skript F. 67
+  deckt: [i5.arten]
+  frage: |-
+    Psychografisch oder ökonomisch? **a)** 40 % können sich den Kauf vorstellen **b)** 15 % Marktanteil bis 2029 **c)** 95 % kennen die Marke
+  antwort: |-
+    - **a)** psychografisch (Kaufpräferenz)
+    - **b)** ökonomisch (Marktanteil)
+    - **c)** psychografisch (Bekanntheit)
+- typ: formel
+  folien: [11]
+  quelle: Kernidee 5 · Skript F. 67, 220
+  deckt: [i5.db]
+  frage: |-
+    Was ist der **Deckungsbeitrag**?
+  antwort: |-
+    **Erlös − variable Kosten**
+- typ: aufzaehlung
+  folien: [11]
+  quelle: Kernidee 5 · nicht im Skript
+  deckt: [i5.vier]
+  frage: |-
+    Welche vier Fragen beantwortet ein **vollständiges Marketingziel**? Beispiel: „15 % Marktanteil im Zielsegment bis 2029“.
+  antwort: |-
+    - **Was?** Marktanteil
+    - **Wie viel?** 15 %
+    - **Wo?** im Zielsegment
+    - **Bis wann?** bis 2029
+- typ: anwendung
+  folien: [11]
+  quelle: Kernidee 5 · nicht im Skript
+  deckt: [i5.vier]
+  frage: |-
+    „Wir wollen den Umsatz im Segment Nutzfahrzeuge auf 80 Mio. € steigern.“ Was **fehlt** diesem Marketingziel?
+  antwort: |-
+    Die Frage **Bis wann?** ist offen. Was (Umsatz), Wie viel (80 Mio. €) und Wo (Segment Nutzfahrzeuge) sind beantwortet.
+- typ: definition
+  folien: [11]
+  quelle: Kernidee 6 · Skript F. 68
+  stern: true
+  deckt: [i6.def]
+  frage: |-
+    Was legt eine **Marketingstrategie** fest, und für welchen Zeitraum?
+  antwort: |-
+    Sie legt „langfristig (etwa 5 bis 10 Jahre) den Weg fest, wie die Marketingziele zu erreichen sind“. Sie bestimmt den Umgang mit Kunden, Händlern und Wettbewerbern.
+
+    *Das Skript (F. 68) schreibt: „mind. 5-10 Jahre“.*
+- typ: verwechslung
+  folien: [11]
+  quelle: Kernidee 6 · Skript F. 67–68
+  deckt: [i5.def, i6.def]
+  frage: |-
+    **Marketingziel** oder **Marketingstrategie**: Worin liegt der Unterschied?
+  antwort: |-
+    - **Ziel:** *Was* wollen wir erreichen? (geplanter Erreichungsgrad einer Zielgröße)
+    - **Strategie:** *Welcher Weg* führt dorthin? (langfristig)
+- typ: verwechslung
+  folien: [11]
+  quelle: Kernidee 6 · Skript F. 68
+  stern: true
+  deckt: [i6.vergleich]
+  frage: |-
+    Wodurch entsteht der Vorsprung bei **Qualitätsführerschaft** und bei **Kostenführerschaft**? Und wie hoch ist der Preis?
+  antwort: |-
+    - **Qualitätsführerschaft:** Einzigartigkeit und Zusatznutzen, Preis **hoch**
+    - **Kostenführerschaft:** Kostenorientierung bei Mindestqualität, Preis **niedrig**
+- typ: klausurfrage
+  folien: [11]
+  quelle: Kernidee 6 · Skript F. 68
+  stern: true
+  deckt: [i6.vergleich]
+  w: W05
+  frage: |-
+    Vergleiche **Qualitäts- und Kostenführerschaft** nach Produktqualität, Verpackung, Kommunikation, Vertrieb, Preis und Beispiel.
+  antwort: |-
+    | | Qualitätsführer | Kostenführer |
+    |---|---|---|
+    | Produktqualität | überdurchschnittlich | durchschnittlich |
+    | Verpackung | attraktiv, mit Design | rationell, funktional |
+    | Kommunikation | imageorientierte Markenprofilierung | wenig |
+    | Vertrieb | persönlicher Verkauf, Service | günstige Vertriebswege |
+    | Preis | hoch | niedrig |
+    | Beispiel | Apple MacBook | MEDION Notebook |
+- typ: anwendung
+  folien: [11]
+  quelle: Kernidee 6 · Skript F. 68
+  deckt: [i6.vergleich]
+  frage: |-
+    Ein Hersteller verpackt **funktional**, wirbt **kaum** und verkauft über **günstige Vertriebswege**. Welche Strategie verfolgt er?
+  antwort: |-
+    **Kostenführerschaft**
+- typ: rueckwaerts
+  folien: [11]
+  quelle: Kernidee 6 · Skript F. 68
+  stern: true
+  deckt: [i6.namen]
+  frage: |-
+    **Präferenzstrategie** und **Differenzierungsstrategie** sind andere Namen für welche Strategie?
+  antwort: |-
+    Für die **Qualitätsführerschaft**.
+- typ: falle
+  folien: [11]
+  quelle: Kernidee 6 · nicht im Skript
+  deckt: [i6.klar]
+  frage: |-
+    Warum sollte ein Unternehmen **Qualitäts- und Kostenführerschaft** nicht beide halb verfolgen?
+  antwort: |-
+    Es ist dann für die einen **zu teuer** und für die anderen **zu gewöhnlich**.
+- typ: definition
+  folien: [11]
+  quelle: Kernidee 6 · nicht im Skript
+  deckt: [i6.nische]
+  frage: |-
+    Was ist eine **Nischenstrategie**?
+  antwort: |-
+    Der dritte Weg neben Qualitäts- und Kostenführerschaft: Sie konzentriert sich auf ein **enges Marktsegment**.
+- typ: aufzaehlung
+  folien: [12]
+  quelle: Kernidee 7 · Skript F. 71
+  stern: true
+  deckt: [i7.p]
+  frage: |-
+    Nenne die **vier P’s** mit deutschem Fachbegriff.
+  antwort: |-
+    - **Product:** Produktpolitik
+    - **Price:** Preis-/Konditionenpolitik
+    - **Place:** Distributionspolitik
+    - **Promotion:** Kommunikationspolitik
+- typ: klausurfrage
+  folien: [12]
+  quelle: Kernidee 7 · Skript F. 71 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i7.p, i7.beispiele, i7.inhalt]
+  w: W03
+  frage: |-
+    Nenne die **4 P’s** mit deutschem Fachbegriff und je zwei Beispielen.
+  antwort: |-
+    - **Product**, Produktpolitik: neues Produkt entwickeln, Varianten anbieten
+    - **Price**, Preis-/Konditionenpolitik: Preishöhe, Rabatte
+    - **Place**, Distributionspolitik: eigene Filialen, Verkauf über den Einzelhandel
+    - **Promotion**, Kommunikationspolitik: Mediawerbung, Sponsoring
+
+    {{bild:kap3_zf-marketing-mix|Marketing-Mix mit vier P’s}}
+- typ: maske
+  folien: [12]
+  quelle: Kernidee 7 · Skript F. 71
+  deckt: [i7.p, i7.inhalt]
+  frage: |-
+    Marketing-Mix: Wie heißen die **deutschen Fachbegriffe** A bis D?
+
+    {{bild:kap3_zf-marketing-mix-ohne-deutsch|Marketing-Mix, deutsche Begriffe verdeckt}}
+  antwort: |-
+    - **A** Produktpolitik
+    - **B** Distributionspolitik
+    - **C** Preis-/Konditionenpolitik
+    - **D** Kommunikationspolitik
+- typ: maske
+  folien: [12]
+  quelle: Kernidee 7 · Skript F. 71
+  deckt: [i7.p, i7.inhalt]
+  frage: |-
+    Marketing-Mix: Welches **P** steht bei A bis D?
+
+    {{bild:kap3_zf-marketing-mix-ohne-p|Marketing-Mix, englische Begriffe verdeckt}}
+  antwort: |-
+    - **A** Product
+    - **B** Place
+    - **C** Price
+    - **D** Promotion
+- typ: aufzaehlung
+  folien: [12]
+  quelle: Kernidee 7 · Skript F. 71
+  deckt: [i7.inhalt]
+  frage: |-
+    Was **regelt** jedes der vier P’s? Ein Stichwort je P.
+  antwort: |-
+    - **Product:** gestaltet das Leistungsprogramm
+    - **Price:** bestimmt die Gegenleistung der Kunden
+    - **Place:** regelt die direkte oder indirekte Versorgung der Kunden
+    - **Promotion:** umfasst alle Instrumente und Maßnahmen der Kommunikation
+- typ: anwendung
+  folien: [12]
+  quelle: Kernidee 7 · Skript F. 71
+  deckt: [i7.beispiele]
+  frage: |-
+    Zu welchem **P** gehört die Maßnahme? **a)** Sponsoring **b)** Rabatte **c)** eigene Filialen **d)** neue Varianten
+  antwort: |-
+    - **a)** Promotion
+    - **b)** Price
+    - **c)** Place
+    - **d)** Product
+- typ: fakt
+  folien: [12]
+  quelle: Kernidee 7 · Skript F. 71–72
+  deckt: [i7.mix]
+  frage: |-
+    Was ist der **Marketing-Mix**, und welche Bedingung müssen seine Teile erfüllen?
+  antwort: |-
+    Die Kombination der **vier P’s**. Sie müssen **zueinander und zur Strategie passen**.
+
+    Gegenbeispiel: Ein Qualitätsführer mit Billigpreisen wäre unglaubwürdig.
+- typ: fakt
+  folien: [12]
+  quelle: Kernidee 8 · Skript F. 73
+  deckt: [i8.herz]
+  frage: |-
+    Warum gilt die **Produktpolitik** als „Herz des Marketings“? Was gehört außer dem Produkt noch dazu?
+  antwort: |-
+    Ohne passende Leistung helfen weder Preis noch Werbung.
+
+    Dazu gehören auch **Zusatzleistungen** wie Montage und Reparatur.
+- typ: aufzaehlung
+  folien: [12]
+  quelle: Kernidee 8 · Skript F. 74
+  stern: true
+  deckt: [i8.felder]
+  frage: |-
+    Nenne die fünf **Aufgabenfelder der Produktpolitik**.
+  antwort: |-
+    1. Produktinnovation
+    2. Produktvariation
+    3. Produktdifferenzierung
+    4. Produktelimination
+    5. Programmgestaltung
+- typ: verwechslung
+  folien: [12]
+  quelle: Kernidee 8 · Skript F. 74
+  deckt: [i8.felder, i8.variation]
+  frage: |-
+    **Produktvariation** oder **Produktdifferenzierung**: Worin liegt der Unterschied?
+  antwort: |-
+    - **Variation ersetzt:** ein bestehendes Angebot wird weiterentwickelt (Golf 7 wird zu Golf 8)
+    - **Differenzierung ergänzt:** ein bestehendes Angebot wird aufgefächert (Golf GTI und Cabrio neben dem Golf)
+- typ: fakt
+  folien: [12]
+  quelle: Kernidee 8 · Skript F. 74
+  deckt: [i8.felder]
+  frage: |-
+    Was passiert bei **Produktinnovation** und was bei **Produktelimination**? Je ein Beispiel von VW.
+  antwort: |-
+    - **Innovation:** ein neues Angebot entwickeln, z. B. erster Golf (1974)
+    - **Elimination:** ein Angebot vom Markt nehmen, z. B. Ende des Cross-Golf
+- typ: anwendung
+  folien: [12]
+  quelle: Kernidee 8 · Skript F. 74
+  deckt: [i8.felder]
+  frage: |-
+    VW-Beispiele: Welches **Aufgabenfeld der Produktpolitik** ist es? **a)** Golf 7 wird zu Golf 8 **b)** Golf GTI neben dem Golf **c)** Golf, Sharan und Tiguan mit Varianten
+  antwort: |-
+    - **a)** Produktvariation
+    - **b)** Produktdifferenzierung
+    - **c)** Programmgestaltung
+- typ: verwechslung
+  folien: [12]
+  quelle: Kernidee 8 · Skript F. 74
+  deckt: [i8.breite]
+  frage: |-
+    Programmgestaltung: Was ist **Programmbreite**, was **Programmtiefe**?
+  antwort: |-
+    - **Breite:** Zahl der **Produktlinien**
+    - **Tiefe:** Zahl der **Varianten je Linie**
+- typ: anwendung
+  folien: [12]
+  quelle: Kernidee 8 · Skript F. 74
+  deckt: [i8.breite]
+  frage: |-
+    Ein Hersteller führt **Bohrmaschinen, Sägen und Schleifer** mit je **6 Varianten**. Wie groß sind Programmbreite und Programmtiefe?
+  antwort: |-
+    - **Breite:** 3 Produktlinien
+    - **Tiefe:** 6 Varianten je Linie
+- typ: fakt
+  folien: [12]
+  quelle: Kernidee 8 · Skript F. 75
+  deckt: [i8.variation]
+  frage: |-
+    Welches Mittel der Produktpolitik ist in **gesättigten Märkten** am wichtigsten? Beispiel?
+  antwort: |-
+    Die **Produktdifferenzierung**, etwa mit immer neuen Chips-Sorten.
+- typ: verwechslung
+  folien: [12]
+  quelle: Kernidee 8 · Skript F. 68, 74, 90
+  stern: true
+  deckt: [i8.dreimal]
+  frage: |-
+    Dreimal „Differenzierung“: Was bedeuten **Differenzierungsstrategie**, **Produktdifferenzierung** und **Preisdifferenzierung**?
+  antwort: |-
+    - **Differenzierungsstrategie:** anderer Name für die Qualitätsführerschaft
+    - **Produktdifferenzierung:** mehrere Varianten eines Produkts
+    - **Preisdifferenzierung:** gleiche Leistung zu verschiedenen Preisen
+- typ: definition
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.def]
+  frage: |-
+    Was zeigt der **Produktlebenszyklus**, und aus welchen zwei großen Phasen besteht er?
+  antwort: |-
+    Er zeigt **Umsatz und Gewinn** eines Produkts von der Idee bis zum Ende.
+
+    Er besteht aus der **Innovationsphase** und der **Marktphase** mit fünf Abschnitten.
+- typ: aufzaehlung
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  stern: true
+  deckt: [i9.phasen]
+  frage: |-
+    Nenne die fünf Abschnitte der **Marktphase** im Produktlebenszyklus.
+  antwort: |-
+    Einführung → Wachstum → Reife → Sättigung → Rückgang
+- typ: maske
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.phasen, i9.skizze]
+  frage: |-
+    Produktlebenszyklus: Wie heißen die Phasen **1 bis 6**?
+
+    {{bild:kap3_zf-lebenszyklus-kurve-ohne-phasen|Produktlebenszyklus, Phasen verdeckt}}
+  antwort: |-
+    1 Innovation · 2 Einführung · 3 Wachstum · 4 Reife · 5 Sättigung · 6 Rückgang
+- typ: maske
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.punkte, i9.skizze]
+  frage: |-
+    Produktlebenszyklus: Wie heißen die drei Zeitpunkte **1, 2 und 3**?
+
+    {{bild:kap3_zf-lebenszyklus-kurve-ohne-punkte|Produktlebenszyklus, Zeitpunkte verdeckt}}
+  antwort: |-
+    - **1** Markteintritt
+    - **2** Break-Even-Point
+    - **3** Pay-off-Time
+- typ: maske
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.skizze]
+  frage: |-
+    Produktlebenszyklus: Welche Größe zeigt die gestrichelte Kurve **1**, welche die durchgezogene Kurve **2**?
+
+    {{bild:kap3_zf-lebenszyklus-kurve-ohne-kurven|Produktlebenszyklus, Kurvennamen verdeckt}}
+  antwort: |-
+    - **1** Umsatz
+    - **2** Gewinn, Cash-Flow
+- typ: skizze
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.skizze, i9.phasen, i9.punkte]
+  frage: |-
+    Zeichne den **Produktlebenszyklus**: Umsatz- und Gewinnkurve, sechs Phasen, drei Zeitpunkte, Flächen A und B.
+  antwort: |-
+    {{bild:kap3_zf-lebenszyklus|Produktlebenszyklus vollständig}}
+- typ: fakt
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.phasen]
+  frage: |-
+    Produktlebenszyklus: Was kennzeichnet **Innovation** und **Einführung**?
+  antwort: |-
+    - **Innovation:** Entwicklung, nur Ausgaben
+    - **Einführung:** kaum bekannt, teures Marketing, Anlaufverluste
+- typ: fakt
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.phasen]
+  frage: |-
+    Produktlebenszyklus: Was kennzeichnet **Wachstum** und **Reife**?
+  antwort: |-
+    - **Wachstum:** Bekanntheit steigt, erste Gewinne, Konkurrenz kommt
+    - **Reife:** Kampf um Marktanteile, Preise und Gewinn sinken
+- typ: fakt
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.phasen]
+  frage: |-
+    Produktlebenszyklus: Was kennzeichnet **Sättigung** und **Rückgang**?
+  antwort: |-
+    - **Sättigung:** Umsatz am Maximum, Gewinn sinkt weiter
+    - **Rückgang:** Umsatz sinkt bis zur Elimination
+- typ: falle
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.phasen, i9.skizze]
+  frage: |-
+    Der **Umsatz** ist in der Sättigung am höchsten. Gilt das auch für den **Gewinn**?
+  antwort: |-
+    **Nein.** Der Gewinn hat seinen Höhepunkt schon am Übergang vom Wachstum zur Reife und sinkt danach.
+- typ: definition
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  stern: true
+  deckt: [i9.punkte]
+  frage: |-
+    Was ist die **Time-to-Market**?
+  antwort: |-
+    „Zeit von der Idee bis zum Markteintritt“
+- typ: verwechslung
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  stern: true
+  deckt: [i9.punkte, i9.flaechen]
+  w: W06
+  frage: |-
+    Was unterscheidet **Break-Even-Point** und **Pay-off-Time**?
+  antwort: |-
+    - **Break-Even-Point:** „Ab hier macht das Produkt laufend Gewinn.“ Alte Verluste sind noch offen.
+    - **Pay-off-Time:** „Das eingesetzte Kapital ist zurückgeflossen.“ Der Gewinn B ist so groß wie der Kapitalbedarf A.
+- typ: fakt
+  folien: [13]
+  quelle: Kernidee 9 · Skript F. 78
+  deckt: [i9.flaechen]
+  frage: |-
+    Produktlebenszyklus: Was bedeuten die Flächen **A** und **B**, und wann sind sie gleich groß?
+
+    {{bild:kap3_zf-lebenszyklus-kurve|Produktlebenszyklus mit Flächen A und B}}
+  antwort: |-
+    - **A:** Kapitalbedarf (aufgelaufene Verluste)
+    - **B:** Gewinn seit dem Break-Even-Point
+
+    Gleich groß sind sie zur **Pay-off-Time**.
+- typ: definition
+  folien: [13]
+  quelle: Kernidee 10 · Skript F. 82
+  stern: true
+  deckt: [i10.wege]
+  frage: |-
+    Was heißt **direkter Vertrieb**? Nenne Beispiele.
+  antwort: |-
+    „Der Hersteller verkauft mit eigenen Vertriebsorganen.“
+
+    Dazu zählen Außendienst, Filialen und eigener Online-Shop.
+- typ: definition
+  folien: [13]
+  quelle: Kernidee 10 · Skript F. 82
+  stern: true
+  deckt: [i10.wege]
+  frage: |-
+    Was heißt **indirekter Vertrieb**?
+  antwort: |-
+    „Selbstständige Absatzmittler übernehmen den Verkauf.“
+- typ: maske
+  folien: [13]
+  quelle: Kernidee 10 · Skript F. 83
+  deckt: [i10.wege, i10.stufen]
+  frage: |-
+    Welche Vertriebsart zeigt **A**, welche **B**?
+
+    {{bild:kap3_zf-vertriebswege-ohne-arten|Vertriebswege, Arten verdeckt}}
+  antwort: |-
+    - **A** Direkter Vertrieb
+    - **B** Indirekter Vertrieb
+- typ: maske
+  folien: [13]
+  quelle: Kernidee 10 · Skript F. 83
+  deckt: [i10.stufen]
+  frage: |-
+    Vertriebswege: Wer steht bei **A bis D** zwischen Hersteller und Kunde?
+
+    {{bild:kap3_zf-vertriebswege-ohne-stufen|Vertriebswege, Zwischenstufen verdeckt}}
+  antwort: |-
+    - **A** eigene Filiale
+    - **B** Einzelhandel
+    - **C** Großhandel
+    - **D** Einzelhandel
+
+    {{bild:kap3_zf-vertriebswege|Vertriebswege vollständig}}
+- typ: anwendung
+  folien: [13]
+  quelle: Kernidee 10 · Skript F. 83
+  deckt: [i10.stufen]
+  frage: |-
+    Direkt, indirekt einstufig oder indirekt mehrstufig? **a)** Miele über MediaMarkt **b)** Apple Store **c)** Coca-Cola über Tankstellen **d)** bett1.de
+  antwort: |-
+    - **a)** indirekt, einstufig (nur Einzelhandel)
+    - **b)** direkt (eigene Filiale)
+    - **c)** indirekt, mehrstufig (Groß- und Einzelhandel)
+    - **d)** direkt (vom Hersteller zum Kunden)
+- typ: definition
+  folien: [13]
+  quelle: Kernidee 10 · Skript F. 84
+  stern: true
+  deckt: [i10.multi]
+  frage: |-
+    Was ist **Multichannel-Vertrieb**, wozu dient er, und wer macht es so?
+  antwort: |-
+    „direkte und indirekte Kanäle laufen parallel“, um den Markt besser auszuschöpfen.
+
+    Beispiel adidas: eigene Stores und Intersport.
+- typ: verwechslung
+  folien: [13]
+  quelle: Kernidee 10 · Skript F. 81
+  deckt: [i10.mittler]
+  frage: |-
+    **Absatzmittler** oder **Absatzhelfer**: Worin liegt der Unterschied? Beispiele?
+  antwort: |-
+    - **Absatzmittler** kaufen und verkaufen die Ware **selbst**: Groß- und Einzelhandel
+    - **Absatzhelfer** unterstützen **nur**: Handelsvertreter, Makler, Logistiker
+- typ: verwechslung
+  folien: [13]
+  quelle: Kernidee 10 · Skript F. 79–80
+  deckt: [i10.seiten]
+  frage: |-
+    Distribution hat zwei Seiten: Was ist die **akquisitorische**, was die **logistische** Distribution?
+  antwort: |-
+    - **akquisitorisch:** Verkauf der Ware
+    - **logistisch:** Verteilung der Ware (Lager, Auftragsabwicklung, Transport)
+- typ: fakt
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 86
+  deckt: [i11.rolle]
+  frage: |-
+    Was macht den **Preis** im Marketing-Mix besonders?
+  antwort: |-
+    Kein anderes Instrument lässt sich so **schnell ändern** und wirkt so **direkt auf den Gewinn**.
+- typ: aufzaehlung
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 85
+  deckt: [i11.rolle]
+  frage: |-
+    Zur Preispolitik gehören auch **Konditionen**. Nenne vier.
+  antwort: |-
+    Rabatte · Skonti · Finanzierung · Lieferzeit
+- typ: formel
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 87
+  stern: true
+  deckt: [i11.paf]
+  frage: |-
+    **Preis-Absatz-Funktion**: Formel, und was zeigt sie?
+  antwort: |-
+    **p = a − b · x**
+
+    Sie zeigt, welche Menge x beim Preis p nachgefragt wird.
+- typ: maske
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 87
+  deckt: [i11.paf]
+  frage: |-
+    Preis-Absatz-Funktion: Wie heißen die Schnittpunkte mit den Achsen, **A** und **B**? Was bedeuten sie?
+
+    {{bild:kap3_zf-preis-absatz-funktion-ohne-punkte|Preis-Absatz-Funktion, Achsenpunkte verdeckt}}
+  antwort: |-
+    - **A** Prohibitivpreis: Hier kauft niemand mehr.
+    - **B** Sättigungsmenge: Hier ist der Preis null.
+- typ: rechnen
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 87
+  deckt: [i11.paf]
+  frage: |-
+    Preis-Absatz-Funktion **p = 120 − 0,4 · x** (p in €, x in Stück). Bestimme **Prohibitivpreis** und **Sättigungsmenge**.
+  antwort: |-
+    - Prohibitivpreis (x = 0): p = **120 €**
+    - Sättigungsmenge (p = 0): x = 120 / 0,4 = **300 Stück**
+
+    {{bild:kap3_zf-preis-absatz-funktion|Preis-Absatz-Funktion}}
+  rechnung:
+  - {art: formel, formel: 120-0.4*0, ergebnis: 120 €}
+  - {art: formel, formel: 120/0.4, ergebnis: 300 Stück}
+- typ: definition
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 88
+  stern: true
+  deckt: [i11.elastizitaet]
+  frage: |-
+    Was gibt die **Preiselastizität der Nachfrage** an? (Wortlaut)
+  antwort: |-
+    „wie stark sich die Absatzmenge bei einer Preisänderung verändert“
+- typ: formel
+  folien: [14]
+  quelle: Kernidee 11 · nicht im Skript
+  stern: true
+  deckt: [i11.elastizitaet]
+  frage: |-
+    **Preiselastizität ε**: Formel?
+  antwort: |-
+    **ε = Mengenänderung in % / Preisänderung in %**
+- typ: fakt
+  folien: [14]
+  quelle: Kernidee 11 · nicht im Skript
+  deckt: [i11.arten]
+  frage: |-
+    Bei welchen Werten der **Preiselastizität ε** ist die Nachfrage unelastisch, bei welchen elastisch?
+  antwort: |-
+    - **unelastisch:** zwischen 0 und −1
+    - **elastisch:** unter −1 (z. B. −5)
+- typ: maske
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 88
+  stern: true
+  deckt: [i11.arten]
+  frage: |-
+    Preis +2 %: Ist diese Nachfrage **elastisch oder unelastisch**? Wie reagiert die Menge, und bei welchen Gütern ist das typisch?
+
+    {{bild:kap3_zf-nachfrage-a|Steile Nachfragekurve, Menge 100 auf 99}}
+  antwort: |-
+    **Unelastisch:** Die Menge reagiert kaum (−1 %).
+
+    Beispiel: Medikamente
+- typ: maske
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 88
+  stern: true
+  deckt: [i11.arten]
+  frage: |-
+    Preis +2 %: Ist diese Nachfrage **elastisch oder unelastisch**? Wie reagiert die Menge, und bei welchen Gütern ist das typisch?
+
+    {{bild:kap3_zf-nachfrage-b|Flache Nachfragekurve, Menge 100 auf 90}}
+  antwort: |-
+    **Elastisch:** Die Menge reagiert stark (−10 %).
+
+    Beispiel: Güter des täglichen Bedarfs
+- typ: rechnen
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 88
+  deckt: [i11.elastizitaet, i11.arten]
+  frage: |-
+    Der Preis steigt um **2 %**. Die Menge fällt **a)** um 1 %, **b)** um 10 %. Berechne ε und deute.
+  antwort: |-
+    - **a)** −1 % / 2 % = **−0,5** → unelastisch
+    - **b)** −10 % / 2 % = **−5** → elastisch
+  rechnung:
+  - {art: formel, formel: -1/2, ergebnis: '−0,5'}
+  - {art: formel, formel: -10/2, ergebnis: −5}
+- typ: rechnen
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 88
+  deckt: [i11.folgen]
+  frage: |-
+    Der Preis steigt von **10,00 € auf 10,20 €**. Die Menge fällt von 100 auf **a)** 99, **b)** 90 Stück. Wie ändert sich der **Umsatz** (vorher 1.000 €)?
+  antwort: |-
+    - **a)** 99 · 10,20 € = **1.009,80 €** → steigt (unelastisch)
+    - **b)** 90 · 10,20 € = **918 €** → sinkt (elastisch)
+  rechnung:
+  - {art: formel, formel: 99*10.2, ergebnis: '1.009,80 €'}
+  - {art: formel, formel: 90*10.2, ergebnis: 918 €}
+- typ: klausurfrage
+  folien: [14]
+  quelle: Kernidee 11 · Skript F. 88
+  stern: true
+  deckt: [i11.folgen]
+  w: W07
+  frage: |-
+    Wann **steigert** eine Preiserhöhung den Umsatz, wann **senkt** sie ihn?
+  antwort: |-
+    - **Unelastische Nachfrage:** „Eine Preiserhöhung steigert den Umsatz“, weil die Menge kaum reagiert.
+    - **Elastische Nachfrage:** „Eine Preiserhöhung senkt den Umsatz“, weil die Menge stark fällt. Hier lohnt eher eine Preissenkung.
+- typ: fakt
+  folien: [14]
+  quelle: Kernidee 11 · nicht im Skript
+  deckt: [i11.marke]
+  frage: |-
+    Wie wirken **starke Marken** auf die Nachfrage und den Preisspielraum?
+  antwort: |-
+    Sie machen die Nachfrage **unelastischer** und schaffen Raum für **höhere Preise**.
+- typ: aufzaehlung
+  folien: [14]
+  quelle: Kernidee 12 · Skript F. 89
+  stern: true
+  deckt: [i12.drei]
+  frage: |-
+    Welche drei Wege gibt es, den **Preis festzulegen**?
+  antwort: |-
+    - **Kostenorientiert:** Die Selbstkosten bestimmen, wie tief der Preis sinken darf.
+    - **Kundenorientiert:** Preisverhalten und Zahlungsbereitschaft der Kunden zählen.
+    - **Wettbewerbsorientiert:** Marktpreis übernehmen, unterbieten oder überbieten.
+- typ: verwechslung
+  folien: [14]
+  quelle: Kernidee 12 · Skript F. 89
+  stern: true
+  deckt: [i12.untergrenze]
+  w: W08
+  frage: |-
+    Welche **Preisuntergrenze** gilt kurzfristig, welche langfristig?
+  antwort: |-
+    - **kurzfristig:** variable Kosten je Stück. Reicht für Zusatzaufträge bei freier Kapazität.
+    - **langfristig:** variable + fixe Kosten je Stück (Gewinnschwelle).
+- typ: rechnen
+  folien: [14]
+  quelle: Kernidee 12 · Skript F. 89
+  deckt: [i12.untergrenze]
+  frage: |-
+    **12.000 Motoren**, 300 € variable Kosten je Stück, 1,8 Mio. € Fixkosten. Berechne beide **Preisuntergrenzen**.
+  antwort: |-
+    - kurzfristig: **300 €** (nur variable Kosten)
+    - langfristig: 300 € + 1.800.000 € / 12.000 Stk = 300 € + 150 € = **450 €**
+  rechnung:
+  - {art: formel, formel: '300', ergebnis: 300 €}
+  - {art: formel, formel: 300+1800000/12000, ergebnis: 450 €}
+- typ: anwendung
+  folien: [14]
+  quelle: Kernidee 12 · Skript F. 89
+  deckt: [i12.untergrenze]
+  frage: |-
+    Variable Kosten 300 €/Stk, langfristige Preisuntergrenze 450 €/Stk, **Kapazität ist frei**. Ein Kunde bietet einmalig **340 €**. Annehmen?
+  antwort: |-
+    **Ja, kurzfristig lohnt es sich.** 340 € liegen über den variablen Kosten, jedes Stück bringt 40 € zur Deckung der Fixkosten. Dauerhaft reicht der Preis nicht.
+  rechnung:
+  - {art: formel, formel: 340-300, ergebnis: 40 €}
+- typ: definition
+  folien: [14]
+  quelle: Kernidee 12 · Skript F. 90
+  stern: true
+  deckt: [i12.differenzierung]
+  frage: |-
+    Was heißt **Preisdifferenzierung**, und was ist ihr Zweck? (Wortlaut)
+  antwort: |-
+    „dieselbe Leistung zu unterschiedlichen Preisen anzubieten, um unterschiedliche Zahlungsbereitschaften auszunutzen und den Gewinn zu steigern“
+- typ: fakt
+  folien: [14]
+  quelle: Kernidee 12 · Skript F. 90
+  deckt: [i12.differenzierung]
+  frage: |-
+    Nenne das Cola-Beispiel für **Preisdifferenzierung**.
+  antwort: |-
+    Eine Cola kostete 2008 im **Supermarkt 0,89 €** und in der **Minibar 5,00 €**.
+- typ: aufzaehlung
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 92 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i13.ziele]
+  w: W04
+  frage: |-
+    Nenne die drei **Beeinflussungsziele der Kommunikation**.
+  antwort: |-
+    1. Aktualität
+    2. Information
+    3. Emotion
+- typ: fakt
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 92
+  deckt: [i13.ziele]
+  frage: |-
+    Kommunikation: Wann sind **Aktualität**, **Information** und **Emotion** wichtig?
+  antwort: |-
+    - **Aktualität:** immer nötig. Die Werbung wird wahrgenommen und erinnert.
+    - **Information:** bei unbekannten Angeboten und rationalen Kaufgründen.
+    - **Emotion:** bei austauschbaren Produkten. Das Gefühl macht die Marke erkennbar.
+- typ: anwendung
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 92
+  deckt: [i13.ziele]
+  frage: |-
+    Welches Beeinflussungsziel steht im Vordergrund? **a)** Mineralwasser unter vielen gleichen Marken **b)** neuartige Wärmepumpe
+  antwort: |-
+    - **a)** Emotion (austauschbares Produkt)
+    - **b)** Information (unbekanntes Angebot, rationale Kaufgründe)
+
+    Aktualität ist bei beiden nötig.
+- typ: aufzaehlung
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 93
+  deckt: [i13.instrumente]
+  frage: |-
+    Nenne die sechs **Kommunikationsinstrumente** aus der Übersicht.
+  antwort: |-
+    Mediawerbung · Direct Marketing · Messen, Ausstellungen · Social Media · Sponsoring · Product Placement
+- typ: verwechslung
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 93
+  deckt: [i13.instrumente]
+  frage: |-
+    **Mediawerbung** oder **Direct Marketing**: Worin liegt der Unterschied? Beispiele?
+  antwort: |-
+    - **Mediawerbung:** öffentlich, an viele zugleich (Fernsehen, Print, Banner)
+    - **Direct Marketing:** gezielt an Einzelne, will einen Dialog (Mailing, Katalog)
+- typ: verwechslung
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 93
+  deckt: [i13.instrumente]
+  frage: |-
+    **Sponsoring** oder **Product Placement**: Worin liegt der Unterschied? Beispiele?
+  antwort: |-
+    - **Sponsoring:** fördert Sport, Kultur oder Soziales (Volkswagen beim DFB-Pokal)
+    - **Product Placement:** Produkt als Teil von Film oder Serie (Audi in „I, Robot“)
+- typ: fakt
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 93
+  deckt: [i13.instrumente]
+  frage: |-
+    Was kennzeichnet **Messen und Ausstellungen** und was **Social Media**? Je ein Beispiel.
+  antwort: |-
+    - **Messen, Ausstellungen:** viele Anbieter an einem Ort (Hannover Messe)
+    - **Social Media:** Austausch auf Onlineplattformen (YouTube, TikTok)
+- typ: aufzaehlung
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 94
+  stern: true
+  deckt: [i13.auswahl]
+  frage: |-
+    Nach welchen vier **Kriterien** wählt man Kommunikationsinstrumente aus?
+  antwort: |-
+    1. Kommunikationsziel
+    2. angesprochene Sinne
+    3. Reichweite
+    4. Kosten je Kontakt
+- typ: rechnen
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 94
+  deckt: [i13.tkp]
+  frage: |-
+    Eine Anzeige kostet **6.900 €** und erreicht **46.000 Leser**. Berechne den **Tausender-Kontaktpreis**.
+  antwort: |-
+    Kosten / Kontakte · 1.000 = 6.900 / 46.000 · 1.000 = **150 €** je 1.000 Kontakte
+  rechnung:
+  - {art: formel, formel: 6900/46000*1000, ergebnis: 150 €}
+- typ: rechnen
+  folien: [15]
+  quelle: Kernidee 13 · Skript F. 94
+  deckt: [i13.tkp]
+  frage: |-
+    Zeitschrift A: **4.800 € bei 40.000 Lesern**. Zeitschrift B: **9.000 € bei 90.000 Lesern**. Welche ist je Kontakt günstiger?
+  antwort: |-
+    - A: 4.800 / 40.000 · 1.000 = **120 €**
+    - B: 9.000 / 90.000 · 1.000 = **100 €** → **B ist günstiger**, obwohl die Anzeige mehr kostet.
+  rechnung:
+  - {art: formel, formel: 4800/40000*1000, ergebnis: 120 €}
+  - {art: formel, formel: 9000/90000*1000, ergebnis: 100 €}
+- typ: verwechslung
+  folien: [15]
+  quelle: Kernidee 14 · Skript F. 98
+  stern: true
+  deckt: [i14.def]
+  frage: |-
+    Marketing-Controlling: **Effektivität** oder **Effizienz**? Welche Frage stellt welche Größe?
+  antwort: |-
+    - **Effektivität:** „Ist das Ziel erreicht?“
+    - **Effizienz:** „Wie gut ist das Ergebnis gemessen am Aufwand?“
+- typ: aufzaehlung
+  folien: [15]
+  quelle: Kernidee 14 · Skript F. 98
+  deckt: [i14.kennzahlen]
+  frage: |-
+    Marketing-Controlling: Nenne je eine Kennzahl für **Effektivität** und **Effizienz** bei Marketingpotenzial, Marketingerfolg und wirtschaftlichem Erfolg.
+  antwort: |-
+    | Bereich | Effektivität | Effizienz |
+    |---|---|---|
+    | Marketingpotenzial | Kundenzufriedenheit | erzielte Kontakte / Kosten der Werbeaktion |
+    | Marketingerfolg | Anzahl der Neukunden | Angebote pro Auftrag (möglichst wenige) |
+    | Wirtschaftlicher Erfolg | Umsatz pro Kundengruppe | Gewinn pro Kundengruppe |
+- typ: anwendung
+  folien: [15]
+  quelle: Kernidee 14 · Skript F. 98
+  deckt: [i14.kennzahlen]
+  frage: |-
+    Effektivität oder Effizienz? **a)** Anzahl der Neukunden **b)** Gewinn pro Kundengruppe **c)** Angebote pro Auftrag
+  antwort: |-
+    - **a)** Effektivität
+    - **b)** Effizienz
+    - **c)** Effizienz (möglichst wenige Angebote je Auftrag)

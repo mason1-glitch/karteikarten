@@ -1,0 +1,1565 @@
+# BWL Zusammenfassung Kapitel 6: Rechnungswesen
+# Quelle: „BWL: Das Wichtigste aus Kapitel 1 bis 6“ (36 Seiten); Folienangaben (F.) = Vorlesungsskript WiSe 2026/27.
+# Bauen:  python3 werkzeuge/karten.py bauen bwl/quellen/kap6_zusammenfassung_karten.yaml
+# Prüfen: python3 werkzeuge/karten.py pruefen bwl/quellen/kap6_zusammenfassung_karten.yaml --skript <zusammenfassung.pdf> --urls
+fach: bwl
+csv: bwl/karten/kap6_zusammenfassung-rechnungswesen.csv
+matrix: bwl/quellen/kap6_zusammenfassung_abdeckung.md
+titel: 'BWL Zusammenfassung Kapitel 6: Rechnungswesen'
+folien_praefix: Zsf. S.
+fragen_titel: Selbsttest-Fragen (Seite 36)
+inhalte:
+- {id: faden, folie: 29, text: 'Roter Faden: Messen → Abschließen → Verteilen → Kalkulieren → Entscheiden'}
+- {id: i1.def, folie: 29, text: Definition betriebliches Rechnungswesen}
+- {id: i1.vergleich, folie: 29, text: Externes und internes Rechnungswesen im Vergleich}
+- {id: i2.def, folie: 29, text: 'Controlling: Definition und Zuordnung'}
+- {id: i2.regelkreis, folie: 29, text: Regelkreis in sechs Schritten}
+- {id: i2.groessen, folie: 29, text: 'Führungs-, Regel-, Stellgröße, Regelstrecke, Störungen'}
+- {id: i2.rendite, folie: 29, text: Umsatzrendite im Regelkreis}
+- {id: i3.def, folie: 30, text: 'Jahresabschluss: Bestandteile'}
+- {id: i3.fibu, folie: 30, text: Finanzbuchhaltung}
+- {id: i3.aufgaben, folie: 30, text: Drei Aufgaben des Jahresabschlusses}
+- {id: i3.pflicht, folie: 30, text: Wer stellt was auf}
+- {id: i4.def, folie: 30, text: Bilanz als Zeitpunktrechnung}
+- {id: i4.aufbau, folie: 30, text: 'Aktiva und Passiva, fünf Hauptposten'}
+- {id: i4.posten, folie: 30, text: Unterposten der Bilanz}
+- {id: i4.mittel, folie: 30, text: Mittelverwendung und Mittelherkunft}
+- {id: i4.regeln, folie: 30, text: 'Summengleichheit, Fremdkapital, Reihenfolge der Aktiva'}
+- {id: i5.def, folie: 31, text: GuV als Zeitraumrechnung}
+- {id: i5.bindeglied, folie: 31, text: GuV verbindet zwei Bilanzen}
+- {id: i5.schema, folie: 31, text: Staffelform vom Betriebsergebnis zum Jahresüberschuss}
+- {id: i5.gewinn, folie: 31, text: 'Gewinn und Verlust, Wirkung auf das Eigenkapital'}
+- {id: i5.ao, folie: 31, text: Außerordentliches Ergebnis}
+- {id: i6.paare, folie: 31, text: Vier Begriffspaare und ihre Bestände}
+- {id: i6.bestaende, folie: 31, text: 'Zahlungsmittelbestand, Geldvermögen, Betriebsvermögen'}
+- {id: i6.auftrag, folie: 31, text: Ein Auftrag Schritt für Schritt}
+- {id: i6.spende, folie: 31, text: 'Aufwand, aber keine Kosten'}
+- {id: i7.def, folie: 32, text: 'Abschreibungen: Definition'}
+- {id: i7.arten, folie: 32, text: Bilanzielle und kalkulatorische Abschreibung}
+- {id: i7.ursachen, folie: 32, text: Ursachen der Wertminderung}
+- {id: i7.verfahren, folie: 32, text: Vier Abschreibungsverfahren}
+- {id: i7.linear, folie: 32, text: 'Lineare Abschreibung: Formel, Buchwert, Beurteilung'}
+- {id: i8.def, folie: 32, text: 'KLR: Definition'}
+- {id: i8.kostenleistung, folie: 32, text: Kosten und Leistung}
+- {id: i8.stufen, folie: 32, text: Drei Stufen der KLR}
+- {id: i8.wege, folie: 32, text: 'Weg der Einzel-, Sondereinzel- und Gemeinkosten'}
+- {id: i8.aufgaben, folie: 32, text: Aufgaben der KLR}
+- {id: i9.einzelgemein, folie: 33, text: Einzelkosten und Gemeinkosten}
+- {id: i9.sonder, folie: 33, text: Sondereinzelkosten}
+- {id: i9.variabelfix, folie: 33, text: Variable und fixe Kosten}
+- {id: i9.verlaeufe, folie: 33, text: Fünf Kostenverläufe}
+- {id: i9.unabhaengig, folie: 33, text: Beide Kriterien sind unabhängig}
+- {id: i10.prinzipien, folie: 33, text: Drei Kostenverrechnungsprinzipien}
+- {id: i10.zeit, folie: 33, text: 'Ist-, Normal-, Plankosten'}
+- {id: i10.umfang, folie: 33, text: Voll- und Teilkostenrechnung}
+- {id: i11.stelle, folie: 34, text: Kostenstelle und BAB}
+- {id: i11.formel, folie: 34, text: 'Zuschlagssatz: Formel'}
+- {id: i11.grundlagen, folie: 34, text: Zuschlagsgrundlagen und Beispiele der Gemeinkosten}
+- {id: i11.beispiel, folie: 34, text: Zuschlagssätze berechnen}
+- {id: i12.schema, folie: 34, text: Schema der Zuschlagskalkulation}
+- {id: i12.regal, folie: 34, text: Beispiel Regal}
+- {id: i12.auftrag, folie: 34, text: Beispiel mit Sondereinzelkosten}
+- {id: i12.fehler, folie: 34, text: Rechenfehler im Skript (F. 207)}
+- {id: i13.aufgabe, folie: 35, text: PC-Aufgabe in vier Schritten}
+- {id: i14.schwaeche, folie: 35, text: Schwäche der Zuschlagskalkulation}
+- {id: i14.verfeinerung, folie: 35, text: Aufteilung der Fertigungsgemeinkosten}
+- {id: i14.formel, folie: 35, text: 'Maschinenstundensatz: Formel'}
+- {id: i14.kostenarten, folie: 35, text: Kostenarten der Maschine und ihre Berechnung}
+- {id: i14.beispiel, folie: 35, text: Rechenbeispiel Maschinenstundensatz}
+- {id: i14.auslastung, folie: 35, text: Einfluss der Auslastung}
+- {id: i15.def, folie: 36, text: 'Deckungsbeitrag: Definition und Einsatz'}
+- {id: i15.formeln, folie: 36, text: DB und Betriebserfolg}
+- {id: i15.bild, folie: 36, text: Vom Erlös zum Gewinn}
+- {id: i15.tabelle, folie: 36, text: Programm mit vier Produkten}
+- {id: i15.vollkosten, folie: 36, text: Vollkosten führen in die Irre}
+- {id: i15.frist, folie: 36, text: Kurzfristig und langfristig}
+- {id: i15.breakeven, folie: 36, text: Gewinnschwelle}
+wiederholungsfragen:
+- {id: W01, folie: 171–172, frage: 'Welche beiden wesentlichen Elemente umfasst der Jahresabschluss?', braucht: [
+    i3.def]}
+- {id: W02, folie: '170', frage: 'Welche Aufgaben erfüllt der Jahresabschluss?', braucht: [i3.aufgaben]}
+- {id: W03, folie: 173–174, frage: 'Was versteht man unter einer Bilanz? Erläutere grob den Aufbau.', braucht: [
+    i4.def, i4.aufbau]}
+- {id: W04, folie: 175–176, frage: 'Was versteht man unter der Gewinn- und Verlustrechnung?', braucht: [i5.def,
+    i5.bindeglied, i5.gewinn]}
+- {id: W05, folie: 180–183, frage: 'Was versteht man unter Abschreibungen?', braucht: [i7.def, i7.arten, i7.verfahren]}
+- {id: W06, folie: 184–186, frage: 'Was versteht man unter Kosten- und Leistungsrechnung?', braucht: [i8.def, i8.stufen]}
+- {id: W07, folie: 190–191, frage: Erläutere die Begriffe Einzelkosten und Gemeinkosten., braucht: [i9.einzelgemein]}
+- {id: W08, folie: '194', frage: Nenne zwei Kostenverrechnungsprinzipien., braucht: [i10.prinzipien]}
+- {id: W09, folie: 207–211, frage: Führe eine einfache Zuschlagskalkulation durch., braucht: [i12.schema, i12.regal]}
+- {id: W10, folie: 220–222, frage: 'Was ist ein Deckungsbeitrag und wie wird er berechnet?', braucht: [i15.def,
+    i15.formeln]}
+karten:
+- typ: aufzaehlung
+  folien: [29]
+  quelle: Überblick
+  deckt: [faden]
+  frage: |-
+    Kapitel 6 in fünf Stationen: Wie führt der rote Faden vom **Messen** bis zum **Entscheiden**?
+  antwort: |-
+    1. **Messen:** Geld- und Leistungsströme werden zu Zahlen.
+    2. **Abschließen:** Bilanz und GuV zeigen Vermögen und Erfolg.
+    3. **Verteilen:** Die Kostenrechnung ordnet Kosten Produkten zu.
+    4. **Kalkulieren:** Aus den Selbstkosten wird ein Preis.
+    5. **Entscheiden:** Der Deckungsbeitrag zeigt, was sich lohnt.
+- typ: definition
+  folien: [29]
+  quelle: Kernidee 1 · Skript F. 165
+  stern: true
+  deckt: [i1.def]
+  frage: |-
+    Was macht das **betriebliche Rechnungswesen**? (Wortlaut)
+  antwort: |-
+    Es „erfasst, verarbeitet und überwacht alle Geld- und Leistungsströme des Betriebs nach Menge und Wert“.
+- typ: verwechslung
+  folien: [29]
+  quelle: Kernidee 1 · Skript F. 169–170
+  stern: true
+  deckt: [i1.vergleich]
+  frage: |-
+    **Externes** oder **internes Rechnungswesen**: Welche Rechnungen gehören wohin, und womit rechnen sie?
+  antwort: |-
+    - **extern:** Bilanz, Gewinn- und Verlustrechnung; rechnet mit **Aufwand und Ertrag**
+    - **intern:** Kosten- und Leistungsrechnung (KLR), Finanz- und Investitionsrechnung; rechnet mit **Kosten und Leistungen**
+- typ: verwechslung
+  folien: [29]
+  quelle: Kernidee 1 · Skript F. 170
+  stern: true
+  deckt: [i1.vergleich]
+  frage: |-
+    Welchen **Zweck** hat das externe, welchen das interne Rechnungswesen? (je drei Begriffe)
+  antwort: |-
+    - **extern:** Zahlungsbemessung, Information, Dokumentation
+    - **intern:** Planung, Steuerung, Kontrolle
+- typ: fakt
+  folien: [29]
+  quelle: Kernidee 1 · Skript F. 169–170
+  deckt: [i1.vergleich]
+  frage: |-
+    Wen informiert das **externe**, wen das **interne** Rechnungswesen, und welche Vorschriften gelten?
+  antwort: |-
+    - **extern:** Leitung und Außenstehende; Handels- und Steuerrecht, US-GAAP, IFRS
+    - **intern:** Leitung und Mitarbeiter; keine Vorschriften, frei gestaltbar
+- typ: fakt
+  folien: [29]
+  quelle: Kernidee 1 · Skript F. 170
+  deckt: [i1.vergleich]
+  frage: |-
+    Externes und internes Rechnungswesen: Wohin **blicken** sie, und in welchem **Rhythmus**?
+  antwort: |-
+    - **extern:** zurück; fester Rhythmus (Jahr, Quartal)
+    - **intern:** zurück und voraus; variabel (Woche, Monat, Quartal)
+- typ: anwendung
+  folien: [29]
+  quelle: Kernidee 1 · Skript F. 169–170
+  deckt: [i1.vergleich]
+  frage: |-
+    Externes oder internes Rechnungswesen? **a)** Kalkulation eines Angebots **b)** Bilanz zum 31.12. **c)** Investitionsrechnung für eine Presse
+  antwort: |-
+    - **a)** intern (KLR)
+    - **b)** extern
+    - **c)** intern
+- typ: definition
+  folien: [29]
+  quelle: Kernidee 2 · Skript F. 165
+  stern: true
+  deckt: [i2.def]
+  frage: |-
+    Was macht das **Controlling**, und wozu gehört es?
+  antwort: |-
+    Es „koordiniert Planung, Kontrolle und Information zur Steuerung des Unternehmens“. Es gehört zum **internen Rechnungswesen**.
+- typ: maske
+  folien: [29]
+  quelle: Kernidee 2 · Skript F. 168
+  stern: true
+  deckt: [i2.regelkreis]
+  frage: |-
+    Regelkreis des Controllings: Wie heißen die **Schritte 1 bis 6**?
+
+    {{bild:kap6_zf-regelkreis-ohne-schritte|Regelkreis des Controllings, Schritte verdeckt}}
+  antwort: |-
+    1. Ziele der Führung
+    2. Soll-Wert
+    3. Prozesse
+    4. Ist-Wert
+    5. Vergleich Soll-Ist
+    6. Entscheidung
+
+    *Am Anfang steht immer das Ziel.*
+- typ: maske
+  folien: [29]
+  quelle: Kernidee 2 · Skript F. 168
+  deckt: [i2.groessen]
+  frage: |-
+    Regelkreis des Controllings: Welche **Fachbegriffe der Regelung** stehen bei A bis D?
+
+    {{bild:kap6_zf-regelkreis-ohne-groessen|Regelkreis des Controllings, Fachbegriffe verdeckt}}
+  antwort: |-
+    - **A** Führungsgröße (Soll-Wert)
+    - **B** Regelstrecke (Prozesse, hier wirken Störungen ein)
+    - **C** Regelgröße (Ist-Wert)
+    - **D** Stellgröße (Korrekturvorgabe)
+- typ: fakt
+  folien: [29]
+  quelle: Kernidee 2 · Skript F. 168
+  deckt: [i2.regelkreis, i2.groessen]
+  frage: |-
+    Regelkreis des Controllings: Der Soll-Ist-Vergleich zeigt eine Abweichung. Welche **zwei Wege** hat die Entscheidung?
+  antwort: |-
+    - **Korrekturvorgabe** (Stellgröße) an die Prozesse
+    - bei **großer Abweichung**: das **Ziel anpassen**
+
+    {{bild:kap6_zf-regelkreis|Regelkreis des Controllings}}
+- typ: formel
+  folien: [29]
+  quelle: Kernidee 2 · Skript F. 168
+  stern: true
+  deckt: [i2.rendite]
+  frage: |-
+    **Umsatzrendite**: Formel?
+  antwort: |-
+    **Umsatzrendite = Gewinn / Umsatz · 100** (in %)
+- typ: rechnen
+  folien: [29]
+  quelle: Kernidee 2 · Skript F. 168
+  deckt: [i2.rendite, i2.regelkreis]
+  frage: |-
+    Umsatz **200.000 €**, Kosten **190.000 €**, Soll-Umsatzrendite **10 %**. Berechne den Ist-Wert. Was folgt daraus?
+  antwort: |-
+    - Gewinn = 200.000 − 190.000 = **10.000 €**
+    - Umsatzrendite = 10.000 / 200.000 · 100 = **5 %**
+
+    5 % statt 10 %: Die Leitung muss **gegensteuern**.
+  rechnung:
+  - {art: formel, formel: 200000-190000, ergebnis: 10.000 €}
+  - {art: formel, formel: (200000-190000)/200000*100, ergebnis: 5 %}
+- typ: definition
+  folien: [30]
+  quelle: Kernidee 3 · Skript F. 171 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i3.def]
+  w: W01
+  frage: |-
+    Welche zwei Elemente umfasst der **Jahresabschluss**, und wer muss ihn aufstellen?
+  antwort: |-
+    „die Bilanz und die Gewinn- und Verlustrechnung (GuV), die alle Kaufleute nach Handelsrecht aufstellen müssen“
+- typ: fakt
+  folien: [30]
+  quelle: Kernidee 3 · Skript F. 171
+  deckt: [i3.fibu]
+  frage: |-
+    Woher kommen die Zahlen für den **Jahresabschluss**?
+  antwort: |-
+    Aus der **Finanzbuchhaltung**. Sie zeichnet alle Geschäfte mit der Umwelt auf.
+- typ: aufzaehlung
+  folien: [30]
+  quelle: Kernidee 3 · Skript F. 170 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i3.aufgaben]
+  w: W02
+  frage: |-
+    Welche drei **Aufgaben** erfüllt der Jahresabschluss?
+  antwort: |-
+    1. **Zahlungsbemessung:** Grundlage für Steuern und Gewinnausschüttung
+    2. **Information:** Einblick in Vermögens-, Finanz- und Ertragslage
+    3. **Dokumentation:** Nachweis aller Geschäftsvorfälle des Jahres
+- typ: aufzaehlung
+  folien: [30]
+  quelle: Kernidee 3 · Skript F. 172
+  stern: true
+  deckt: [i3.pflicht]
+  frage: |-
+    Jahresabschluss: Wer muss was aufstellen? Von **allen Kaufleuten** bis zu **kapitalmarktorientierten** Gesellschaften.
+  antwort: |-
+    | Unternehmen | stellt auf |
+    |---|---|
+    | Alle Kaufleute | Bilanz + GuV |
+    | Kapitalgesellschaften | zusätzlich **Anhang** |
+    | Mittelgroße und große Kapitalges. | zusätzlich **Lagebericht** |
+    | Kapitalmarktorientierte | zusätzlich Kapitalflussrechnung, Eigenkapitalspiegel, freiwillig Segmentbericht |
+
+    *Faustregel: je größer und börsennäher, desto mehr.*
+- typ: anwendung
+  folien: [30]
+  quelle: Kernidee 3 · Skript F. 172
+  deckt: [i3.pflicht]
+  frage: |-
+    Eine **kleine GmbH** (nicht an der Börse): Woraus besteht ihr Jahresabschluss?
+  antwort: |-
+    Aus **Bilanz, GuV und Anhang**. Der Lagebericht kommt erst bei mittelgroßen und großen Kapitalgesellschaften dazu.
+- typ: definition
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 173
+  stern: true
+  deckt: [i4.def]
+  frage: |-
+    Was ist eine **Bilanz**? (Wortlaut)
+  antwort: |-
+    Eine „Zeitpunktrechnung: Sie stellt zu einem Stichtag das Vermögen (Aktiva) dem Eigen- und Fremdkapital (Passiva) gegenüber“.
+- typ: fakt
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 173
+  deckt: [i4.def]
+  frage: |-
+    Was lässt sich an der **Bilanz** außer Vermögen und Kapital noch ablesen?
+  antwort: |-
+    Die **Zahlungsfähigkeit** und die **Kapitalstruktur**.
+- typ: maske
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 174
+  stern: true
+  deckt: [i4.aufbau]
+  frage: |-
+    Bilanz: Welche **Hauptposten** stehen bei A bis E? Die Unterposten helfen.
+
+    {{bild:kap6_zf-bilanz-ohne-posten|Bilanz, Hauptposten verdeckt}}
+  antwort: |-
+    - **Aktiva:** A Anlagevermögen, B Umlaufvermögen
+    - **Passiva:** C Eigenkapital, D Rückstellungen, E Verbindlichkeiten
+- typ: klausurfrage
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 173–174 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i4.def, i4.aufbau, i4.mittel]
+  w: W03
+  frage: |-
+    Was versteht man unter einer **Bilanz**? Erläutere grob den Aufbau.
+  antwort: |-
+    Zeitpunktrechnung: Vermögen (**Aktiva**) und Kapital (**Passiva**) zu einem Stichtag.
+
+    {{bild:kap6_zf-bilanz|Aufbau der Bilanz}}
+- typ: aufzaehlung
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 174
+  deckt: [i4.posten]
+  frage: |-
+    Bilanz: Was gehört zum **Anlagevermögen**? Je ein Beispiel.
+  antwort: |-
+    - Immaterielle Vermögensgegenstände (Patente)
+    - Sachanlagen (Maschinen, Gebäude)
+    - Finanzanlagen (Beteiligungen)
+- typ: aufzaehlung
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 174
+  deckt: [i4.posten]
+  frage: |-
+    Bilanz: Welche vier Posten gehören zum **Umlaufvermögen**?
+  antwort: |-
+    - Vorräte
+    - Forderungen
+    - Wertpapiere
+    - Flüssige Mittel (Kasse, Bank)
+- typ: aufzaehlung
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 174
+  deckt: [i4.posten]
+  frage: |-
+    Bilanz: Was gehört zum **Eigenkapital**?
+  antwort: |-
+    - Gezeichnetes Kapital
+    - Kapital- und Gewinnrücklagen
+    - Gewinn- oder Verlustvortrag
+    - Jahresüberschuss oder Jahresfehlbetrag
+- typ: verwechslung
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 174
+  deckt: [i4.posten]
+  frage: |-
+    **Rückstellungen** oder **Verbindlichkeiten**: Worin liegt der Unterschied? Beispiele?
+  antwort: |-
+    - **Rückstellungen:** Höhe oder Zeitpunkt noch *ungewiss* (Garantiefälle)
+    - **Verbindlichkeiten:** stehen fest (Bankkredite, offene Lieferantenrechnungen)
+- typ: fakt
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 173–174
+  deckt: [i4.regeln]
+  frage: |-
+    Aus welchen zwei Bilanzposten besteht das **Fremdkapital (FK)**?
+  antwort: |-
+    **Rückstellungen + Verbindlichkeiten**
+- typ: maske
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 173
+  deckt: [i4.mittel]
+  frage: |-
+    Bilanz: Welche Frage beantwortet die **linke Seite (A)**, welche die **rechte Seite (B)**?
+
+    {{bild:kap6_zf-bilanz-ohne-mittel|Bilanz, Bedeutung der Seiten verdeckt}}
+  antwort: |-
+    - **A** Mittelverwendung: Wofür wurde das Geld eingesetzt? → **Investition**
+    - **B** Mittelherkunft: Woher kommt das Geld? → **Finanzierung**
+- typ: fakt
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 173
+  stern: true
+  deckt: [i4.regeln]
+  frage: |-
+    Warum gilt in jeder Bilanz **Summe Aktiva = Summe Passiva**?
+  antwort: |-
+    Beide Seiten zeigen **dasselbe Geld aus zwei Blickwinkeln**: woher es kommt und worin es steckt.
+- typ: fakt
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 174
+  deckt: [i4.regeln]
+  frage: |-
+    Nach welcher Regel sind die **Aktiva** von oben nach unten geordnet?
+  antwort: |-
+    Von **langfristig gebunden** (oben) bis **sofort verfügbar** (unten).
+- typ: anwendung
+  folien: [30]
+  quelle: Kernidee 4 · Skript F. 174
+  deckt: [i4.posten, i4.aufbau]
+  frage: |-
+    Wohin in der Bilanz? **a)** Fräsmaschine **b)** Bankkredit **c)** Kundenforderung **d)** erwartete Garantiefälle **e)** Patent
+  antwort: |-
+    - **a)** Anlagevermögen
+    - **b)** Verbindlichkeiten
+    - **c)** Umlaufvermögen
+    - **d)** Rückstellungen
+    - **e)** Anlagevermögen (immateriell)
+- typ: definition
+  folien: [31]
+  quelle: Kernidee 5 · Skript F. 175
+  stern: true
+  deckt: [i5.def]
+  frage: |-
+    Was ist die **Gewinn- und Verlustrechnung (GuV)**? (Wortlaut)
+  antwort: |-
+    Eine „Zeitraumrechnung: Sie zeichnet alle Aufwendungen und Erträge der Periode auf“ und ist das „Bindeglied zweier aufeinanderfolgender Bilanzen“.
+- typ: verwechslung
+  folien: [31]
+  quelle: Kernidee 5 · Skript F. 173, 175
+  deckt: [i4.def, i5.def]
+  frage: |-
+    **Bilanz** oder **GuV**: Was ist Zeitpunkt-, was Zeitraumrechnung? Welches Bild hilft beim Merken?
+  antwort: |-
+    - **Bilanz:** Zeit**punkt**rechnung, das *Foto*
+    - **GuV:** Zeit**raum**rechnung, der *Film* dazwischen
+- typ: klausurfrage
+  folien: [31]
+  quelle: Kernidee 5 · Skript F. 175–176 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i5.def, i5.bindeglied, i5.gewinn]
+  w: W04
+  frage: |-
+    Was versteht man unter der **Gewinn- und Verlustrechnung**?
+  antwort: |-
+    Zeitraumrechnung aller Aufwendungen und Erträge der Periode. Sie verbindet zwei aufeinanderfolgende Bilanzen: Der Gewinn erhöht das **Eigenkapital**.
+
+    {{bild:kap6_zf-bilanz-guv|Von der Bilanz über die GuV zur nächsten Bilanz}}
+- typ: maske
+  folien: [31]
+  quelle: Kernidee 5 · Skript F. 176
+  deckt: [i5.bindeglied]
+  frage: |-
+    Bilanz → GuV → Bilanz (in T€): Welcher Betrag steht bei **A**, und wo taucht er in der neuen Bilanz auf (**B**)?
+
+    {{bild:kap6_zf-bilanz-guv-ohne-gewinn|Bilanz, GuV und neue Bilanz, Gewinn verdeckt}}
+  antwort: |-
+    **A = B = Gewinn 500**
+
+    Ertrag 4.000 − Aufwand 3.500 = 500. Der Gewinn erhöht das Eigenkapital.
+  rechnung:
+  - {art: formel, formel: 4000-3500, ergebnis: '500'}
+- typ: fakt
+  folien: [31]
+  quelle: Kernidee 5 · Skript F. 175
+  stern: true
+  deckt: [i5.gewinn]
+  frage: |-
+    Wann entsteht **Gewinn**, wann **Verlust**, und was passiert mit dem Eigenkapital?
+  antwort: |-
+    - **Gewinn:** Erträge > Aufwendungen, das Eigenkapital steigt
+    - **Verlust:** Aufwendungen > Erträge, das Eigenkapital sinkt
+- typ: aufzaehlung
+  folien: [31]
+  quelle: Kernidee 5 · Skript F. 175
+  stern: true
+  deckt: [i5.schema]
+  frage: |-
+    GuV in Staffelform: Wie kommt man vom **Betriebsergebnis** zum **Jahresüberschuss**?
+  antwort: |-
+    Betriebsergebnis
+
+    ± Finanzergebnis
+
+    **= Ergebnis der gewöhnlichen Geschäftstätigkeit**
+
+    ± Außerordentliches Ergebnis
+
+    − Steuern
+
+    **= Jahresüberschuss oder Jahresfehlbetrag**
+- typ: rechnen
+  folien: [31]
+  quelle: Kernidee 5 · Skript F. 175
+  deckt: [i5.schema]
+  frage: |-
+    Betriebsergebnis **800**, Finanzergebnis **−50**, außerordentliches Ergebnis **−30**, Steuern **220** (T€). Berechne den **Jahresüberschuss**.
+  antwort: |-
+    - Ergebnis der gewöhnlichen Geschäftstätigkeit: 800 − 50 = **750**
+    - Jahresüberschuss: 750 − 30 − 220 = **500** (T€)
+  rechnung:
+  - {art: formel, formel: 800-50, ergebnis: '750'}
+  - {art: formel, formel: 800-50-30-220, ergebnis: '500'}
+- typ: fakt
+  folien: [31]
+  quelle: Kernidee 5 · Skript F. 175
+  deckt: [i5.ao]
+  frage: |-
+    Was zählt in der GuV als **außerordentlich**? Beispiel?
+  antwort: |-
+    **Seltenes**, etwa ein Hochwasserschaden.
+- typ: aufzaehlung
+  folien: [31]
+  quelle: Kernidee 6 · Skript F. 177–179
+  stern: true
+  deckt: [i6.paare, i6.bestaende]
+  frage: |-
+    Vier Begriffspaare: Welcher **Bestand** steigt oder sinkt jeweils?
+  antwort: |-
+    | steigt durch | sinkt durch | Bestand |
+    |---|---|---|
+    | Einzahlung | Auszahlung | Zahlungsmittelbestand |
+    | Einnahme | Ausgabe | Geldvermögen |
+    | Ertrag | Aufwand | Betriebsvermögen |
+    | Leistung | Kosten | betrieblicher Erfolg |
+- typ: formel
+  folien: [31]
+  quelle: Kernidee 6 · Skript F. 177
+  deckt: [i6.bestaende]
+  frage: |-
+    Wie setzen sich **Zahlungsmittelbestand**, **Geldvermögen** und **Betriebsvermögen** zusammen?
+  antwort: |-
+    - **Zahlungsmittelbestand** = Kasse + Bank
+    - **Geldvermögen** = Zahlungsmittelbestand + Forderungen − Verbindlichkeiten
+    - **Betriebsvermögen** = Geldvermögen + Sachvermögen
+- typ: rechnen
+  folien: [31]
+  quelle: Kernidee 6 · Skript F. 177
+  deckt: [i6.bestaende]
+  frage: |-
+    Kasse 5 T€, Bank 45 T€, Forderungen 30 T€, Verbindlichkeiten 20 T€, Sachvermögen 140 T€. Berechne **Zahlungsmittelbestand, Geld- und Betriebsvermögen**.
+  antwort: |-
+    - Zahlungsmittelbestand: 5 + 45 = **50 T€**
+    - Geldvermögen: 50 + 30 − 20 = **60 T€**
+    - Betriebsvermögen: 60 + 140 = **200 T€**
+  rechnung:
+  - {art: formel, formel: 5+45, ergebnis: 50 T€}
+  - {art: formel, formel: 5+45+30-20, ergebnis: 60 T€}
+  - {art: formel, formel: 5+45+30-20+140, ergebnis: 200 T€}
+- typ: verwechslung
+  folien: [31]
+  quelle: Kernidee 6 · Skript F. 178–179
+  stern: true
+  deckt: [i6.paare]
+  frage: |-
+    **Ertrag/Aufwand** oder **Leistung/Kosten**: Worin liegt der Unterschied?
+  antwort: |-
+    **Leistung und Kosten** erfassen „nur Ertrag und Aufwand aus der gewöhnlichen betrieblichen Tätigkeit der Periode“.
+- typ: falle
+  folien: [31]
+  quelle: Kernidee 6 · nicht im Skript
+  deckt: [i6.spende]
+  frage: |-
+    Das Unternehmen **spendet** 5.000 €. Aufwand oder Kosten?
+  antwort: |-
+    **Aufwand, aber keine Kosten:** Eine Spende gehört nicht zur betrieblichen Tätigkeit.
+- typ: anwendung
+  folien: [31]
+  quelle: Kernidee 6 · Skript F. 178–179
+  deckt: [i6.auftrag]
+  frage: |-
+    **Stahl kommt mit Rechnung an**, bezahlt wird später. Welche Größe liegt vor?
+  antwort: |-
+    **Ausgabe:** Das Geldvermögen sinkt (neue Verbindlichkeit). Kasse und Erfolg ändern sich nicht.
+- typ: anwendung
+  folien: [31]
+  quelle: Kernidee 6 · Skript F. 178–179
+  deckt: [i6.auftrag]
+  frage: |-
+    **Du bezahlst die Lieferantenrechnung** für den Stahl. Welche Größe liegt vor?
+  antwort: |-
+    **Auszahlung:** Kasse oder Bank sinkt. Geldvermögen und Erfolg ändern sich nicht.
+- typ: anwendung
+  folien: [31]
+  quelle: Kernidee 6 · Skript F. 178–179
+  deckt: [i6.auftrag]
+  frage: |-
+    **Der Stahl wird verarbeitet.** Welche Größen liegen vor?
+  antwort: |-
+    **Aufwand und Kosten:** Der Verbrauch mindert den Erfolg. Kasse und Geldvermögen ändern sich nicht.
+- typ: anwendung
+  folien: [31]
+  quelle: Kernidee 6 · Skript F. 178–179
+  deckt: [i6.auftrag]
+  frage: |-
+    **Der Kunde erhält die Ware mit Rechnung**, bezahlt aber noch nicht. Welche Größen liegen vor?
+  antwort: |-
+    **Einnahme** (Geldvermögen steigt durch die Forderung) sowie **Ertrag und Leistung**.
+- typ: anwendung
+  folien: [31]
+  quelle: Kernidee 6 · Skript F. 178–179
+  deckt: [i6.auftrag]
+  frage: |-
+    **Der Kunde bezahlt** seine Rechnung. Welche Größe liegt vor?
+  antwort: |-
+    **Einzahlung:** Kasse oder Bank steigt. Geldvermögen und Erfolg ändern sich nicht.
+- typ: definition
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 180
+  stern: true
+  deckt: [i7.def]
+  frage: |-
+    Was erfassen **Abschreibungen**? (Wortlaut)
+  antwort: |-
+    „die Wertminderung eines abnutzbaren Wirtschaftsgutes in einer Periode“
+- typ: fakt
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 180
+  deckt: [i7.def]
+  frage: |-
+    Eine Maschine wird gekauft. Wann wird sie **bezahlt**, wann **abgeschrieben**?
+  antwort: |-
+    Bezahlt wird **beim Kauf**, abgeschrieben wird **jedes Jahr**. Die Ausgabe wird so auf mehrere Jahre verteilt.
+- typ: klausurfrage
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 180–183 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i7.def, i7.arten, i7.verfahren, i7.linear]
+  w: W05
+  frage: |-
+    Was versteht man unter **Abschreibungen**?
+  antwort: |-
+    Sie erfassen die Wertminderung eines abnutzbaren Wirtschaftsgutes in einer Periode.
+
+    - **bilanziell (extern):** Aufwand · **kalkulatorisch (intern):** Kosten
+    - **Verfahren:** linear, degressiv, progressiv, leistungsbezogen
+    - linear: a = (Ausgangswert − Restwert) / Nutzungsdauer
+- typ: verwechslung
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 180
+  stern: true
+  deckt: [i7.arten]
+  frage: |-
+    **Bilanzielle** oder **kalkulatorische** Abschreibung: Worin liegt der Unterschied?
+  antwort: |-
+    - **bilanziell (extern):** *Aufwand* in der Finanzbuchhaltung, bemessen nach Handelsrecht
+    - **kalkulatorisch (intern):** *Kosten* in der Kalkulation, bemessen nach der tatsächlichen Wertminderung
+- typ: aufzaehlung
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 181
+  stern: true
+  deckt: [i7.ursachen]
+  frage: |-
+    Nenne die drei **Ursachen für Abschreibungen** mit je einem Beispiel.
+  antwort: |-
+    - **Verbrauch:** Verschleiß
+    - **Wirtschaft:** technischer Fortschritt, sinkende Preise
+    - **Zeit:** Ablauf eines Patents
+- typ: aufzaehlung
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 182
+  stern: true
+  deckt: [i7.verfahren]
+  frage: |-
+    Nenne die vier **Abschreibungsverfahren**.
+  antwort: |-
+    linear · degressiv · progressiv · leistungsbezogen
+- typ: maske
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 182
+  deckt: [i7.verfahren]
+  frage: |-
+    Abschreibung je Jahr (14.000 € auf 2.000 € in 4 Jahren): Welches **Verfahren** ist das? Fixe oder variable Kosten?
+
+    {{bild:kap6_zf-abschreibung-a|Balken: 3.000, 3.000, 3.000, 3.000}}
+  antwort: |-
+    **Linear:** jedes Jahr gleich, **fixe Kosten**
+- typ: maske
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 182
+  deckt: [i7.verfahren]
+  frage: |-
+    Abschreibung je Jahr (14.000 € auf 2.000 € in 4 Jahren): Welches **Verfahren** ist das, und wie verläuft es?
+
+    {{bild:kap6_zf-abschreibung-b|Balken: 4.800, 3.600, 2.400, 1.200}}
+  antwort: |-
+    **Degressiv:** erst hoch, dann fallend
+- typ: maske
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 182
+  deckt: [i7.verfahren]
+  frage: |-
+    Abschreibung je Jahr (14.000 € auf 2.000 € in 4 Jahren): Welches **Verfahren** ist das, und wie verläuft es?
+
+    {{bild:kap6_zf-abschreibung-c|Balken: 1.200, 2.400, 3.600, 4.800}}
+  antwort: |-
+    **Progressiv:** erst niedrig, dann steigend
+- typ: maske
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 182
+  deckt: [i7.verfahren]
+  frage: |-
+    Abschreibung je Jahr (14.000 € auf 2.000 € in 4 Jahren): Welches **Verfahren** ist das? Fixe oder variable Kosten?
+
+    {{bild:kap6_zf-abschreibung-d|Balken: 2.400, 4.200, 1.800, 3.600}}
+  antwort: |-
+    **Leistungsbezogen:** nach der Nutzung, **variable Kosten**
+- typ: formel
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 183
+  stern: true
+  deckt: [i7.linear]
+  frage: |-
+    **Lineare Abschreibung**: Formel?
+  antwort: |-
+    **a = (Ausgangswert − Restwert) / Nutzungsdauer** (in €/Jahr)
+- typ: rechnen
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 183
+  deckt: [i7.linear]
+  frage: |-
+    Anschaffung **14.000 €**, Restwert **2.000 €**, **4 Jahre** Nutzung. Berechne die lineare Abschreibung und den **Buchwert** am Ende jedes Jahres.
+  antwort: |-
+    a = (14.000 − 2.000) / 4 = **3.000 €**/Jahr
+
+    Buchwert: **11.000 €** → **8.000 €** → **5.000 €** → **2.000 €** (Restwert)
+  rechnung:
+  - {art: formel, formel: (14000-2000)/4, ergebnis: 3.000 €}
+  - {art: formel, formel: 14000-3000, ergebnis: 11.000 €}
+  - {art: formel, formel: 14000-2*3000, ergebnis: 8.000 €}
+  - {art: formel, formel: 14000-3*3000, ergebnis: 5.000 €}
+  - {art: formel, formel: 14000-4*3000, ergebnis: 2.000 €}
+- typ: falle
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 183
+  deckt: [i7.linear]
+  frage: |-
+    Eine Maschine kostet **50.000 €**, Restwert **5.000 €**, Nutzung **6 Jahre**, linear. Wie hoch ist der **Buchwert nach 4 Jahren**?
+  antwort: |-
+    - a = (50.000 − 5.000) / 6 = **7.500 €**/Jahr
+    - Buchwert = 50.000 − 4 · 7.500 = **20.000 €**
+
+    *Falle: Der Restwert wird bei a abgezogen, der Buchwert startet aber beim vollen Ausgangswert.*
+  rechnung:
+  - {art: formel, formel: (50000-5000)/6, ergebnis: 7.500 €}
+  - {art: formel, formel: 50000-4*7500, ergebnis: 20.000 €}
+- typ: fakt
+  folien: [32]
+  quelle: Kernidee 7 · Skript F. 183
+  deckt: [i7.linear]
+  frage: |-
+    Welche Vorteile und welchen Nachteil hat die **lineare Abschreibung**?
+  antwort: |-
+    - **+** einfach, die Jahre bleiben vergleichbar
+    - **−** berücksichtigt keine schwankende Auslastung
+- typ: definition
+  folien: [32]
+  quelle: Kernidee 8 · Skript F. 186
+  stern: true
+  deckt: [i8.def]
+  frage: |-
+    Was ist die **Kosten- und Leistungsrechnung (KLR)**? (Wortlaut)
+  antwort: |-
+    Ein „Informations- und Leitungsinstrument, um die Kosten der betrieblichen Leistungserstellung systematisch zu erfassen, zu verteilen und zuzurechnen“.
+- typ: verwechslung
+  folien: [32]
+  quelle: Kernidee 8 · Skript F. 184
+  stern: true
+  deckt: [i8.kostenleistung]
+  frage: |-
+    Was sind **Kosten**, was ist **Leistung** in der KLR?
+  antwort: |-
+    - **Kosten:** in Geld bewerteter **Werteverzehr** der betrieblichen Leistungserstellung
+    - **Leistung:** in Geld bewerteter **Wertezuwachs** der betrieblichen Leistungserstellung
+- typ: maske
+  folien: [32]
+  quelle: Kernidee 8 · Skript F. 195
+  deckt: [i8.stufen]
+  frage: |-
+    KLR: Wie heißen die **drei Stufen**? Die Leitfragen helfen.
+
+    {{bild:kap6_zf-klr-stufen-ohne-stufen|Stufen der KLR, Namen verdeckt}}
+  antwort: |-
+    1. Kostenartenrechnung (Welche?)
+    2. Kostenstellenrechnung (Wo?)
+    3. Kostenträgerrechnung (Wofür?)
+- typ: klausurfrage
+  folien: [32]
+  quelle: Kernidee 8 · Skript F. 184–186, 195 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i8.def, i8.stufen, i8.wege]
+  w: W06
+  frage: |-
+    Was versteht man unter **Kosten- und Leistungsrechnung**?
+  antwort: |-
+    Ein Informations- und Leitungsinstrument, um Kosten systematisch zu **erfassen, verteilen und zuzurechnen**.
+
+    {{bild:kap6_zf-klr-stufen|Drei Stufen der KLR}}
+- typ: aufzaehlung
+  folien: [32]
+  quelle: Kernidee 8 · Skript F. 195
+  deckt: [i8.stufen]
+  frage: |-
+    KLR: Welche **Frage** stellt jede der drei Stufen, und worum geht es?
+  antwort: |-
+    - **Kostenartenrechnung:** Welche Kosten sind angefallen? Art und Höhe, z. B. Material, Löhne
+    - **Kostenstellenrechnung:** Wo sind sie angefallen? Ort der Entstehung, z. B. Fertigung
+    - **Kostenträgerrechnung:** Wofür sind sie angefallen? Produkt oder Auftrag
+- typ: maske
+  folien: [32]
+  quelle: Kernidee 8 · Skript F. 195
+  deckt: [i8.wege]
+  frage: |-
+    KLR: Welche Kosten gehen direkt auf den Kostenträger (**A, B**), welche laufen über die Kostenstellen (**C**)?
+
+    {{bild:kap6_zf-klr-stufen-ohne-kostenarten|Stufen der KLR, Kostenarten verdeckt}}
+  antwort: |-
+    - **A** Einzelkosten (direkt)
+    - **B** Sondereinzelkosten (direkt)
+    - **C** Gemeinkosten (über Kostenstellen)
+- typ: aufzaehlung
+  folien: [32]
+  quelle: Kernidee 8 · Skript F. 186
+  stern: true
+  deckt: [i8.aufgaben]
+  frage: |-
+    Welche drei **Aufgaben** hat die KLR?
+  antwort: |-
+    - **abbilden:** das Unternehmen in den drei Stufen
+    - **planen:** Preise, Produktprogramm
+    - **steuern:** Soll-Ist-, Betriebs- und Zeitvergleich
+- typ: verwechslung
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 190–191 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i9.einzelgemein]
+  w: W07
+  frage: |-
+    Erläutere **Einzelkosten** und **Gemeinkosten** mit Beispielen.
+  antwort: |-
+    - **Einzelkosten (direkte Kosten):** „Können einem Bezugsobjekt direkt zugerechnet werden“, z. B. Fertigungslohn, Einzelbauteile
+    - **Gemeinkosten (indirekte Kosten):** „Fallen für mehrere Bezugsobjekte gemeinsam an“, z. B. Energie, Abschreibungen auf Maschinen
+- typ: anwendung
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 190
+  deckt: [i9.einzelgemein]
+  frage: |-
+    Töpferei: Was ist der **Kostenträger**, was sind **Einzel-**, was **Gemeinkosten**? (Ton, Werkstattmiete, Lohn für das Drehen, Brennofen, Strom)
+  antwort: |-
+    - **Kostenträger:** der Krug
+    - **Einzelkosten:** Ton, Lohn für das Drehen
+    - **Gemeinkosten:** Werkstattmiete, Brennofen, Strom
+- typ: definition
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 191
+  stern: true
+  deckt: [i9.sonder]
+  frage: |-
+    Was sind **Sondereinzelkosten**? Beispiele aus Fertigung und Vertrieb?
+  antwort: |-
+    Kosten durch **kundenspezifische Besonderheiten**, direkt zurechenbar.
+
+    - **Fertigung:** Lizenzen, Spezialvorrichtungen
+    - **Vertrieb:** Transport, Provision
+- typ: verwechslung
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 192–193
+  stern: true
+  deckt: [i9.variabelfix]
+  frage: |-
+    **Variable** oder **fixe Kosten**: Wie reagieren sie auf den Beschäftigungsgrad?
+  antwort: |-
+    - **variabel:** ändern sich mit der Beschäftigung
+    - **fix:** bleiben konstant
+- typ: aufzaehlung
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 192–193
+  stern: true
+  deckt: [i9.verlaeufe]
+  frage: |-
+    Welche drei Verläufe haben **variable**, welche zwei haben **fixe Kosten**?
+  antwort: |-
+    - **variabel:** proportional, progressiv, degressiv
+    - **fix:** absolut-fix, sprungfix
+
+    {{bild:kap6_zf-kostenverlaeufe|Fünf Kostenverläufe}}
+- typ: maske
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 192
+  deckt: [i9.verlaeufe]
+  frage: |-
+    Welcher **Kostenverlauf** ist das? Beispiel? (K Gesamtkosten, x Beschäftigung)
+
+    {{bild:kap6_zf-kosten-a|Kostenverlauf: Gerade durch den Ursprung}}
+  antwort: |-
+    **Proportional** (variabel): im gleichen Verhältnis, z. B. Material je Stück
+- typ: maske
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 192
+  deckt: [i9.verlaeufe]
+  frage: |-
+    Welcher **Kostenverlauf** ist das? Beispiel? (K Gesamtkosten, x Beschäftigung)
+
+    {{bild:kap6_zf-kosten-b|Kostenverlauf: immer steilere Kurve}}
+  antwort: |-
+    **Progressiv** (variabel): stärker als die Menge, z. B. Überstunden
+- typ: maske
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 192
+  deckt: [i9.verlaeufe]
+  frage: |-
+    Welcher **Kostenverlauf** ist das? Beispiel? (K Gesamtkosten, x Beschäftigung)
+
+    {{bild:kap6_zf-kosten-c|Kostenverlauf: immer flachere Kurve}}
+  antwort: |-
+    **Degressiv** (variabel): schwächer als die Menge, z. B. Mengenrabatt
+- typ: maske
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 193
+  deckt: [i9.verlaeufe]
+  frage: |-
+    Welcher **Kostenverlauf** ist das? Beispiel? (K Gesamtkosten, x Beschäftigung)
+
+    {{bild:kap6_zf-kosten-d|Kostenverlauf: waagerechte Linie}}
+  antwort: |-
+    **Absolut-fix**: immer konstant, z. B. Hallenmiete
+- typ: maske
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 193
+  deckt: [i9.verlaeufe]
+  frage: |-
+    Welcher **Kostenverlauf** ist das? Beispiel? (K Gesamtkosten, x Beschäftigung)
+
+    {{bild:kap6_zf-kosten-e|Kostenverlauf: Treppe}}
+  antwort: |-
+    **Sprungfix**: konstant je Intervall, z. B. weitere Maschine
+- typ: falle
+  folien: [33]
+  quelle: Kernidee 9 · Skript F. 191–193
+  deckt: [i9.unabhaengig]
+  frage: |-
+    Sind **Gemeinkosten** immer **fix**? Begründe mit zwei Beispielen.
+  antwort: |-
+    **Nein.** Zurechenbarkeit und Beschäftigung sind zwei unabhängige Kriterien.
+
+    - Hallenmiete: Gemeinkosten und **fix**
+    - Maschinenstrom: Gemeinkosten und **variabel**
+- typ: aufzaehlung
+  folien: [33]
+  quelle: Kernidee 10 · Skript F. 194 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i10.prinzipien]
+  w: W08
+  frage: |-
+    Nenne die drei **Kostenverrechnungsprinzipien**.
+  antwort: |-
+    1. Verursachungsprinzip
+    2. Tragfähigkeitsprinzip
+    3. Durchschnittsprinzip
+- typ: rueckwaerts
+  folien: [33]
+  quelle: Kernidee 10 · Skript F. 194
+  deckt: [i10.prinzipien]
+  frage: |-
+    Welches Kostenverrechnungsprinzip? „Jedes Produkt trägt genau die Kosten, die es verursacht.“ Vorteil und Haken?
+  antwort: |-
+    **Verursachungsprinzip**
+
+    Am genauesten, aber nicht immer durchführbar.
+- typ: rueckwaerts
+  folien: [33]
+  quelle: Kernidee 10 · Skript F. 194
+  deckt: [i10.prinzipien]
+  frage: |-
+    Welches Kostenverrechnungsprinzip? „Wer mehr einbringt, trägt mehr.“ Wonach und wann wird verteilt?
+  antwort: |-
+    **Tragfähigkeitsprinzip**
+
+    Verteilt nach Preisen oder Stückdeckungsbeiträgen, vor allem bei **fixen Kosten**.
+- typ: fakt
+  folien: [33]
+  quelle: Kernidee 10 · Skript F. 194
+  deckt: [i10.prinzipien]
+  frage: |-
+    Warum ist das **Durchschnittsprinzip** nur eine Hilfsmethode?
+  antwort: |-
+    Die Gemeinkosten werden **durchschnittlich** zugerechnet. Das bildet die Realität nicht genau ab.
+- typ: verwechslung
+  folien: [33]
+  quelle: Kernidee 10 · Skript F. 187
+  stern: true
+  deckt: [i10.zeit]
+  frage: |-
+    **Istkosten, Normalkosten, Plankosten**: Worin liegt der Unterschied?
+  antwort: |-
+    - **Istkosten:** tatsächlich angefallen
+    - **Normalkosten:** Durchschnitt früherer Istkosten
+    - **Plankosten:** für künftiges Handeln bestimmt
+- typ: verwechslung
+  folien: [33]
+  quelle: Kernidee 10 · Skript F. 188
+  stern: true
+  deckt: [i10.umfang]
+  frage: |-
+    **Vollkostenrechnung** oder **Teilkostenrechnung**: Welche Kosten werden verrechnet?
+  antwort: |-
+    - **Vollkosten:** alle Kosten
+    - **Teilkosten:** meist nur die variablen Kosten
+- typ: fakt
+  folien: [33]
+  quelle: Kernidee 10 · Skript F. 189
+  deckt: [i10.zeit, i10.umfang]
+  frage: |-
+    Welche zwei Merkmale kombiniert ein **Kostenrechnungssystem**?
+  antwort: |-
+    - **Zeitbezug:** Ist-, Normal- oder Plankosten
+    - **Umfang:** Voll- oder Teilkosten
+- typ: definition
+  folien: [34]
+  quelle: Kernidee 11 · Skript F. 201
+  stern: true
+  deckt: [i11.stelle]
+  frage: |-
+    Was ist eine **Kostenstelle**? (Wortlaut)
+  antwort: |-
+    Ein „abgegrenzter betrieblicher Teilbereich, der selbständig abgerechnet wird“.
+- typ: fakt
+  folien: [34]
+  quelle: Kernidee 11 · Skript F. 201, 203
+  deckt: [i11.stelle]
+  frage: |-
+    Was macht der **Betriebsabrechnungsbogen (BAB)**, und warum braucht man ihn?
+  antwort: |-
+    Er **verteilt die Gemeinkosten auf die Kostenstellen**.
+
+    Bei Gemeinkosten weiß man nicht, welches Produkt sie verursacht hat, aber **wo** sie entstanden sind.
+- typ: formel
+  folien: [34]
+  quelle: Kernidee 11 · Skript F. 205
+  stern: true
+  deckt: [i11.formel]
+  frage: |-
+    **Zuschlagssatz**: Formel?
+  antwort: |-
+    **Zuschlagssatz = Gemeinkosten der Kostenstelle / Zuschlagsgrundlage · 100** (in %)
+- typ: aufzaehlung
+  folien: [34]
+  quelle: Kernidee 11 · Skript F. 204–205
+  stern: true
+  deckt: [i11.grundlagen]
+  frage: |-
+    Welche **Zuschlagsgrundlage** gehört zu MGK, FGK, VwGK und VtGK?
+  antwort: |-
+    | Gemeinkosten | Grundlage |
+    |---|---|
+    | Material (MGK) | Materialeinzelkosten |
+    | Fertigung (FGK) | Fertigungseinzelkosten |
+    | Verwaltung (VwGK) | Herstellkosten |
+    | Vertrieb (VtGK) | Herstellkosten |
+- typ: fakt
+  folien: [34]
+  quelle: Kernidee 11 · Skript F. 202
+  deckt: [i11.grundlagen]
+  frage: |-
+    Je zwei Beispiele für **Material-** und **Fertigungsgemeinkosten**, je eins für **Verwaltung** und **Vertrieb**?
+  antwort: |-
+    - **MGK:** Lager, Einkauf
+    - **FGK:** Maschinen, Meister
+    - **VwGK:** Geschäftsführung
+    - **VtGK:** Werbung, Kundendienst
+- typ: rechnen
+  folien: [34]
+  quelle: Kernidee 11 · Skript F. 205
+  deckt: [i11.beispiel, i11.formel]
+  frage: |-
+    Einzelkosten: Material **40.000 €**, Fertigung **30.000 €**. Gemeinkosten: Material **8.000 €**, Fertigung **45.000 €**. Berechne beide Zuschlagssätze und die **Herstellkosten**.
+  antwort: |-
+    - MGK-Satz: 8.000 / 40.000 = **20 %**
+    - FGK-Satz: 45.000 / 30.000 = **150 %**
+    - Herstellkosten: 40.000 + 8.000 + 30.000 + 45.000 = **123.000 €**
+  rechnung:
+  - {art: formel, formel: 8000/40000*100, ergebnis: 20 %}
+  - {art: formel, formel: 45000/30000*100, ergebnis: 150 %}
+  - {art: formel, formel: 40000+8000+30000+45000, ergebnis: 123.000 €}
+- typ: rechnen
+  folien: [34]
+  quelle: Kernidee 11 · Skript F. 205
+  deckt: [i11.beispiel, i11.formel]
+  frage: |-
+    Herstellkosten **123.000 €**, Verwaltungsgemeinkosten **12.300 €**, Vertriebsgemeinkosten **6.150 €**. Berechne beide Zuschlagssätze.
+  antwort: |-
+    - VwGK-Satz: 12.300 / 123.000 = **10 %**
+    - VtGK-Satz: 6.150 / 123.000 = **5 %**
+  rechnung:
+  - {art: formel, formel: 12300/123000*100, ergebnis: 10 %}
+  - {art: formel, formel: 6150/123000*100, ergebnis: 5 %}
+- typ: aufzaehlung
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 208
+  stern: true
+  deckt: [i12.schema]
+  frage: |-
+    Zuschlagskalkulation: Welche zwei Gleichungen führen zu **Herstellkosten** und **Selbstkosten**?
+  antwort: |-
+    **Materialkosten + Fertigungskosten = Herstellkosten**
+
+    **Herstellkosten + Verwaltungs- und Vertriebskosten = Selbstkosten**
+- typ: aufzaehlung
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 208–209
+  deckt: [i12.schema]
+  frage: |-
+    Zuschlagskalkulation: Wie lautet das Schema vom Material bis zu den **Herstellkosten**?
+  antwort: |-
+    MEK + MGK (auf MEK) = **Materialkosten**
+
+    FEK + FGK (auf FEK) + Sondereinzelkosten der Fertigung = **Fertigungskosten**
+
+    Materialkosten + Fertigungskosten = **Herstellkosten**
+- typ: aufzaehlung
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 207–209
+  deckt: [i12.schema]
+  frage: |-
+    Zuschlagskalkulation: Wie lautet das Schema von den **Herstellkosten** bis zum **Bruttopreis**?
+  antwort: |-
+    Herstellkosten + VwGK (auf HK) + VtGK (auf HK) + Sondereinzelkosten des Vertriebs = **Selbstkosten**
+
+    Selbstkosten + Gewinnzuschlag (auf SK) = **Nettopreis**
+
+    Nettopreis + Mehrwertsteuer (auf Nettopreis) = **Bruttopreis**
+- typ: fakt
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 207
+  deckt: [i12.schema]
+  frage: |-
+    Zuschlagskalkulation für ein Angebot: Woher nimmt man die **Einzelkosten**, woher die **Gemeinkosten**?
+  antwort: |-
+    - **Einzelkosten** schätzt man für den Auftrag (Material, Arbeitszeit).
+    - **Gemeinkosten** kommen über die **Zuschlagssätze** dazu.
+- typ: falle
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 204, 207–209
+  deckt: [i12.schema, i11.grundlagen]
+  frage: |-
+    Zuschlagskalkulation: Worauf beziehen sich die Prozentsätze für **MGK, FGK, VwGK/VtGK, Gewinn und Mehrwertsteuer**?
+  antwort: |-
+    - MGK → Materialeinzelkosten
+    - FGK → Fertigungseinzelkosten
+    - VwGK und VtGK → **Herstellkosten**
+    - Gewinn → **Selbstkosten**
+    - Mehrwertsteuer → **Nettopreis**
+- typ: rechnen
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 207 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i12.regal, i12.schema]
+  w: W09
+  frage: |-
+    Tischler kalkuliert ein Regal: **MEK 1.000 €**, MGK 20 %, **FEK 2.000 €**, FGK 150 %, VwGK 10 %, VtGK 5 %. Berechne **Herstell- und Selbstkosten**.
+  antwort: |-
+    - Materialkosten: 1.000 + 200 = **1.200 €**
+    - Fertigungskosten: 2.000 + 3.000 = **5.000 €**
+    - **Herstellkosten: 6.200 €**
+    - + VwGK 620 € + VtGK 310 €
+    - **Selbstkosten: 7.130 €**
+  rechnung:
+  - {art: formel, formel: 1000*1.2, ergebnis: 1.200 €}
+  - {art: formel, formel: 2000*2.5, ergebnis: 5.000 €}
+  - {art: formel, formel: 1000*1.2+2000*2.5, ergebnis: 6.200 €}
+  - {art: formel, formel: 6200*0.1, ergebnis: 620 €}
+  - {art: formel, formel: 6200*0.05, ergebnis: 310 €}
+  - {art: formel, formel: 6200*1.15, ergebnis: 7.130 €}
+- typ: rechnen
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 207
+  deckt: [i12.regal]
+  frage: |-
+    Selbstkosten des Regals **7.130 €**, Gewinnzuschlag **20 %**, Mehrwertsteuer **19 %**. Berechne **Netto-** und **Bruttopreis**.
+  antwort: |-
+    - Gewinn: 7.130 · 20 % = **1.426 €**
+    - Nettopreis: **8.556 €**
+    - MwSt.: 8.556 · 19 % = **1.625,64 €**
+    - Bruttopreis: **10.181,64 €**
+  rechnung:
+  - {art: formel, formel: 7130*0.2, ergebnis: 1.426 €}
+  - {art: formel, formel: 7130*1.2, ergebnis: 8.556 €}
+  - {art: formel, formel: 7130*1.2*0.19, ergebnis: '1.625,64 €'}
+  - {art: formel, formel: 7130*1.2*1.19, ergebnis: '10.181,64 €'}
+- typ: unstimmigkeit
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 207
+  deckt: [i12.fehler, i12.regal]
+  frage: |-
+    Regal-Kalkulation: Auf **Folie 207** stehen Nettopreis 8.736 € und Bruttopreis 10.395,84 €. Was stimmt daran nicht?
+  antwort: |-
+    **Rechenfehler im Skript.** Aus den Zahlen der Folie folgt:
+
+    - Nettopreis: 7.130 + 1.426 = **8.556 €** (nicht 8.736 €)
+    - Bruttopreis: 8.556 · 1,19 = **10.181,64 €** (nicht 10.395,84 €)
+
+    Der Rechenweg auf der Folie stimmt. Falsch ist die Addition beim Nettopreis, der Bruttopreis ist ein Folgefehler.
+  rechnung:
+  - {art: formel, formel: 7130+1426, ergebnis: 8.556 €}
+  - {art: formel, formel: 8556*1.19, ergebnis: '10.181,64 €'}
+- typ: rechnen
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 209
+  deckt: [i12.auftrag, i12.schema]
+  frage: |-
+    **MEK 300**, MGK 10 %, **FEK 200**, FGK 131 %, Sondereinzelkosten der Fertigung **8** (€). Berechne die **Herstellkosten**.
+  antwort: |-
+    - Materialkosten: 300 + 30 = **330 €**
+    - Fertigungskosten: 200 + 262 + 8 = **470 €**
+    - **Herstellkosten: 800 €**
+  rechnung:
+  - {art: formel, formel: 300*1.1, ergebnis: 330 €}
+  - {art: formel, formel: 200+200*1.31+8, ergebnis: 470 €}
+  - {art: formel, formel: 330+470, ergebnis: 800 €}
+- typ: rechnen
+  folien: [34]
+  quelle: Kernidee 12 · Skript F. 209
+  deckt: [i12.auftrag, i12.schema]
+  frage: |-
+    **Herstellkosten 800 €**, VwGK 10 %, VtGK 2 %, Sondereinzelkosten des Vertriebs **200 €**. Berechne die **Selbstkosten**.
+  antwort: |-
+    800 + 80 + 16 + 200 = **1.096 €**
+
+    *Falle: Die Sondereinzelkosten des Vertriebs kommen erst nach den Herstellkosten dazu und bekommen keinen Zuschlag.*
+  rechnung:
+  - {art: formel, formel: 800+800*0.1+800*0.02+200, ergebnis: 1.096 €}
+- typ: rechnen
+  folien: [35]
+  quelle: Kernidee 13 · Skript F. 210
+  deckt: [i13.aufgabe]
+  frage: |-
+    1.000 Standard-PCs (Einzelkosten je **250 €**) und 1.000 Spezial-PCs (je **400 €**). Fertigungsgemeinkosten **975.000 €**. Berechne **Zuschlagssatz Fertigung** und **Herstellkosten gesamt**.
+  antwort: |-
+    1. Einzelkosten: 1.000 · 250 + 1.000 · 400 = **650.000 €**
+    2. Zuschlagssatz: 975.000 / 650.000 = **150 %**
+    3. Herstellkosten: 650.000 + 975.000 = **1.625.000 €**
+  rechnung:
+  - {art: formel, formel: 1000*250+1000*400, ergebnis: 650.000 €}
+  - {art: formel, formel: 975000/650000*100, ergebnis: 150 %}
+  - {art: formel, formel: 650000+975000, ergebnis: 1.625.000 €}
+- typ: rechnen
+  folien: [35]
+  quelle: Kernidee 13 · Skript F. 210
+  deckt: [i13.aufgabe]
+  frage: |-
+    Herstellkosten gesamt **1.625.000 €**, Gemeinkosten Verwaltung und Vertrieb **325.000 €**. Berechne den **Zuschlagssatz Verwaltung und Vertrieb**.
+  antwort: |-
+    325.000 / 1.625.000 = **20 %**
+  rechnung:
+  - {art: formel, formel: 325000/1625000*100, ergebnis: 20 %}
+- typ: rechnen
+  folien: [35]
+  quelle: Kernidee 13 · Skript F. 210
+  deckt: [i13.aufgabe]
+  frage: |-
+    PC-Aufgabe: Zuschlag Fertigung **150 %**, Verwaltung und Vertrieb **20 %**. Berechne die **Selbstkosten je Stück** für Standard-PC (Einzelkosten 250 €) und Spezial-PC (400 €).
+  antwort: |-
+    - Standard: 250 · 2,5 = **625 €** → · 1,2 = **750 €**
+    - Spezial: 400 · 2,5 = **1.000 €** → · 1,2 = **1.200 €**
+  rechnung:
+  - {art: formel, formel: 250*2.5, ergebnis: 625 €}
+  - {art: formel, formel: 250*2.5*1.2, ergebnis: 750 €}
+  - {art: formel, formel: 400*2.5, ergebnis: 1.000 €}
+  - {art: formel, formel: 400*2.5*1.2, ergebnis: 1.200 €}
+- typ: rechnen
+  folien: [35]
+  quelle: Kernidee 13 · Skript F. 210
+  deckt: [i13.aufgabe]
+  frage: |-
+    PC-Aufgabe: Selbstkosten 750 € und 1.200 €, je 1.000 Stück. Mit welcher **Probe** prüfst du das Ergebnis?
+  antwort: |-
+    Stückzahl · Selbstkosten muss die **Summe aller Kosten** ergeben:
+
+    - 1.000 · 750 + 1.000 · 1.200 = **1.950.000 €**
+    - 650.000 + 975.000 + 325.000 = **1.950.000 €** ✓
+  rechnung:
+  - {art: formel, formel: 1000*750+1000*1200, ergebnis: 1.950.000 €}
+  - {art: formel, formel: 650000+975000+325000, ergebnis: 1.950.000 €}
+- typ: aufzaehlung
+  folien: [35]
+  quelle: Kernidee 13 · Skript F. 210
+  deckt: [i13.aufgabe]
+  frage: |-
+    In welchen **vier Schritten** kommt man von Jahreskosten zu Stückkosten?
+  antwort: |-
+    1. Zuschlagssatz Fertigung
+    2. Herstellkosten gesamt
+    3. Zuschlagssatz Verwaltung und Vertrieb
+    4. Selbstkosten je Stück
+- typ: fakt
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 213
+  stern: true
+  deckt: [i14.schwaeche]
+  frage: |-
+    Welche **Schwäche** haben Zuschlagssätze bei Klein- und Großaufträgen?
+  antwort: |-
+    „Kleinaufträge werden so zu billig, Großaufträge zu teuer kalkuliert.“
+
+    Grund: Die Zuschläge wachsen streng mit den Einzelkosten, obwohl Angebot, Einkauf und Rüsten nur **einmal** anfallen.
+- typ: fakt
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 214
+  stern: true
+  deckt: [i14.verfeinerung]
+  frage: |-
+    In welche zwei Teile zerlegt man die **Fertigungsgemeinkosten** bei der Maschinenstundensatzrechnung?
+  antwort: |-
+    1. **Maschinenkosten** (verrechnet nach Laufzeit)
+    2. **Rest-Fertigungsgemeinkosten**
+- typ: formel
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 215
+  stern: true
+  deckt: [i14.formel]
+  frage: |-
+    **Maschinenstundensatz**: Formel?
+  antwort: |-
+    **Maschinenstundensatz = maschinenabhängige Fertigungskosten / Maschinenlaufzeit** (in €/h)
+- typ: formel
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 215
+  stern: true
+  deckt: [i14.kostenarten]
+  frage: |-
+    Maschinenstundensatz: Wie berechnet man **Abschreibung** und **Zins** pro Jahr?
+  antwort: |-
+    - **Abschreibung** = (Ausgangswert − Restwert) / Jahre
+    - **Zins** = Ausgangswert / 2 · Zinssatz
+
+    Für Monatswerte beides **durch 12** teilen.
+- typ: formel
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 215
+  stern: true
+  deckt: [i14.kostenarten]
+  frage: |-
+    Maschinenstundensatz: Wie berechnet man **Platzkosten** und **Energiekosten**?
+  antwort: |-
+    - **Platz** = Fläche · Raumkosten je m²
+    - **Energie** = kW · Strompreis · Laufzeit (+ Anschluss)
+- typ: fakt
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 215
+  deckt: [i14.kostenarten]
+  frage: |-
+    Maschinenstundensatz: Warum verzinst man nur den **halben Ausgangswert**?
+  antwort: |-
+    So viel Kapital ist **im Schnitt gebunden**. Der Wert der Maschine sinkt über die Nutzungsdauer.
+- typ: aufzaehlung
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 215–217
+  deckt: [i14.kostenarten]
+  frage: |-
+    Maschinenkosten: Welche Kostenarten sind **fix**, welche **variabel**, welche haben **beides**?
+  antwort: |-
+    - **fix:** Abschreibung, Zins, Platz
+    - **beides:** Energie (Anschluss + Verbrauch), Instandhaltung (Grundkosten + laufzeitabhängiger Teil)
+    - **variabel:** Werkzeuge, Betriebsstoffe
+- typ: rechnen
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 217
+  deckt: [i14.beispiel, i14.kostenarten]
+  frage: |-
+    Maschine **180.000 €**, 10 Jahre, Restwert 0 €, Zinssatz 8 %, Fläche 20 m² zu 8 €/m² im Monat. Berechne **Abschreibung, Zins und Platz** pro Monat.
+  antwort: |-
+    - Abschreibung: 180.000 / 10 / 12 = **1.500 €**
+    - Zins: 90.000 · 8 % / 12 = **600 €**
+    - Platz: 20 · 8 = **160 €**
+  rechnung:
+  - {art: formel, formel: 180000/10/12, ergebnis: 1.500 €}
+  - {art: formel, formel: 180000/2*0.08/12, ergebnis: 600 €}
+  - {art: formel, formel: 20*8, ergebnis: 160 €}
+- typ: rechnen
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 217
+  deckt: [i14.beispiel, i14.kostenarten]
+  frage: |-
+    Berechne die **variablen Maschinenkosten je Stunde**: 6 kW zu 0,15 €/kWh, Instandhaltung 1.800 € je 1.000 h, Werkzeuge 500 € je 100 h, Betriebsstoffe 200 € je 100 h.
+  antwort: |-
+    - Energie: 6 · 0,15 = **0,90 €/h**
+    - Instandhaltung: 1.800 / 1.000 = **1,80 €/h**
+    - Werkzeuge: 500 / 100 = **5,00 €/h**
+    - Betriebsstoffe: 200 / 100 = **2,00 €/h**
+    - **Summe: 9,70 €/h**
+  rechnung:
+  - {art: formel, formel: 6*0.15, ergebnis: '0,90 €/h'}
+  - {art: formel, formel: 1800/1000, ergebnis: '1,80 €/h'}
+  - {art: formel, formel: 500/100, ergebnis: '5,00 €/h'}
+  - {art: formel, formel: 200/100, ergebnis: '2,00 €/h'}
+  - {art: formel, formel: 6*0.15+1.8+5+2, ergebnis: '9,70 €/h'}
+- typ: rechnen
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 217
+  deckt: [i14.beispiel]
+  frage: |-
+    Fixe Maschinenkosten im Monat: Abschreibung 1.500 €, Zins 600 €, Platz 160 €, Stromanschluss 40 €, Instandhaltung 200 €. Variabel **9,70 €/h**. Berechne den **Maschinenstundensatz** bei **250 h** und bei **150 h**.
+  antwort: |-
+    Fix gesamt: **2.500 €**
+
+    - 250 h: 2.500 / 250 + 9,70 = **19,70 €/h**
+    - 150 h: 2.500 / 150 + 9,70 = **26,37 €/h**
+  rechnung:
+  - {art: formel, formel: 1500+600+160+40+200, ergebnis: 2.500 €}
+  - {art: formel, formel: 2500/250+9.7, ergebnis: '19,70 €/h'}
+  - {art: formel, formel: 2500/150+9.7, ergebnis: '26,37 €/h'}
+- typ: fakt
+  folien: [35]
+  quelle: Kernidee 14 · Skript F. 217
+  stern: true
+  deckt: [i14.auslastung]
+  frage: |-
+    Wie wirkt eine **geringere Auslastung** auf den Maschinenstundensatz?
+  antwort: |-
+    „Je geringer die Auslastung, desto höher der Fixkostenanteil je Stunde.“ Der variable Anteil bleibt gleich.
+- typ: definition
+  folien: [36]
+  quelle: Kernidee 15 · Skript F. 220
+  stern: true
+  deckt: [i15.def]
+  frage: |-
+    Was ist der **Deckungsbeitrag (DB)**, und wofür nutzt man ihn?
+  antwort: |-
+    „der Beitrag, den ein Produkt zur Deckung der fixen Kosten leistet“
+
+    Für **kurzfristige Entscheidungen** über das Produktions- und Absatzprogramm.
+- typ: formel
+  folien: [36]
+  quelle: Kernidee 15 · Skript F. 220–221
+  stern: true
+  deckt: [i15.formeln]
+  frage: |-
+    **Deckungsbeitrag** und **Betriebserfolg**: Formeln?
+  antwort: |-
+    **DB = Erlöse − variable Kosten**
+
+    **Betriebserfolg = Summe aller DB − fixe Kosten**
+- typ: klausurfrage
+  folien: [36]
+  quelle: Kernidee 15 · Skript F. 220–222 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i15.def, i15.formeln, i15.bild]
+  w: W10
+  frage: |-
+    Was ist ein **Deckungsbeitrag** und wie wird er berechnet?
+  antwort: |-
+    Der Beitrag, den ein Produkt zur Deckung der fixen Kosten leistet: **DB = Erlöse − variable Kosten**.
+
+    {{bild:kap6_zf-deckungsbeitrag|Vom Erlös über den Deckungsbeitrag zum Gewinn}}
+- typ: maske
+  folien: [36]
+  quelle: Kernidee 15 · Skript F. 220
+  deckt: [i15.bild]
+  frage: |-
+    Vom Erlös zum Gewinn: Was steht bei **A bis D**? Wie groß ist B, wenn A = 1.750 ist?
+
+    {{bild:kap6_zf-deckungsbeitrag-ohne-felder|Treppe vom Erlös zum Gewinn, Felder verdeckt}}
+  antwort: |-
+    - **A** variable Kosten (1.750)
+    - **B** Deckungsbeitrag: 2.400 − 1.750 = **650**
+    - **C** fixe Kosten: 650 − 250 = **400**
+    - **D** Gewinn (250)
+  rechnung:
+  - {art: formel, formel: 2400-1750, ergebnis: '650'}
+  - {art: formel, formel: 650-250, ergebnis: '400'}
+- typ: rechnen
+  folien: [36]
+  quelle: Kernidee 15 · Skript F. 221
+  deckt: [i15.tabelle, i15.formeln]
+  frage: |-
+    Vier Produkte: Erlöse **500 / 700 / 400 / 800**, variable Kosten **400 / 500 / 250 / 600**, Fixkosten gesamt **400**. Berechne alle DB und den **Betriebserfolg**.
+  antwort: |-
+    | Produkt | 1 | 2 | 3 | 4 | Summe |
+    |---|---|---|---|---|---|
+    | Erlöse | 500 | 700 | 400 | 800 | 2.400 |
+    | variable Kosten | 400 | 500 | 250 | 600 | 1.750 |
+    | **DB** | **100** | **200** | **150** | **200** | **650** |
+
+    Betriebserfolg = 650 − 400 = **250**
+  rechnung:
+  - {art: formel, formel: 500-400, ergebnis: '100'}
+  - {art: formel, formel: 700-500, ergebnis: '200'}
+  - {art: formel, formel: 400-250, ergebnis: '150'}
+  - {art: formel, formel: 500+700+400+800, ergebnis: '2.400'}
+  - {art: formel, formel: 400+500+250+600, ergebnis: '1.750'}
+  - {art: formel, formel: 100+200+150+200, ergebnis: '650'}
+  - {art: formel, formel: 650-400, ergebnis: '250'}
+- typ: rechnen
+  folien: [36]
+  quelle: Kernidee 15 · Skript F. 222
+  deckt: [i15.vollkosten, i15.tabelle]
+  frage: |-
+    Produkt 1: Erlöse **500**, variable Kosten **400**, zugeteilte Fixkosten **150**. Laut Vollkostenrechnung macht es Verlust. Der Betriebserfolg ist 250. Was passiert, wenn man es **streicht**?
+  antwort: |-
+    - Vollkosten: 500 − 400 − 150 = **−50**
+    - Ohne Produkt 1 fehlt sein DB von **100**, die Fixkosten bleiben.
+    - Neuer Betriebserfolg: 550 − 400 = **150** statt 250
+
+    → **Nicht streichen.**
+  rechnung:
+  - {art: formel, formel: 500-400-150, ergebnis: −50}
+  - {art: formel, formel: 500-400, ergebnis: '100'}
+  - {art: formel, formel: 650-100-400, ergebnis: '150'}
+- typ: falle
+  folien: [36]
+  quelle: Kernidee 15 · Skript F. 222
+  deckt: [i15.vollkosten, i15.tabelle]
+  frage: |-
+    Warum kann die **Vollkostenrechnung** bei der Frage „Produkt streichen?“ in die Irre führen?
+  antwort: |-
+    Sie verteilt die Fixkosten **nach einem Schlüssel** auf die Produkte. Streicht man ein Produkt, verschwinden diese Fixkosten aber nicht, nur sein Deckungsbeitrag fehlt.
+
+    | Produkt | 1 | 2 | 3 | 4 | Summe |
+    |---|---|---|---|---|---|
+    | DB | 100 | 200 | 150 | 200 | 650 |
+    | − Fixkosten | 150 | 100 | 50 | 100 | 400 |
+    | Ergebnis | −50 | 100 | 100 | 100 | 250 |
+- typ: verwechslung
+  folien: [36]
+  quelle: Kernidee 15 · Skript F. 188, 220–222
+  stern: true
+  deckt: [i15.frist]
+  frage: |-
+    Bleibt ein Produkt im Programm? Was gilt **kurzfristig**, was **langfristig**?
+  antwort: |-
+    - **kurzfristig:** „Ein Produkt mit positivem Deckungsbeitrag bleibt im Programm.“ Preisuntergrenze: variable Stückkosten
+    - **langfristig:** Die Erlöse müssen **alle Kosten** decken, also auch die fixen.
+- typ: formel
+  folien: [36]
+  quelle: Kernidee 15 · nicht im Skript
+  deckt: [i15.breakeven]
+  frage: |-
+    **Gewinnschwelle (Break-even-Menge)**: Formel?
+  antwort: |-
+    **Gewinnschwelle = Fixkosten / Stückdeckungsbeitrag**
+- typ: rechnen
+  folien: [36]
+  quelle: Kernidee 15 · nicht im Skript
+  deckt: [i15.breakeven]
+  frage: |-
+    Fixkosten **40.000 €**, Stückdeckungsbeitrag **20 €**. Ab welcher Menge macht das Produkt Gewinn?
+  antwort: |-
+    40.000 / 20 = **2.000 Stück**
+  rechnung:
+  - {art: formel, formel: 40000/20, ergebnis: 2.000 Stück}
+- typ: rechnen
+  folien: [36]
+  quelle: Kernidee 15 · nicht im Skript
+  deckt: [i15.breakeven, i15.formeln]
+  frage: |-
+    Preis **85 €**, variable Stückkosten **49 €**, Fixkosten **108.000 €**. Berechne Stückdeckungsbeitrag, **Gewinnschwelle** und den Gewinn bei 4.000 Stück.
+  antwort: |-
+    - Stück-DB: 85 − 49 = **36 €**
+    - Gewinnschwelle: 108.000 / 36 = **3.000 Stück**
+    - Gewinn: 4.000 · 36 − 108.000 = **36.000 €**
+  rechnung:
+  - {art: formel, formel: 85-49, ergebnis: 36 €}
+  - {art: formel, formel: 108000/36, ergebnis: 3.000 Stück}
+  - {art: formel, formel: 4000*36-108000, ergebnis: 36.000 €}

@@ -1,0 +1,1318 @@
+# BWL Zusammenfassung Kapitel 5: Produktion
+# Quelle: „BWL: Das Wichtigste aus Kapitel 1 bis 6“ (36 Seiten); Folienangaben (F.) = Vorlesungsskript WiSe 2026/27.
+# Bauen:  python3 werkzeuge/karten.py bauen bwl/quellen/kap5_zusammenfassung_karten.yaml
+# Prüfen: python3 werkzeuge/karten.py pruefen bwl/quellen/kap5_zusammenfassung_karten.yaml --skript <zusammenfassung.pdf> --urls
+fach: bwl
+csv: bwl/karten/kap5_zusammenfassung-produktion.csv
+matrix: bwl/quellen/kap5_zusammenfassung_abdeckung.md
+titel: 'BWL Zusammenfassung Kapitel 5: Produktion'
+folien_praefix: Zsf. S.
+fragen_titel: Selbsttest-Fragen (Seite 28)
+inhalte:
+- {id: faden, folie: 22, text: 'Roter Faden: Faktoren → Make or Buy → Fertigung → Auftrag → Steuerung'}
+- {id: i1.def, folie: 22, text: Definition Produktion (Sicht der BWL)}
+- {id: i1.lage, folie: 22, text: Zwischen Materialwirtschaft und Marketing}
+- {id: i1.sichten, folie: 22, text: 'Enge Sicht, Sicht der BWL, weite Sicht'}
+- {id: i2.faktoren, folie: 22, text: 'Produktionsfaktoren: Elementarfaktoren, dispositive Faktoren, Information
+    und Wissen'}
+- {id: i2.dispositiv, folie: 22, text: Dispositive Faktoren}
+- {id: i2.elementar, folie: 22, text: 'Betriebsmittel, Material, Arbeitsleistung'}
+- {id: i2.prueffrage, folie: 22, text: Prüffrage Material oder Betriebsmittel}
+- {id: i2.entscheidung, folie: 22, text: Originäre und derivative Entscheidung}
+- {id: i3.seiten, folie: 23, text: Informationelle und materielle Seite}
+- {id: i3.richtung, folie: 23, text: 'Gefertigt vorwärts, geplant rückwärts'}
+- {id: i3.skizze, folie: 23, text: Input-Output-Modell der Produktion}
+- {id: i4.def, folie: 23, text: Definition Produktionsmanagement}
+- {id: i4.zeit, folie: 23, text: 'Operativ, taktisch, strategisch (1 – 3 – 10)'}
+- {id: i4.felder, folie: 23, text: Vier Gestaltungsfelder}
+- {id: i4.beispiele, folie: 23, text: Beispiele je Feld und Zeitebene}
+- {id: i5.programm, folie: 24, text: 'Produktionsprogramm, Fertigungstiefe'}
+- {id: i5.aspekte, folie: 24, text: Acht Aspekte der Make-or-Buy-Entscheidung}
+- {id: i5.pro, folie: 24, text: 'Was spricht für Make, was für Buy'}
+- {id: i5.menge, folie: 24, text: Kritische Menge}
+- {id: i6.baum, folie: 24, text: Fertigungsarten nach Stückzahl und Wiederholung}
+- {id: i6.arten, folie: 24, text: Kennzeichen und Beispiele der Fertigungsarten}
+- {id: i6.los, folie: 24, text: Los}
+- {id: i6.mass, folie: 24, text: Mass Customization}
+- {id: i7.def, folie: 25, text: Betriebsorganisation}
+- {id: i7.teilung, folie: 25, text: 'Nutzen, Folgen, Grenzen der Arbeitsteilung'}
+- {id: i7.beispiel, folie: 25, text: Rechenbeispiel Meister und Fachkraft}
+- {id: i7.aufbau, folie: 25, text: Aufbau- und Ablauforganisation}
+- {id: i7.formen, folie: 25, text: 'Funktionale, Sparten-, Matrixorganisation'}
+- {id: i8.def, folie: 25, text: 'Fertigungsprinzip: Definition'}
+- {id: i8.ordnung, folie: 25, text: Fünf Prinzipien und ihr Ordnungskriterium}
+- {id: i8.staerken, folie: 25, text: Stärken und Schwächen der Fertigungsprinzipien}
+- {id: i8.beispiele, folie: 25, text: Beispiele der Fertigungsprinzipien}
+- {id: i8.durchlauf, folie: 25, text: Durchlaufzeit in der Werkstatt}
+- {id: i8.takt, folie: 25, text: Taktzeit in der Linie}
+- {id: i9.formen, folie: 26, text: Montageformen nach Objekt und Arbeitsplatz}
+- {id: i10.formen, folie: 26, text: 'BTS, ATO, ETO'}
+- {id: i10.lager, folie: 26, text: 'Vor dem Lager Prognose, danach Auftrag'}
+- {id: i10.eigen, folie: 26, text: Eigenschaften und Beispiele}
+- {id: i10.fluesse, folie: 26, text: Informations- und Materialfluss}
+- {id: i11.def, folie: 27, text: 'PPS: Aufgabe'}
+- {id: i11.kern, folie: 27, text: Vier Kernaufgaben mit Leitfragen}
+- {id: i11.quer, folie: 27, text: 'Drei Querschnittsaufgaben, Datenverwaltung'}
+- {id: i11.alltag, folie: 27, text: PPS im Alltag}
+- {id: i11.basis, folie: 27, text: Vier Basisdaten je Produkt}
+- {id: i12.bedarf, folie: 27, text: 'Primär-, Sekundär-, Tertiärbedarf'}
+- {id: i12.netto, folie: 27, text: Nettobedarf}
+- {id: i12.stufen, folie: 27, text: Fünf Stufen der Eigenfertigung}
+- {id: i13.markt, folie: 28, text: Marktorientierte Ziele der PPS}
+- {id: i13.betrieb, folie: 28, text: Betriebliche Ziele der PPS}
+- {id: i13.konflikt, folie: 28, text: Zielkonflikte}
+wiederholungsfragen:
+- {id: W01, folie: '128', frage: 'Was umfasst die Produktion im betrieblichen Ablauf?', braucht: [i1.def, i1.sichten]}
+- {id: W02, folie: 129–130, frage: 'Was sind die wesentlichen Produktionsfaktoren?', braucht: [i2.faktoren, i2.elementar,
+    i2.dispositiv]}
+- {id: W03, folie: '134', frage: Skizziere ein vereinfachtes Input-Output-Modell der Produktion., braucht: [i3.skizze]}
+- {id: W04, folie: '131', frage: 'Welche inhaltlichen Aspekte gestaltet das Produktionsmanagement?', braucht: [
+    i4.felder]}
+- {id: W05, folie: '131', frage: 'Wie gliedert man das Produktionsmanagement zeitlich?', braucht: [i4.zeit]}
+- {id: W06, folie: 132–133, frage: 'Was ist eine Make-or-Buy-Entscheidung? Nenne vier Aspekte.', braucht: [i5.aspekte,
+    i5.pro]}
+- {id: W07, folie: 135–136, frage: Erläutere die Fertigungsarten nach Stückzahl und Wiederholung., braucht: [i6.baum,
+    i6.arten]}
+- {id: W08, folie: '136', frage: 'Was versteht man unter Mass Customization?', braucht: [i6.mass]}
+- {id: W09, folie: '145, 150', frage: 'Welche räumlichen Ablaufarten gibt es in Fertigung und Montage?', braucht: [
+    i8.ordnung, i9.formen]}
+- {id: W10, folie: '152', frage: 'Welche Formen der Auftragsabwicklung unterscheidet man?', braucht: [i10.formen]}
+- {id: W11, folie: '153', frage: 'Was sind die Kernaufgaben der PPS?', braucht: [i11.kern]}
+- {id: W12, folie: '157', frage: Erläutere grob den Ablauf der PPS., braucht: [i11.kern, i12.bedarf, i12.netto]}
+- {id: W13, folie: '158', frage: Nenne je drei marktorientierte und drei betriebliche Ziele der PPS., braucht: [
+    i13.markt, i13.betrieb]}
+karten:
+- typ: aufzaehlung
+  folien: [22]
+  quelle: Überblick
+  deckt: [faden]
+  frage: |-
+    Kapitel 5 in fünf Stationen: Wie führt der rote Faden von den **Faktoren** bis zur **Steuerung**?
+  antwort: |-
+    1. **Faktoren:** Input sind Maschinen, Material und Arbeit.
+    2. **Make or Buy:** Was macht man selbst, was kauft man zu?
+    3. **Fertigung:** Stückzahl und Ablauf prägen die Fabrik.
+    4. **Auftrag:** Produziert wird auf Lager oder auf Bestellung.
+    5. **Steuerung:** Die PPS plant, was wann und wo entsteht.
+- typ: definition
+  folien: [22]
+  quelle: Kernidee 1 · Skript F. 128
+  stern: true
+  deckt: [i1.def]
+  frage: |-
+    Was ist **Produktion** in der BWL? (Wortlaut)
+  antwort: |-
+    Eine Teilfunktion des Betriebs: „technische und organisatorische Transformationsprozesse der Planung, Vorbereitung und Herstellung materieller Güter durch effektive und effiziente Kombination der Produktionsfaktoren im Auftragsprozess“
+- typ: luecke
+  folien: [22]
+  quelle: Kernidee 1 · Skript F. 128
+  deckt: [i1.def]
+  frage: |-
+    Produktion (BWL): technische und organisatorische **?** der Planung, Vorbereitung und Herstellung **?** Güter durch effektive und effiziente Kombination der **?** im **?**.
+  antwort: |-
+    Transformationsprozesse · materieller · Produktionsfaktoren · Auftragsprozess
+- typ: klausurfrage
+  folien: [22]
+  quelle: Kernidee 1 · Skript F. 128 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i1.def, i1.sichten, i1.lage]
+  w: W01
+  frage: |-
+    Was umfasst die **Produktion** im betrieblichen Ablauf?
+  antwort: |-
+    In der BWL den **ganzen Auftragsprozess**: Planung, Vorbereitung und Herstellung. Sie liegt zwischen Materialwirtschaft und Marketing.
+
+    {{bild:kap5_zf-produktionsbegriff|Enge Sicht, Sicht der BWL, weite Sicht}}
+- typ: maske
+  folien: [22]
+  quelle: Kernidee 1 · Skript F. 128
+  stern: true
+  deckt: [i1.sichten]
+  frage: |-
+    Produktionsbegriff: Welche **Sicht** steht bei A, B und C?
+
+    {{bild:kap5_zf-produktionsbegriff-ohne-sichten|Drei Sichten auf Produktion, Namen verdeckt}}
+  antwort: |-
+    - **A** Enge Sicht: nur Fertigung, reine Transformation
+    - **B** Sicht der BWL: der Auftragsprozess (Planung, Vorbereitung, Herstellung)
+    - **C** Weite Sicht: der gesamte Produktlebenslauf, auch für immaterielle Produkte
+- typ: fakt
+  folien: [22]
+  quelle: Kernidee 1 · Skript F. 128
+  deckt: [i1.sichten]
+  frage: |-
+    Welche zwei Abschnitte kommen in der **weiten Sicht** auf Produktion nach der Herstellung noch dazu?
+  antwort: |-
+    **Betreuung/Erhalt** und **Recycling**
+- typ: aufzaehlung
+  folien: [22]
+  quelle: Kernidee 2 · Skript F. 129
+  stern: true
+  deckt: [i2.faktoren]
+  frage: |-
+    Welche drei Gruppen von **Produktionsfaktoren** gibt es?
+  antwort: |-
+    1. Elementarfaktoren
+    2. Dispositive Faktoren
+    3. Information und Wissen
+- typ: klausurfrage
+  folien: [22]
+  quelle: Kernidee 2 · Skript F. 129–130 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i2.faktoren, i2.elementar, i2.dispositiv]
+  w: W02
+  frage: |-
+    Was sind die wesentlichen **Produktionsfaktoren**?
+  antwort: |-
+    - **Elementarfaktoren:** Betriebsmittel (Potenzialfaktoren), Material (Repetierfaktoren), Arbeitsleistung
+    - **Dispositive Faktoren:** Planung, Organisation und Kontrolle des Faktoreinsatzes
+    - dazu **Information und Wissen**
+
+    {{bild:kap5_zf-produktionsfaktoren|Dispositive Faktoren und Elementarfaktoren}}
+- typ: definition
+  folien: [22]
+  quelle: Kernidee 2 · Skript F. 129
+  stern: true
+  deckt: [i2.dispositiv]
+  frage: |-
+    Was sind **dispositive Faktoren**, und was machen sie mit den Elementarfaktoren?
+  antwort: |-
+    „Planung, Organisation und Kontrolle“ des Faktoreinsatzes. Sie **kombinieren** die Elementarfaktoren.
+- typ: maske
+  folien: [22]
+  quelle: Kernidee 2 · Skript F. 129–130
+  stern: true
+  deckt: [i2.elementar]
+  frage: |-
+    Elementarfaktoren: Was steht bei **A bis E**?
+
+    {{bild:kap5_zf-produktionsfaktoren-ohne-elementar|Elementarfaktoren verdeckt}}
+  antwort: |-
+    - **A** Betriebsmittel = **B** Potenzialfaktoren
+    - **C** Material = **D** Repetierfaktoren
+    - **E** Arbeitsleistung
+- typ: maske
+  folien: [22]
+  quelle: Kernidee 2 · Skript F. 129
+  deckt: [i2.dispositiv, i2.faktoren]
+  frage: |-
+    Welche **Faktorgruppen** stehen bei A (oben) und B (unten)?
+
+    {{bild:kap5_zf-produktionsfaktoren-ohne-titel|Produktionsfaktoren, Gruppen verdeckt}}
+  antwort: |-
+    - **A** Dispositive Faktoren
+    - **B** Elementarfaktoren
+- typ: verwechslung
+  folien: [22]
+  quelle: Kernidee 2 · Skript F. 129–130
+  deckt: [i2.elementar, i2.prueffrage]
+  frage: |-
+    **Betriebsmittel** oder **Material**: Mit welcher Prüffrage unterscheidest du sie?
+  antwort: |-
+    **Steckt es hinterher im Produkt?**
+
+    - **Ja:** Material (Repetierfaktor, wird immer neu beschafft)
+    - **Nein:** Betriebsmittel (Potenzialfaktor, wird genutzt und bleibt im Betrieb, z. B. Gebäude, Maschinen)
+- typ: anwendung
+  folien: [22]
+  quelle: Kernidee 2 · Skript F. 130
+  deckt: [i2.elementar, i2.dispositiv, i2.prueffrage]
+  frage: |-
+    Welcher Produktionsfaktor? **a)** Blech für die Karosserie **b)** Schweißroboter **c)** Montage am Fließband **d)** Schichtplanung durch die Leitung
+  antwort: |-
+    - **a)** Material
+    - **b)** Betriebsmittel
+    - **c)** Arbeitsleistung
+    - **d)** dispositiver Faktor
+- typ: verwechslung
+  folien: [22]
+  quelle: Kernidee 2 · Skript F. 130
+  deckt: [i2.entscheidung]
+  frage: |-
+    **Originäre** oder **derivative** Entscheidung: Worin liegt der Unterschied? Je ein Beispiel.
+  antwort: |-
+    - **originär (ursprünglich):** grundlegend, nicht übertragbar, z. B. Produktionsprogramm (was und wie viel)
+    - **derivativ (abgeleitet):** folgt aus den originären und setzt sie durch Planung, Organisation und Kontrolle um, z. B. Schichtplan für die nächste Woche
+- typ: aufzaehlung
+  folien: [22]
+  quelle: Kernidee 2 · Skript F. 130
+  stern: true
+  deckt: [i2.entscheidung]
+  frage: |-
+    Welche drei Merkmale hat eine **originäre Entscheidung**?
+  antwort: |-
+    1. sehr bedeutend für Vermögen und Ertrag
+    2. auf das ganze Unternehmen gerichtet
+    3. nicht übertragbar
+- typ: fakt
+  folien: [23]
+  quelle: Kernidee 3 · Skript F. 134
+  stern: true
+  deckt: [i3.seiten]
+  frage: |-
+    Welche **zwei Seiten** hat der Transformationsprozess der Produktion?
+  antwort: |-
+    Eine **informationelle** und eine **materielle** Seite.
+- typ: falle
+  folien: [23]
+  quelle: Kernidee 3 · nicht im Skript
+  deckt: [i3.richtung]
+  frage: |-
+    In welche Richtung wird **gefertigt**, in welche wird **geplant**?
+  antwort: |-
+    - **gefertigt:** vom Input zum Output
+    - **geplant:** rückwärts, vom gewünschten Erzeugnis zum nötigen Input
+- typ: skizze
+  folien: [23]
+  quelle: Kernidee 3 · Skript F. 134 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i3.skizze, i3.seiten, i3.richtung]
+  w: W03
+  frage: |-
+    Skizziere ein vereinfachtes **Input-Output-Modell der Produktion**.
+  antwort: |-
+    {{bild:kap5_zf-input-output|Input-Output-Modell der Produktion}}
+- typ: maske
+  folien: [23]
+  quelle: Kernidee 3 · Skript F. 134
+  deckt: [i3.skizze]
+  frage: |-
+    Input-Output-Modell: Was steht bei **A** (Input) und **B** (Output)?
+
+    {{bild:kap5_zf-input-output-ohne-enden|Input-Output-Modell, Enden verdeckt}}
+  antwort: |-
+    - **A** Rohmaterial, Halbzeuge, Bauteile, Baugruppen
+    - **B** Erzeugnisse (Produkte, Baugruppen)
+- typ: maske
+  folien: [23]
+  quelle: Kernidee 3 · Skript F. 134
+  stern: true
+  deckt: [i3.skizze, i3.seiten]
+  frage: |-
+    Input-Output-Modell: Wie heißen die beiden **Prozesse** A und B in der Transformation?
+
+    {{bild:kap5_zf-input-output-ohne-prozesse|Input-Output-Modell, Prozesse verdeckt}}
+  antwort: |-
+    - **A** Informationelle Prozesse
+    - **B** Materielle Prozesse
+- typ: maske
+  folien: [23]
+  quelle: Kernidee 3 · Skript F. 134
+  deckt: [i3.skizze]
+  frage: |-
+    Input-Output-Modell: Was wirkt von oben (**A, B**) und von unten (**C, D**) auf die Transformation ein?
+
+    {{bild:kap5_zf-input-output-ohne-einfluss|Input-Output-Modell, Einflüsse verdeckt}}
+  antwort: |-
+    - **A** Prognosen, Aufträge
+    - **B** Ziele, Vorgaben
+    - **C** Maschinen, Werkzeuge, Personal
+    - **D** Hilfs-/Betriebsstoffe, Hilfsmittel, Dienstleistungen
+- typ: maske
+  folien: [23]
+  quelle: Kernidee 3 · nicht im Skript
+  deckt: [i3.richtung, i3.skizze]
+  frage: |-
+    Input-Output-Modell: Welcher Prozess läuft **rückwärts** (?)?
+
+    {{bild:kap5_zf-input-output-ohne-planung|Input-Output-Modell, Pfeil unten verdeckt}}
+  antwort: |-
+    Der **Planungsprozess**: vom Erzeugnis zurück zum Input.
+- typ: definition
+  folien: [23]
+  quelle: Kernidee 4 · Skript F. 131
+  stern: true
+  deckt: [i4.def]
+  frage: |-
+    Was ist **Produktionsmanagement**? (Wortlaut)
+  antwort: |-
+    „Planung, Gestaltung, Führung und Kontrolle aller am Wertschöpfungsprozess beteiligten Unternehmensbereiche“
+- typ: aufzaehlung
+  folien: [23]
+  quelle: Kernidee 4 · Skript F. 131 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i4.zeit]
+  w: W05
+  frage: |-
+    Wie gliedert man das **Produktionsmanagement zeitlich**?
+  antwort: |-
+    - **operativ:** bis 12 Monate
+    - **taktisch:** bis 3 Jahre
+    - **strategisch:** bis ca. 10 Jahre
+
+    *Merkhilfe: **1 – 3 – 10***
+- typ: aufzaehlung
+  folien: [23]
+  quelle: Kernidee 4 · Skript F. 131 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i4.felder]
+  w: W04
+  frage: |-
+    Welche vier **inhaltlichen Felder** gestaltet das Produktionsmanagement?
+  antwort: |-
+    1. **Produkte, Programm:** Was wird hergestellt, wie viel davon selbst?
+    2. **Technik, Infrastruktur:** Gebäude, Maschinen, Anlagen
+    3. **Logistik, Abläufe:** interne und externe Materialflüsse
+    4. **Personal, Organisation:** Bedarf, Qualifikation, Führung
+- typ: fakt
+  folien: [23]
+  quelle: Kernidee 4 · Skript F. 131
+  deckt: [i4.beispiele]
+  frage: |-
+    Produktionsmanagement, Feld **Produkte/Programm**: Je ein Beispiel operativ, taktisch, strategisch?
+  antwort: |-
+    - **operativ:** Teile bei Engpass vorübergehend vergeben
+    - **taktisch:** Produktpflege, also bestehende Produkte überarbeiten
+    - **strategisch:** Produkt- und Fertigungstechnologien wählen
+- typ: fakt
+  folien: [23]
+  quelle: Kernidee 4 · Skript F. 131
+  deckt: [i4.beispiele]
+  frage: |-
+    Produktionsmanagement, Feld **Technik/Infrastruktur**: Je ein Beispiel operativ, taktisch, strategisch?
+  antwort: |-
+    - **operativ:** Wartung der Maschinen einplanen
+    - **taktisch:** neue Fertigungsanlage beschaffen
+    - **strategisch:** neuen Fabrikstandort auswählen
+- typ: fakt
+  folien: [23]
+  quelle: Kernidee 4 · Skript F. 131
+  deckt: [i4.beispiele]
+  frage: |-
+    Produktionsmanagement, Feld **Logistik/Abläufe**: Je ein Beispiel operativ, taktisch, strategisch?
+  antwort: |-
+    - **operativ:** Montageplan und Materialabruf für die Folgewoche
+    - **taktisch:** Milk-run (Sammeltour) mit Lieferanten einführen
+    - **strategisch:** Logistikzentren und Liefernetz festlegen
+- typ: fakt
+  folien: [23]
+  quelle: Kernidee 4 · Skript F. 131
+  deckt: [i4.beispiele]
+  frage: |-
+    Produktionsmanagement, Feld **Personal/Organisation**: Je ein Beispiel operativ, taktisch, strategisch?
+  antwort: |-
+    - **operativ:** Schichten für die Folgewoche besetzen
+    - **taktisch:** Mitarbeiter für neue Anlagen qualifizieren
+    - **strategisch:** Organisationsform und Führungssystem wählen
+- typ: anwendung
+  folien: [23]
+  quelle: Kernidee 4 · Skript F. 131
+  deckt: [i4.zeit, i4.beispiele]
+  frage: |-
+    Operativ, taktisch oder strategisch? **a)** Fabrikstandort auswählen **b)** Schichten der Folgewoche besetzen **c)** neue Fertigungsanlage beschaffen
+  antwort: |-
+    - **a)** strategisch (bis ca. 10 Jahre)
+    - **b)** operativ (bis 12 Monate)
+    - **c)** taktisch (bis 3 Jahre)
+- typ: definition
+  folien: [24]
+  quelle: Kernidee 5 · Skript F. 132
+  stern: true
+  deckt: [i5.programm]
+  frage: |-
+    Was ist das **Produktionsprogramm**, und womit muss es abgestimmt werden?
+  antwort: |-
+    „die Gesamtheit aller zu erstellenden Produkte und Dienstleistungen“
+
+    Es ist mit dem **Absatzprogramm** abzustimmen.
+- typ: fakt
+  folien: [24]
+  quelle: Kernidee 5 · Skript F. 132
+  deckt: [i5.programm]
+  frage: |-
+    Wie hängen **Make** und die **Fertigungstiefe** zusammen?
+  antwort: |-
+    Je mehr Make (Eigenfertigung), desto **größer** die Fertigungstiefe.
+- typ: aufzaehlung
+  folien: [24]
+  quelle: Kernidee 5 · Skript F. 133
+  stern: true
+  deckt: [i5.aspekte]
+  frage: |-
+    Nenne die **acht Aspekte** einer Make-or-Buy-Entscheidung.
+  antwort: |-
+    - Kosten
+    - Finanzielle Mittel
+    - Produkt
+    - Lieferanten
+    - Produktionskapazität
+    - Mitarbeiter
+    - Marktentwicklung
+    - Know-how
+- typ: klausurfrage
+  folien: [24]
+  quelle: Kernidee 5 · Skript F. 132–133 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i5.aspekte, i5.pro]
+  w: W06
+  frage: |-
+    Was ist eine **Make-or-Buy-Entscheidung**? Nenne vier Aspekte.
+  antwort: |-
+    Die strategische Frage: **selbst herstellen (Eigenfertigung) oder zukaufen (Fremdbezug)?**
+
+    Vier Aspekte, z. B.:
+
+    - **Kosten:** Was ist günstiger?
+    - **Produktionskapazität:** frei oder ausgelastet?
+    - **Lieferanten:** Gibt es zuverlässige?
+    - **Know-how:** Muss Wissen geheim bleiben?
+- typ: fakt
+  folien: [24]
+  quelle: Kernidee 5 · Skript F. 133
+  deckt: [i5.pro]
+  frage: |-
+    Make or Buy: Was spricht bei **Kosten** und **finanziellen Mitteln** für Make, was für Buy?
+  antwort: |-
+    | | Make | Buy |
+    |---|---|---|
+    | Kosten | eigene Herstellung ist günstiger | Einkauf ist günstiger |
+    | Finanzielle Mittel | nötige Anlagen sind finanzierbar | Geld bringt anderswo mehr (Opportunitätskosten) |
+- typ: fakt
+  folien: [24]
+  quelle: Kernidee 5 · Skript F. 133
+  deckt: [i5.pro]
+  frage: |-
+    Make or Buy: Was spricht bei **Produkt** und **Lieferanten** für Make, was für Buy?
+  antwort: |-
+    | | Make | Buy |
+    |---|---|---|
+    | Produkt | am Markt nicht passend erhältlich | in Art, Menge, Qualität am Markt verfügbar |
+    | Lieferanten | kein geeigneter Lieferant | zuverlässig, flexibel, gute Qualität |
+- typ: fakt
+  folien: [24]
+  quelle: Kernidee 5 · Skript F. 133
+  deckt: [i5.pro]
+  frage: |-
+    Make or Buy: Was spricht bei **Produktionskapazität** und **Mitarbeitern** für Make, was für Buy?
+  antwort: |-
+    | | Make | Buy |
+    |---|---|---|
+    | Kapazität | eigene Kapazität ist frei | eigene Kapazität ist ausgelastet |
+    | Mitarbeiter | genug qualifiziertes Personal | Personal oder Qualifikation fehlt |
+- typ: fakt
+  folien: [24]
+  quelle: Kernidee 5 · Skript F. 133
+  deckt: [i5.pro]
+  frage: |-
+    Make or Buy: Was spricht bei **Marktentwicklung** und **Know-how** für Make, was für Buy?
+  antwort: |-
+    | | Make | Buy |
+    |---|---|---|
+    | Marktentwicklung | Nachfrage ist stabil oder wächst | Nachfrage schwankt oder ist unsicher |
+    | Know-how | wichtiges Wissen bleibt geheim | Standardteil ohne besonderes Wissen |
+- typ: anwendung
+  folien: [24]
+  quelle: Kernidee 5 · Skript F. 133
+  deckt: [i5.pro]
+  frage: |-
+    Make or Buy? Eine **Standardschraube** ist überall in guter Qualität erhältlich, die eigene Fertigung ist **voll ausgelastet**.
+  antwort: |-
+    **Buy (Fremdbezug).** Dafür sprechen Produkt (am Markt verfügbar), Know-how (Standardteil) und Kapazität (ausgelastet).
+- typ: maske
+  folien: [24]
+  quelle: Kernidee 5 · nicht im Skript
+  deckt: [i5.menge]
+  frage: |-
+    Kosten über der Menge: Welche Gerade gehört zu **Buy**, welche zu **Make**? Woran erkennst du es?
+
+    {{bild:kap5_zf-make-or-buy-ohne-kurven|Kostenvergleich Make und Buy, Namen verdeckt}}
+  antwort: |-
+    - **A** Buy: startet bei null, aber jedes Stück ist teurer (steiler)
+    - **B** Make: startet bei den Fixkosten, dafür ist jedes Stück billiger (flacher)
+- typ: maske
+  folien: [24]
+  quelle: Kernidee 5 · nicht im Skript
+  deckt: [i5.menge]
+  frage: |-
+    Kosten über der Menge: Was ist im Bereich **A** (kleine Menge) günstiger, was im Bereich **B** (große Menge)?
+
+    {{bild:kap5_zf-make-or-buy-ohne-bereiche|Kostenvergleich Make und Buy, Bereiche verdeckt}}
+  antwort: |-
+    - **A** Buy günstiger
+    - **B** Make günstiger
+
+    {{bild:kap5_zf-make-or-buy|Kostenvergleich Make und Buy}}
+- typ: formel
+  folien: [24]
+  quelle: Kernidee 5 · nicht im Skript
+  stern: true
+  deckt: [i5.menge]
+  frage: |-
+    **Kritische Menge** bei Make or Buy: Formel?
+  antwort: |-
+    **Kritische Menge = Fixkosten Make / (Einkaufspreis − variable Stückkosten)**
+
+    Bei dieser Menge sind beide gleich teuer, darüber lohnt sich Make.
+- typ: rechnen
+  folien: [24]
+  quelle: Kernidee 5 · nicht im Skript
+  deckt: [i5.menge]
+  frage: |-
+    Eigenfertigung: **60.000 € Fixkosten, 35 €/Stk variabel**. Einkaufspreis **50 €/Stk**. Ab welcher Menge lohnt sich Make?
+  antwort: |-
+    60.000 € / (50 €/Stk − 35 €/Stk) = **4.000 Stk**
+
+    Ab mehr als 4.000 Stück ist Make günstiger.
+  rechnung:
+  - {art: formel, formel: 60000/(50-35), ergebnis: 4.000 Stk}
+- typ: rechnen
+  folien: [24]
+  quelle: Kernidee 5 · nicht im Skript
+  deckt: [i5.menge]
+  frage: |-
+    Eigenfertigung: **90.000 € Fixkosten, 12 €/Stk variabel**. Einkaufspreis **30 €/Stk**. Bedarf **4.200 Stück**. Make oder Buy?
+  antwort: |-
+    Kritische Menge = 90.000 / (30 − 12) = **5.000 Stk**
+
+    4.200 < 5.000 → **Buy**
+
+    Probe: Buy 4.200 · 30 € = **126.000 €**, Make 90.000 € + 4.200 · 12 € = **140.400 €**
+  rechnung:
+  - {art: formel, formel: 90000/(30-12), ergebnis: 5.000 Stk}
+  - {art: formel, formel: 4200*30, ergebnis: 126.000 €}
+  - {art: formel, formel: 90000+4200*12, ergebnis: 140.400 €}
+- typ: maske
+  folien: [24]
+  quelle: Kernidee 6 · Skript F. 135–136
+  deckt: [i6.baum]
+  frage: |-
+    Fertigungsarten: Welche **Gruppen** stehen bei A, B und C?
+
+    {{bild:kap5_zf-fertigungsarten-ohne-gruppen|Fertigungsarten, Gruppen verdeckt}}
+  antwort: |-
+    - **A** Einzelfertigung (nur eine Einheit)
+    - **B** Mehrfachfertigung (mehrere Einheiten)
+    - **C** Serie (wiederholt in Losen)
+- typ: maske
+  folien: [24]
+  quelle: Kernidee 6 · Skript F. 135–136
+  deckt: [i6.baum, i6.arten]
+  frage: |-
+    Welche **Fertigungsarten** stehen bei A bis F? Die Beschreibungen darunter helfen.
+
+    {{bild:kap5_zf-fertigungsarten-ohne-arten|Fertigungsarten, Namen verdeckt}}
+  antwort: |-
+    - **A** Einmalfertigung · **B** Wiederholfertigung
+    - **C** Reine Serie · **D** Sorten · **E** Chargen
+    - **F** Massenfertigung
+- typ: klausurfrage
+  folien: [24]
+  quelle: Kernidee 6 · Skript F. 135–136 · Wiederholungsfrage der Vorlesung
+  deckt: [i6.baum, i6.arten]
+  w: W07
+  frage: |-
+    Erläutere die **Fertigungsarten** nach Stückzahl und Wiederholung.
+  antwort: |-
+    - **Einzelfertigung** (eine Einheit): Einmalfertigung, Wiederholfertigung
+    - **Mehrfachfertigung** (mehrere Einheiten): Serie (reine Serie, Sorten, Chargen) und Massenfertigung
+
+    {{bild:kap5_zf-fertigungsarten|Fertigungsarten im Überblick}}
+- typ: verwechslung
+  folien: [24]
+  quelle: Kernidee 6 · Skript F. 136
+  deckt: [i6.arten]
+  frage: |-
+    **Einmalfertigung** oder **Wiederholfertigung**: Worin liegt der Unterschied? Beispiele?
+  antwort: |-
+    - **Einmalfertigung:** entsteht genau ein Mal, z. B. Kreuzfahrtschiff
+    - **Wiederholfertigung:** dasselbe Einzelstück später noch einmal, z. B. nachbestellte Sondermaschine
+- typ: verwechslung
+  folien: [24]
+  quelle: Kernidee 6 · Skript F. 136
+  deckt: [i6.arten]
+  frage: |-
+    **Sorten** oder **Chargen**: Worin liegt der Unterschied? Beispiele?
+  antwort: |-
+    - **Sorten:** sehr ähnliche Produkte, gleicher Prozess, z. B. Stahlblech in verschiedenen Dicken
+    - **Chargen:** diskontinuierlich, Ansatz für Ansatz, z. B. Stahlerzeugung, Bier, Arznei
+- typ: verwechslung
+  folien: [24]
+  quelle: Kernidee 6 · Skript F. 136
+  deckt: [i6.arten]
+  frage: |-
+    **Reine Serie** oder **Massenfertigung**: Worin liegt der Unterschied? Beispiele?
+  antwort: |-
+    - **Reine Serie:** Klein- oder Großserie eines Produkts, z. B. Flugzeuge (klein), Reifen (groß)
+    - **Massenfertigung:** große Mengen eines oder weniger Produkte, z. B. Getränkedosen
+- typ: anwendung
+  folien: [24]
+  quelle: Kernidee 6 · Skript F. 136
+  deckt: [i6.arten]
+  frage: |-
+    Welche Fertigungsart? **a)** Bier **b)** Flugzeuge **c)** Getränkedosen **d)** Stahlblech in mehreren Dicken **e)** Kreuzfahrtschiff
+  antwort: |-
+    - **a)** Chargenfertigung
+    - **b)** reine Serie (Kleinserie)
+    - **c)** Massenfertigung
+    - **d)** Sortenfertigung
+    - **e)** Einmalfertigung
+- typ: definition
+  folien: [24]
+  quelle: Kernidee 6 · nicht im Skript
+  deckt: [i6.los]
+  frage: |-
+    Was ist ein **Los**?
+  antwort: |-
+    Die Menge eines Produkts, die **ohne Umrüsten in einem Zug** gefertigt wird.
+- typ: definition
+  folien: [24]
+  quelle: Kernidee 6 · Skript F. 136, 138–139 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i6.mass]
+  w: W08
+  frage: |-
+    Was ist **Mass Customization**? Nenne ein Beispiel.
+  antwort: |-
+    „kundenindividuelle Produkte in großen Stückzahlen; ein Massenprodukt wird erst in der Endbearbeitung individualisiert“
+
+    Sie verbindet Einzel- und Massenfertigung. Beispiele: Müsli bei mymuesli selbst mischen, Nike-Schuhe online gestalten
+- typ: definition
+  folien: [25]
+  quelle: Kernidee 7 · Skript F. 141
+  stern: true
+  deckt: [i7.def]
+  frage: |-
+    Was macht die **Betriebsorganisation**? (Wortlaut)
+  antwort: |-
+    Sie „organisiert das Zusammenspiel der Ressourcen, um die Ziele möglichst effektiv und effizient zu erreichen“. Sie teilt Arbeit auf und stimmt sie ab.
+- typ: aufzaehlung
+  folien: [25]
+  quelle: Kernidee 7 · Skript F. 140–141
+  deckt: [i7.teilung]
+  frage: |-
+    Arbeitsteilung: Was sind **Nutzen**, **Folgen** und **Grenzen**?
+  antwort: |-
+    - **Nutzen:** höhere Produktivität, niedrigere Kosten
+    - **Folgen:** mehr Abhängigkeit, Komplexität, Abstimmung
+    - **Grenzen:** Koordinationskosten, Technik, Monotonie
+- typ: rechnen
+  folien: [25]
+  quelle: Kernidee 7 · Skript F. 141
+  deckt: [i7.beispiel]
+  frage: |-
+    Ein Meister (**80 €/h**) gibt **5 h** Büroarbeit pro Woche an eine Fachkraft (**25 €/h**) ab, die nur **2 h** braucht. Wie groß ist der Vorteil pro Woche?
+  antwort: |-
+    5 h · 80 €/h − 2 h · 25 €/h = 400 € − 50 € = **350 €** pro Woche
+  rechnung:
+  - {art: formel, formel: 5*80-2*25, ergebnis: 350 €}
+- typ: verwechslung
+  folien: [25]
+  quelle: Kernidee 7 · Skript F. 143
+  stern: true
+  deckt: [i7.aufbau]
+  frage: |-
+    **Aufbauorganisation** oder **Ablauforganisation**: Welche Frage und welche Struktur gehören dazu?
+  antwort: |-
+    - **Aufbau:** Wer ist zuständig? **Gebildestruktur** aus Abteilungen und Stellen
+    - **Ablauf:** Was läuft wann, wo? **Prozessstruktur** der Arbeitsvorgänge
+- typ: fakt
+  folien: [25]
+  quelle: Kernidee 7 · Skript F. 143
+  deckt: [i7.aufbau]
+  frage: |-
+    Welche **Hilfsmittel** gehören zur Aufbau-, welche zur Ablauforganisation?
+  antwort: |-
+    - **Aufbau:** Organisationsplan, Stellenbeschreibung
+    - **Ablauf:** Netzplan, Arbeitsplan, Flussdiagramm
+- typ: verwechslung
+  folien: [25]
+  quelle: Kernidee 7 · Skript F. 144
+  deckt: [i7.formen]
+  frage: |-
+    **Funktionale, Sparten- und Matrixorganisation**: Wonach sind sie gegliedert, und wann passt welche?
+  antwort: |-
+    - **Funktional:** nach Aufgaben, z. B. Einkauf, Produktion
+    - **Sparten:** nach Produkten, bei sehr verschiedenen Märkten
+    - **Matrix:** beides zugleich, bündelt z. B. den Einkauf aller Sparten
+- typ: definition
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 145
+  stern: true
+  deckt: [i8.def]
+  frage: |-
+    Woraus ergibt sich das **Fertigungsprinzip**? (drei Punkte)
+  antwort: |-
+    1. aus der räumlichen Anordnung der Betriebsmittel
+    2. aus dem Durchlauf der Werkstücke
+    3. aus der Einbindung des Menschen
+- typ: aufzaehlung
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 145
+  stern: true
+  deckt: [i8.ordnung]
+  frage: |-
+    Nenne die **fünf Fertigungsprinzipien** und wonach sie geordnet sind.
+  antwort: |-
+    | Prinzip | geordnet nach |
+    |---|---|
+    | Werkbank | dem Menschen |
+    | Baustelle (Einplatz) | dem Produkt |
+    | Werkstatt (Verrichtung) | der Arbeitsaufgabe |
+    | Insel | der Arbeitsfolge |
+    | Linie (Fließprinzip) | der Arbeitsfolge |
+- typ: klausurfrage
+  folien: [25, 26]
+  quelle: Kernideen 8, 9 · Skript F. 145, 150 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i8.ordnung, i9.formen]
+  w: W09
+  frage: |-
+    Welche räumlichen **Ablaufarten** gibt es in Fertigung und Montage?
+  antwort: |-
+    - **Fertigung:** Werkbank, Baustelle (Einplatz), Werkstatt (Verrichtung), Insel, Linie (Fließprinzip)
+    - **Montage:** Baustellen-, Gruppen-, Reihen-, Taktstraßenmontage, kombinierte Fließmontage
+- typ: maske
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 145–146
+  deckt: [i8.ordnung, i8.staerken, i8.beispiele]
+  frage: |-
+    Welches **Fertigungsprinzip** zeigt das Bild? Nenne auch Stärke, Schwäche und Beispiel.
+
+    {{bild:kap5_zf-prinzip-a|Skizze eines Fertigungsprinzips}}
+  antwort: |-
+    **Werkbank:** Der Mensch fertigt das Teil komplett an einem festen Platz.
+
+    - **+** flexibel, geringe Investition
+    - **−** lange Durchlaufzeit, hohe Qualifikation nötig
+    - **Beispiele:** Werkzeugbau, Prototypen
+- typ: maske
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 145
+  deckt: [i8.ordnung, i8.staerken, i8.beispiele]
+  frage: |-
+    Welches **Fertigungsprinzip** zeigt das Bild? Nenne auch Stärke, Schwäche und Beispiel.
+
+    {{bild:kap5_zf-prinzip-b|Skizze eines Fertigungsprinzips}}
+  antwort: |-
+    **Baustelle (Einplatz):** Das Produkt steht still, Mensch und Material kommen zu ihm.
+
+    - **+** für sehr große Produkte
+    - **−** aufwendige Bereitstellung vor Ort
+    - **Beispiele:** Schiffe, Wasserturbinen
+- typ: maske
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 145, 147
+  deckt: [i8.ordnung, i8.staerken, i8.beispiele]
+  frage: |-
+    Welches **Fertigungsprinzip** zeigt das Bild? Nenne auch Stärke, Schwäche und Beispiel.
+
+    {{bild:kap5_zf-prinzip-c|Skizze eines Fertigungsprinzips}}
+  antwort: |-
+    **Werkstatt (Verrichtung):** Gleiche Verfahren stehen zusammen, die Teile wandern.
+
+    - **+** sehr flexibel
+    - **−** lange Liege- und Transportzeiten
+    - **Beispiele:** Dreherei, Bohrerei
+- typ: maske
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 145, 148
+  deckt: [i8.ordnung, i8.staerken, i8.beispiele]
+  frage: |-
+    Welches **Fertigungsprinzip** zeigt das Bild? Nenne auch Stärke, Schwäche und Beispiel.
+
+    {{bild:kap5_zf-prinzip-d|Skizze eines Fertigungsprinzips}}
+  antwort: |-
+    **Insel:** Alle Stationen einer Teilefamilie stehen zusammen, mit eigener Planung.
+
+    - **+** kurze Durchlaufzeit
+    - **−** qualifizierte Mitarbeiter nötig
+    - **Beispiele:** Einzel- und Kleinserien
+- typ: maske
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 145, 149
+  deckt: [i8.ordnung, i8.staerken, i8.beispiele]
+  frage: |-
+    Welches **Fertigungsprinzip** zeigt das Bild? Nenne auch Stärke, Schwäche und Beispiel.
+
+    {{bild:kap5_zf-prinzip-e|Skizze eines Fertigungsprinzips}}
+  antwort: |-
+    **Linie (Fließprinzip):** Stationen stehen hintereinander und sind im Takt verbunden.
+
+    - **+** sehr kurze Teildurchlaufzeit
+    - **−** starr, Varianten erfordern teures Umrüsten
+    - **Beispiele:** Auto- und Elektroindustrie
+- typ: verwechslung
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 145, 148–149
+  deckt: [i8.ordnung, i8.staerken]
+  frage: |-
+    **Insel** und **Linie** sind beide nach der Arbeitsfolge geordnet. Worin unterscheiden sie sich?
+  antwort: |-
+    - **Insel:** alle Stationen *einer Teilefamilie* zusammen, mit eigener Planung, gut für Einzel- und Kleinserien
+    - **Linie:** Stationen *hintereinander im Takt*, starr, sehr kurze Teildurchlaufzeit
+- typ: anwendung
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 145–149
+  deckt: [i8.beispiele, i8.ordnung]
+  frage: |-
+    Welches Fertigungsprinzip passt? **a)** Prototyp eines Werkzeugs **b)** Wasserturbine **c)** alle Drehmaschinen in einer Halle **d)** Autos im Minutentakt
+  antwort: |-
+    - **a)** Werkbank
+    - **b)** Baustelle (Einplatz)
+    - **c)** Werkstatt (Verrichtung)
+    - **d)** Linie (Fließprinzip)
+- typ: fakt
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 147
+  stern: true
+  deckt: [i8.durchlauf]
+  frage: |-
+    Werkstattfertigung: Welcher Anteil der **Durchlaufzeit** ist Transport- und Liegezeit?
+
+    {{bild:kap5_zf-durchlaufzeit|Zeitstrahl mit kurzen farbigen Bearbeitungsabschnitten}}
+  antwort: |-
+    **85–90 %.** Nur der kleine Rest (die farbigen Abschnitte im Zeitstrahl) ist Bearbeitung.
+- typ: formel
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 149
+  deckt: [i8.takt]
+  frage: |-
+    **Taktzeit** in der Linie: Formel, und was müssen die Stationen erfüllen?
+  antwort: |-
+    **Taktzeit = Arbeitszeit / Stückzahl**
+
+    Alle Stationen müssen **zeitlich aufeinander abgestimmt** sein.
+- typ: rechnen
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 149
+  deckt: [i8.takt]
+  frage: |-
+    Eine Linie läuft **450 min** am Tag und soll **90 Stück** schaffen. Wie lang ist die **Taktzeit**?
+  antwort: |-
+    450 min / 90 Stk = **5 min/Stk**
+  rechnung:
+  - {art: formel, formel: 450/90, ergebnis: 5 min/Stk}
+- typ: rechnen
+  folien: [25]
+  quelle: Kernidee 8 · Skript F. 149
+  deckt: [i8.takt]
+  frage: |-
+    Eine Linie arbeitet in zwei Schichten zu je **432 min** und soll **480 Stück** bauen. Eine Station braucht **2,0 min**. Reicht das?
+  antwort: |-
+    Taktzeit = 2 · 432 / 480 = **1,8 min/Stk**
+
+    **Nein.** Die Station braucht mit 2,0 min länger als der Takt und bremst die ganze Linie.
+  rechnung:
+  - {art: formel, formel: 2*432/480, ergebnis: '1,8 min/Stk'}
+- typ: maske
+  folien: [26]
+  quelle: Kernidee 9 · Skript F. 150
+  stern: true
+  deckt: [i9.formen]
+  frage: |-
+    Montage: Welche **Montageformen** stehen bei A bis E?
+
+    {{bild:kap5_zf-montage-ohne-formen|Montageformen, Namen verdeckt}}
+  antwort: |-
+    - **A** Baustellenmontage
+    - **B** Gruppenmontage
+    - **C** Reihenmontage · **D** Taktstraßenmontage
+    - **E** Kombinierte Fließmontage
+
+    {{bild:kap5_zf-montage|Montageformen nach Objekt und Arbeitsplatz}}
+- typ: fakt
+  folien: [26]
+  quelle: Kernidee 9 · Skript F. 150
+  deckt: [i9.formen]
+  frage: |-
+    Nach welchen zwei Fragen ordnet man die **Montageformen**?
+  antwort: |-
+    1. **Steht oder wandert das Objekt?**
+    2. **Steht oder wandert der Arbeitsplatz?**
+- typ: verwechslung
+  folien: [26]
+  quelle: Kernidee 9 · Skript F. 150
+  deckt: [i9.formen]
+  frage: |-
+    **Reihenmontage** oder **Taktstraßenmontage**: Worin liegt der Unterschied?
+  antwort: |-
+    - **Reihenmontage:** ohne festen Takt
+    - **Taktstraßenmontage:** im festen Takt oder kontinuierlich
+
+    Bei beiden wandert das Objekt, der Arbeitsplatz steht.
+- typ: anwendung
+  folien: [26]
+  quelle: Kernidee 9 · Skript F. 150
+  deckt: [i9.formen]
+  frage: |-
+    Welche Montageform? **a)** Mitarbeiter gehen von Objekt zu Objekt **b)** Arbeitsplätze bewegen sich mit dem Objekt mit **c)** Objekt wird einmal bereitgestellt und einmal abtransportiert
+  antwort: |-
+    - **a)** Gruppenmontage
+    - **b)** Kombinierte Fließmontage
+    - **c)** Baustellenmontage
+- typ: aufzaehlung
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 152 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i10.formen]
+  w: W10
+  frage: |-
+    Welche drei **Formen der Auftragsabwicklung** unterscheidet man?
+  antwort: |-
+    - **Produktion auf Lager (BTS, Build to Stock):** „nach erwartetem Absatz geplant, Lieferung ab Lager“
+    - **Assemble to Order (ATO):** „Baugruppen vorproduziert, Montage auf Kundenauftrag“
+    - **Auf Kundenauftrag (ETO, Engineer to Order):** „Konstruktion und Fertigung erst auf Kundenauftrag“
+- typ: maske
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 152
+  deckt: [i10.formen, i10.lager]
+  frage: |-
+    Welche **Form der Auftragsabwicklung** steht bei A, B und C?
+
+    {{bild:kap5_zf-auftragsabwicklung-ohne-formen|Auftragsabwicklung, Formen verdeckt}}
+  antwort: |-
+    - **A** Auf Lager, Build to Stock (BTS)
+    - **B** Mischform, Assemble to Order (ATO)
+    - **C** Auf Kundenauftrag, Engineer to Order (ETO)
+- typ: fakt
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 152
+  deckt: [i10.lager]
+  frage: |-
+    Auftragsabwicklung: Was gilt **vor** und was **nach** dem Lager (Dreieck L)? Welche Regel folgt daraus?
+
+    {{bild:kap5_zf-auftragsabwicklung|BTS, ATO und ETO im Vergleich}}
+  antwort: |-
+    - **vor** dem Lager: Arbeit nach **Prognose**
+    - **nach** dem Lager: Arbeit auf **Kundenauftrag**
+
+    Regel: **Je früher der Kundenauftrag eingreift, desto individueller das Produkt.**
+- typ: fakt
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 152
+  deckt: [i10.eigen]
+  frage: |-
+    **Build to Stock (BTS):** Vorteil, Nachteil und Beispiel?
+  antwort: |-
+    - **+** sofort lieferbar
+    - **−** bindet Geld in Beständen
+    - **Beispiel:** Schrauben
+- typ: fakt
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 152
+  deckt: [i10.eigen]
+  frage: |-
+    **Assemble to Order (ATO):** Wo wählt der Kunde, und welches Beispiel passt?
+  antwort: |-
+    Der Kunde wählt im **Produktkonfigurator**. Beispiel: **Schaltschrank**.
+- typ: fakt
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 152
+  deckt: [i10.eigen]
+  frage: |-
+    **Engineer to Order (ETO):** Nachteile und Beispiel?
+  antwort: |-
+    Kaum planbar, lange Lieferzeit. Beispiel: **Sondermaschine**.
+- typ: anwendung
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 152
+  deckt: [i10.formen, i10.eigen]
+  frage: |-
+    BTS, ATO oder ETO? **a)** Sondermaschine nach Kundenzeichnung **b)** Normschrauben **c)** Notebook, online aus Baugruppen konfiguriert
+  antwort: |-
+    - **a)** ETO
+    - **b)** BTS
+    - **c)** ATO
+- typ: fakt
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 142, 151
+  deckt: [i10.fluesse]
+  frage: |-
+    Produktion auf Lager: In welche Richtung laufen **Informationen** und **Material**?
+  antwort: |-
+    **Gegeneinander:**
+
+    - **Informationen** vom Kunden zum Lieferanten
+    - **Material** vom Lieferanten zum Kunden
+- typ: maske
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 151
+  deckt: [i10.fluesse]
+  frage: |-
+    Produktion auf Lager: Welche Stellen im **Informationsfluss** stehen bei A bis E?
+
+    {{bild:kap5_zf-fluesse-ohne-information|Informations- und Materialfluss, Planungsstellen verdeckt}}
+  antwort: |-
+    - **A** Verkauf
+    - **B** Programmplanung
+    - **C** Bedarfsplanung
+    - **D** Einkauf
+    - **E** Steuerung
+- typ: maske
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 151
+  deckt: [i10.fluesse]
+  frage: |-
+    Produktion auf Lager: Welche Stationen im **Materialfluss** stehen bei A bis D?
+
+    {{bild:kap5_zf-fluesse-ohne-material|Informations- und Materialfluss, Materialstationen verdeckt}}
+  antwort: |-
+    - **A** Lager Rohware
+    - **B** Fertigung
+    - **C** Montage
+    - **D** Lager Fertigware
+- typ: aufzaehlung
+  folien: [26]
+  quelle: Kernidee 10 · Skript F. 151
+  deckt: [i10.fluesse]
+  frage: |-
+    Welche **Informationen** wandern bei Produktion auf Lager vom Kunden bis zum Lieferanten? (Reihenfolge)
+  antwort: |-
+    Marktinfo, Aufträge → Absatzprognose → Programm → Bestellvorschläge → Bestellungen
+
+    {{bild:kap5_zf-fluesse|Informations- und Materialfluss}}
+- typ: definition
+  folien: [27]
+  quelle: Kernidee 11 · Skript F. 153
+  deckt: [i11.def]
+  frage: |-
+    Was legt die **PPS** fest, und wofür steht die Abkürzung?
+  antwort: |-
+    **Produktionsplanung und -steuerung.** Sie legt fest, **was wann und wo** entsteht. Von oben nach unten wird die Planung feiner.
+- typ: aufzaehlung
+  folien: [27]
+  quelle: Kernidee 11 · Skript F. 153–154 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i11.kern]
+  w: W11
+  frage: |-
+    Nenne die vier **Kernaufgaben der PPS**.
+  antwort: |-
+    1. Produktionsprogrammplanung
+    2. Produktionsbedarfsplanung
+    3. Fremdbezugsplanung und -steuerung
+    4. Eigenfertigungsplanung und -steuerung
+- typ: maske
+  folien: [27]
+  quelle: Kernidee 11 · Skript F. 153–154
+  stern: true
+  deckt: [i11.kern]
+  frage: |-
+    PPS: Welche **Kernaufgaben** stehen bei A bis D? Die Leitfragen helfen.
+
+    {{bild:kap5_zf-pps-ohne-kernaufgaben|PPS-Modell, Kernaufgaben verdeckt}}
+  antwort: |-
+    - **A** Produktionsprogrammplanung
+    - **B** Produktionsbedarfsplanung
+    - **C** Fremdbezugsplanung und -steuerung
+    - **D** Eigenfertigungsplanung und -steuerung
+- typ: maske
+  folien: [27]
+  quelle: Kernidee 11 · Skript F. 153
+  deckt: [i11.quer]
+  frage: |-
+    PPS: Welche **Querschnittsaufgaben** stehen bei A bis C, und was liegt bei **D** darunter?
+
+    {{bild:kap5_zf-pps-ohne-querschnitt|PPS-Modell, Querschnittsaufgaben verdeckt}}
+  antwort: |-
+    - **A** Auftragskoordination
+    - **B** Bestandsmanagement
+    - **C** PPS-Controlling
+    - **D** Datenverwaltung
+
+    {{bild:kap5_zf-pps|PPS-Modell vollständig}}
+- typ: fakt
+  folien: [27]
+  quelle: Kernidee 11 · Skript F. 154
+  deckt: [i11.kern]
+  frage: |-
+    PPS: Welche **Leitfragen** stellen Produktionsprogramm- und Produktionsbedarfsplanung?
+  antwort: |-
+    - **Programmplanung:** Welche Endprodukte wann? Welche Liefertermine kann man zusagen?
+    - **Bedarfsplanung:** Welche Komponenten braucht man dafür, und wie viele?
+- typ: fakt
+  folien: [27]
+  quelle: Kernidee 11 · Skript F. 154
+  deckt: [i11.kern]
+  frage: |-
+    PPS: Welche **Leitfragen** stellen Fremdbezugs- und Eigenfertigungsplanung?
+  antwort: |-
+    - **Fremdbezug:** Welche Komponenten von welchem Lieferanten, wann?
+    - **Eigenfertigung:** Welche Komponenten auf welcher Maschine, wann? Reicht die Kapazität?
+- typ: fakt
+  folien: [27]
+  quelle: Kernidee 11 · Skript F. 153
+  deckt: [i11.alltag]
+  frage: |-
+    Was macht die **PPS im Alltag**?
+  antwort: |-
+    Termine und Kapazitäten **planen**, Aufträge **veranlassen** und **überwachen**.
+- typ: aufzaehlung
+  folien: [27]
+  quelle: Kernidee 11 · Skript F. 156
+  deckt: [i11.basis]
+  frage: |-
+    Welche vier **Basisdaten je Produkt** braucht die PPS, und welche Frage beantworten sie?
+  antwort: |-
+    - **Spezifikation:** Was genau?
+    - **Stückliste:** Woraus, wie viel?
+    - **Arbeitsplan:** Wie, in welcher Zeit?
+    - **Herstellkosten:** Zu welchen Kosten?
+- typ: verwechslung
+  folien: [27]
+  quelle: Kernidee 12 · Skript F. 157
+  stern: true
+  deckt: [i12.bedarf]
+  frage: |-
+    **Primär-, Sekundär- und Tertiärbedarf**: Was ist jeweils gemeint?
+  antwort: |-
+    - **Primärbedarf:** fertige Erzeugnisse
+    - **Sekundärbedarf:** unfertige Erzeugnisse und Rohstoffe
+    - **Tertiärbedarf:** Hilfs- und Betriebsstoffe
+- typ: fakt
+  folien: [27]
+  quelle: Kernidee 12 · Skript F. 157
+  deckt: [i12.bedarf]
+  frage: |-
+    Wie werden **Primär-, Sekundär- und Tertiärbedarf** bestimmt?
+  antwort: |-
+    - **Primär:** festgelegt in der Programmplanung
+    - **Sekundär:** abgeleitet über Stücklisten oder Rezepte
+    - **Tertiär:** meist aus dem bisherigen Verbrauch geschätzt
+- typ: formel
+  folien: [27]
+  quelle: Kernidee 12 · Skript F. 157
+  stern: true
+  deckt: [i12.netto]
+  frage: |-
+    **Nettobedarf**: Formel? Was gilt, wenn das Lager reicht?
+  antwort: |-
+    **Nettobedarf = Bruttobedarf − Lagerbestand**
+
+    Reicht das Lager, ist der Nettobedarf null. Nur der Nettobedarf geht an Eigenfertigung und Einkauf.
+- typ: maske
+  folien: [27]
+  quelle: Kernidee 12 · Skript F. 157
+  deckt: [i12.netto, i12.bedarf]
+  frage: |-
+    Bedarfsrechnung: Welche **Bedarfe** stehen bei A, B und C?
+
+    {{bild:kap5_zf-bedarfsrechnung-ohne-namen|Bedarfsrechnung, Bezeichnungen verdeckt}}
+  antwort: |-
+    - **A** Primärbedarf
+    - **B** Sekundärbedarf (brutto)
+    - **C** Nettobedarf
+- typ: rechnen
+  folien: [27]
+  quelle: Kernidee 12 · Skript F. 157
+  deckt: [i12.netto]
+  frage: |-
+    **400 Schaltschränke**, je Schrank **2 Gleitschienen**, Lagerbestand **150**. Berechne Sekundärbedarf (A) und Nettobedarf (B).
+
+    {{bild:kap5_zf-bedarfsrechnung-ohne-werte|Bedarfsrechnung, Werte verdeckt}}
+  antwort: |-
+    - **A** 400 · 2 = **800** Gleitschienen
+    - **B** 800 − 150 = **650** Gleitschienen
+
+    {{bild:kap5_zf-bedarfsrechnung|Bedarfsrechnung vollständig}}
+  rechnung:
+  - {art: formel, formel: 400*2, ergebnis: '800'}
+  - {art: formel, formel: 400*2-150, ergebnis: '650'}
+- typ: rechnen
+  folien: [27]
+  quelle: Kernidee 12 · Skript F. 157
+  deckt: [i12.netto]
+  frage: |-
+    **250 Getriebe**, je Getriebe **8 Schrauben**, Lagerbestand **2.300 Schrauben**. Wie hoch ist der **Nettobedarf**?
+  antwort: |-
+    Bruttobedarf = 250 · 8 = **2.000** Schrauben
+
+    Das Lager reicht (2.300 > 2.000), also ist der Nettobedarf **0**, nicht −300.
+  rechnung:
+  - {art: formel, formel: 250*8, ergebnis: '2.000'}
+- typ: klausurfrage
+  folien: [27]
+  quelle: Kernideen 11, 12 · Skript F. 157 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i11.kern, i12.bedarf, i12.netto]
+  w: W12
+  frage: |-
+    Erläutere grob den **Ablauf der PPS**.
+  antwort: |-
+    1. **Programmplanung** legt den Primärbedarf fest (fertige Erzeugnisse).
+    2. **Bedarfsplanung** leitet über Stücklisten den Sekundärbedarf (brutto) ab und zieht den Lagerbestand ab → Nettobedarf.
+    3. Der Nettobedarf geht an **Eigenfertigung** oder **Fremdbezug**.
+- typ: maske
+  folien: [27]
+  quelle: Kernidee 12 · Skript F. 155, 157
+  deckt: [i12.stufen]
+  frage: |-
+    Eigenfertigung am Beispiel Schaltschrank: Welche fünf **Stufen** stehen bei 1 bis 5?
+
+    {{bild:kap5_zf-fertigungsstufen-ohne-stufen|Fertigungsstufen, Namen verdeckt}}
+  antwort: |-
+    1. Teilefertigung
+    2. Rohbaumontage
+    3. Oberfläche
+    4. Vormontage
+    5. Endmontage
+
+    Zu jeder Stufe kann der Fremdbezug zuliefern.
+- typ: aufzaehlung
+  folien: [27]
+  quelle: Kernidee 12 · Skript F. 155, 157
+  deckt: [i12.stufen]
+  frage: |-
+    Schaltschrank: Was passiert in den **fünf Stufen der Eigenfertigung**?
+  antwort: |-
+    {{bild:kap5_zf-fertigungsstufen|Fertigungsstufen am Schaltschrank}}
+
+    Teilefertigung (Bleche, Profile) → Rohbaumontage (Gerüst schweißen) → Oberfläche (lackieren) → Vormontage (Flachteile) → Endmontage und verpacken
+- typ: aufzaehlung
+  folien: [28]
+  quelle: Kernidee 13 · Skript F. 158
+  stern: true
+  deckt: [i13.markt]
+  frage: |-
+    Nenne die vier **marktorientierten Ziele der PPS**.
+  antwort: |-
+    - hohe Lieferbereitschaft
+    - kurze Durchlauf- und Lieferzeiten
+    - hohe Termintreue
+    - hohe Flexibilität
+- typ: aufzaehlung
+  folien: [28]
+  quelle: Kernidee 13 · Skript F. 158
+  stern: true
+  deckt: [i13.betrieb]
+  frage: |-
+    Nenne die fünf **betrieblichen Ziele der PPS**.
+  antwort: |-
+    - niedrige Bestände
+    - geringe Rüstkosten
+    - geringe Beschaffungskosten
+    - hohe Materialverfügbarkeit
+    - hohe, gleichmäßige Kapazitätsauslastung
+- typ: klausurfrage
+  folien: [28]
+  quelle: Kernidee 13 · Skript F. 158 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i13.markt, i13.betrieb]
+  w: W13
+  frage: |-
+    Nenne je **drei marktorientierte** und **drei betriebliche Ziele der PPS**.
+  antwort: |-
+    - **marktorientiert** (das merkt der Kunde): hohe Lieferbereitschaft, kurze Durchlauf- und Lieferzeiten, hohe Termintreue
+    - **betrieblich** (das merkt die Kostenrechnung): niedrige Bestände, geringe Rüstkosten, hohe, gleichmäßige Kapazitätsauslastung
+- typ: anwendung
+  folien: [28]
+  quelle: Kernidee 13 · Skript F. 158
+  deckt: [i13.markt, i13.betrieb]
+  frage: |-
+    Marktorientiertes oder betriebliches Ziel der PPS? **a)** geringe Rüstkosten **b)** hohe Termintreue **c)** hohe Materialverfügbarkeit **d)** hohe Flexibilität
+  antwort: |-
+    - **a)** betrieblich
+    - **b)** marktorientiert
+    - **c)** betrieblich
+    - **d)** marktorientiert
+- typ: fakt
+  folien: [28]
+  quelle: Kernidee 13 · Skript F. 158
+  deckt: [i13.konflikt]
+  frage: |-
+    Nenne zwei **Zielkonflikte der PPS**. Welche Ziele bekommen immer mehr Gewicht?
+  antwort: |-
+    - **Immer sofort liefern** braucht Vorräte und widerspricht niedrigen Beständen.
+    - **Maschinen voll auslasten** lässt Aufträge warten, die Durchlaufzeit steigt.
+
+    Immer mehr Gewicht bekommen die **marktorientierten** Ziele.
