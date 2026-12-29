@@ -1,0 +1,977 @@
+# BWL Zusammenfassung Kapitel 4: Materialwirtschaft
+# Quelle: „BWL: Das Wichtigste aus Kapitel 1 bis 6“ (36 Seiten); Folienangaben (F.) = Vorlesungsskript WiSe 2026/27.
+# Bauen:  python3 werkzeuge/karten.py bauen bwl/quellen/kap4_zusammenfassung_karten.yaml
+# Prüfen: python3 werkzeuge/karten.py pruefen bwl/quellen/kap4_zusammenfassung_karten.yaml --skript <zusammenfassung.pdf> --urls
+fach: bwl
+csv: bwl/karten/kap4_zusammenfassung-materialwirtschaft.csv
+matrix: bwl/quellen/kap4_zusammenfassung_abdeckung.md
+titel: 'BWL Zusammenfassung Kapitel 4: Materialwirtschaft'
+folien_praefix: Zsf. S.
+fragen_titel: Selbsttest-Fragen (Seite 21)
+inhalte:
+- {id: faden, folie: 16, text: 'Roter Faden: Versorgung → Ziele → Hebel → Strategie → Ablauf'}
+- {id: i1.def, folie: 16, text: Definition Materialwirtschaft}
+- {id: i1.strom, folie: 16, text: 'Stellung im Güterstrom, Schnittstelle zum Beschaffungsmarkt'}
+- {id: i1.teile, folie: 16, text: 'Beschaffung, Lagerhaltung, Transport/Logistik'}
+- {id: i1.objekte, folie: 16, text: Fünf Arten beschaffter Güter}
+- {id: i1.werkstoffe, folie: 16, text: 'Roh-, Hilfs- und Betriebsstoffe'}
+- {id: i2.ziele, folie: 16, text: Kostenziele und Ergebnisziele}
+- {id: i2.konflikt, folie: 16, text: Ausgleich zwischen beiden Zielen}
+- {id: i3.beschaffung, folie: 17, text: Unmittelbare und mittelbare Beschaffungskosten}
+- {id: i3.lager, folie: 17, text: Vier Arten von Lagerkosten}
+- {id: i3.fehlmengen, folie: 17, text: Fehlmengenkosten mit Beispielen}
+- {id: i3.kurve, folie: 17, text: Kostenkurven und günstigster Bestand}
+- {id: i4.block, folie: 17, text: 'Material als größter Kostenblock, VW-Beispiel'}
+- {id: i4.anteile, folie: 17, text: Kostenanteile Maschinenbau und Fahrzeugbau}
+- {id: i4.rendite, folie: 17, text: Umsatzrendite}
+- {id: i4.hebel, folie: 17, text: 'Gewinnhebel: Rechenbeispiel mit 10 % Einsparung'}
+- {id: i4.umsatz, folie: 17, text: Nötiger Mehrumsatz für denselben Effekt}
+- {id: i4.uebung, folie: 21, text: Rechne einmal selbst}
+- {id: i5.arten, folie: 18, text: Strategische und operative Beschaffung}
+- {id: i5.sourcing, folie: 18, text: Vier Fragen ordnen die Sourcing-Strategien}
+- {id: i6.def, folie: 18, text: 'Outsourcing: Definition, mehr als Fremdbezug'}
+- {id: i6.aufgaben, folie: 18, text: 'Indirekte und direkte Aufgaben, Größendegression'}
+- {id: i6.vorteile, folie: 18, text: 'Outsourcing: Vorteile'}
+- {id: i6.nachteile, folie: 18, text: 'Outsourcing: Nachteile'}
+- {id: i6.insourcing, folie: 18, text: Insourcing}
+- {id: i7.def, folie: 19, text: 'Systemsourcing: Definition'}
+- {id: i7.zahl, folie: 19, text: Nur die Zahl der direkten Lieferanten sinkt}
+- {id: i7.modul, folie: 19, text: Modullieferant und OEM}
+- {id: i7.vornach, folie: 19, text: 'Systemsourcing: Vor- und Nachteile'}
+- {id: i8.def, folie: 19, text: 'Singlesourcing: Definition und Einsatz'}
+- {id: i8.vornach, folie: 19, text: 'Singlesourcing: Vor- und Nachteile'}
+- {id: i8.risiko, folie: 19, text: Risikoanalyse}
+- {id: i9.def, folie: 20, text: 'Globalsourcing: Definition'}
+- {id: i9.wege, folie: 20, text: Sechs Wege des Globalsourcing}
+- {id: i9.vornach, folie: 20, text: 'Globalsourcing: Vor- und Nachteile'}
+- {id: i9.rechnung, folie: 20, text: Niedriger Preis reicht nicht}
+- {id: i10.arten, folie: 20, text: 'Drei Bedarfsarten mit Auslöser, Ermittlung und Beispiel'}
+- {id: i10.blick, folie: 20, text: Programmgesteuert und verbrauchsgesteuert}
+- {id: i10.bestellbestand, folie: 20, text: Bestellbestand}
+- {id: i11.schritte, folie: 21, text: Sieben Schritte der Beschaffung}
+- {id: i11.inhalt, folie: 21, text: Inhalt der sieben Schritte}
+- {id: i11.rollen, folie: 21, text: Rollen von internem Kunden und Einkauf}
+wiederholungsfragen:
+- {id: W01, folie: '104', frage: Definiere den Begriff der Materialwirtschaft., braucht: [i1.def]}
+- {id: W02, folie: '106', frage: Nenne die beiden zentralen Ziele der Materialwirtschaft., braucht: [i2.ziele]}
+- {id: W03, folie: '107', frage: 'Was versteht man unter Fehlmengenkosten? Nenne drei Beispiele.', braucht: [i3.fehlmengen]}
+- {id: W04, folie: 112–113, frage: Erläutere Outsourcing mit zwei Vor- und zwei Nachteilen., braucht: [i6.def, i6.vorteile,
+    i6.nachteile]}
+- {id: W05, folie: 108–109, frage: 'Warum wirkt eine Einsparung im Einkauf so stark auf den Gewinn?', braucht: [
+    i4.block, i4.hebel]}
+- {id: W06, folie: '110', frage: 'Worin unterscheiden sich strategische und operative Beschaffung?', braucht: [
+    i5.arten]}
+- {id: W07, folie: 114–115, frage: 'Sinkt beim Systemsourcing die Zahl der Lieferanten?', braucht: [i7.zahl]}
+- {id: W08, folie: '118, 120', frage: Nenne je zwei Vor- und Nachteile von Single- und Globalsourcing., braucht: [
+    i8.vornach, i9.vornach]}
+- {id: W09, folie: '122', frage: 'Welche drei Bedarfsarten gibt es, und was löst sie aus?', braucht: [i10.arten]}
+- {id: W10, folie: '123', frage: Nenne die sieben Schritte des Beschaffungsprozesses., braucht: [i11.schritte]}
+karten:
+- typ: aufzaehlung
+  folien: [16]
+  quelle: Überblick
+  deckt: [faden]
+  frage: |-
+    Kapitel 4 in fünf Stationen: Wie führt der rote Faden von der **Versorgung** bis zum **Ablauf**?
+  antwort: |-
+    1. **Versorgung:** Jeder Bereich bekommt die nötigen Güter.
+    2. **Ziele:** Kosten und Leistung müssen im Ausgleich sein.
+    3. **Hebel:** Was der Einkauf spart, wird direkt zu Gewinn.
+    4. **Strategie:** Wer liefert was, und woher kommt es?
+    5. **Ablauf:** Sieben Schritte führen vom Bedarf zur Ware.
+- typ: definition
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 104 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i1.def]
+  w: W01
+  frage: |-
+    Was ist die Aufgabe der **Materialwirtschaft**? (Wortlaut)
+  antwort: |-
+    „durch Beschaffung, Logistik und Lagerhaltung die Versorgung mit und die Entsorgung von Gütern für alle Bereiche und alle Kunden entsprechend der jeweiligen Bedarfe sicherzustellen“
+- typ: luecke
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 104
+  deckt: [i1.def]
+  frage: |-
+    Materialwirtschaft: durch **?**, **?** und **?** die **?** mit und die **?** von Gütern sicherstellen.
+  antwort: |-
+    Beschaffung · Logistik · Lagerhaltung · Versorgung · Entsorgung
+- typ: maske
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 11, 102
+  deckt: [i1.strom]
+  frage: |-
+    Güterstrom: Was steht bei **A bis E**?
+
+    {{bild:kap4_zf-gueterstrom-ohne-felder|Güterstrom, alle Stationen verdeckt}}
+  antwort: |-
+    - **A** Beschaffungsmarkt
+    - **B** Materialwirtschaft (Beschaffung)
+    - **C** Produktion (Fertigung)
+    - **D** Marketing (Absatz)
+    - **E** Absatzmarkt
+
+    {{bild:kap4_zf-gueterstrom|Güterstrom vom Beschaffungs- zum Absatzmarkt}}
+- typ: fakt
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 11, 102
+  deckt: [i1.strom]
+  frage: |-
+    Welche Stellung hat die **Materialwirtschaft** im Güterstrom?
+  antwort: |-
+    Sie ist der **erste Schritt** und die **Schnittstelle zum Beschaffungsmarkt**.
+- typ: verwechslung
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 104–105
+  stern: true
+  deckt: [i1.teile]
+  frage: |-
+    Materialwirtschaft hat drei Teilbereiche. Was machen **Beschaffung**, **Lagerhaltung** und **Transport/Logistik** mit den Gütern?
+  antwort: |-
+    - **Beschaffung:** *bezieht* sie
+    - **Lagerhaltung:** hält sie *bereit*
+    - **Transport/Logistik:** *stellt* sie dort *bereit*, wo sie gebraucht werden
+- typ: verwechslung
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 105
+  deckt: [i1.teile]
+  frage: |-
+    Materialwirtschaft: Welche Aufgaben sind **kaufmännisch**, welche **technisch**?
+  antwort: |-
+    - **kaufmännisch** (Beschaffung): Lieferanten und Konditionen
+    - **technisch** (Lager, Logistik): Disposition, Lagersysteme, Transportsysteme
+- typ: aufzaehlung
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 105
+  stern: true
+  deckt: [i1.objekte]
+  frage: |-
+    Welche **fünf Arten von Gütern** beschafft die Materialwirtschaft?
+  antwort: |-
+    1. Werkstoffe
+    2. Handelswaren
+    3. Anlagegüter
+    4. Dienstleistungen
+    5. Informationen
+- typ: luecke
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 105
+  deckt: [i1.objekte]
+  frage: |-
+    Beschafft werden: Werkstoffe · **?** · Anlagegüter · **?** · Informationen
+  antwort: |-
+    Handelswaren · Dienstleistungen
+- typ: verwechslung
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 105
+  deckt: [i1.werkstoffe]
+  frage: |-
+    **Rohstoffe, Hilfsstoffe, Betriebsstoffe**: Worin liegt der Unterschied? Je ein Beispiel.
+  antwort: |-
+    - **Rohstoff:** Hauptbestandteil des Produkts, z. B. Stahl
+    - **Hilfsstoff:** Nebenbestandteil des Produkts, z. B. Lack
+    - **Betriebsstoff:** wird nur verbraucht, z. B. Strom, Kühlschmierstoff
+- typ: anwendung
+  folien: [16]
+  quelle: Kernidee 1 · Skript F. 105
+  deckt: [i1.werkstoffe]
+  frage: |-
+    Holztisch-Fertigung. Roh-, Hilfs- oder Betriebsstoff? **a)** Holzplatte **b)** Leim **c)** Strom der Säge
+  antwort: |-
+    - **a)** Rohstoff
+    - **b)** Hilfsstoff
+    - **c)** Betriebsstoff
+- typ: aufzaehlung
+  folien: [16]
+  quelle: Kernidee 2 · Skript F. 106 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i2.ziele]
+  w: W02
+  frage: |-
+    Nenne die beiden zentralen **Ziele der Materialwirtschaft** und was sie verlangen.
+  antwort: |-
+    - **Kostenziele:** Kosten kontrollieren und reduzieren
+    - **Ergebnisziele:** Leistung kontrollieren und gewährleisten
+- typ: maske
+  folien: [16]
+  quelle: Kernidee 2 · Skript F. 106
+  deckt: [i2.ziele]
+  frage: |-
+    Welche Ziele der Materialwirtschaft stehen bei **A** und **B**?
+
+    {{bild:kap4_zf-ziele-ohne-titel|Ziele der Materialwirtschaft, Titel verdeckt}}
+  antwort: |-
+    - **A** Kostenziele: Kosten kontrollieren und reduzieren
+    - **B** Ergebnisziele: Leistung kontrollieren und gewährleisten
+- typ: aufzaehlung
+  folien: [16]
+  quelle: Kernidee 2 · Skript F. 106–107
+  deckt: [i2.ziele]
+  frage: |-
+    Welche drei Kostenarten gehören zu den **Kostenzielen** der Materialwirtschaft?
+  antwort: |-
+    Beschaffungskosten · Lagerkosten · Fehlmengenkosten
+- typ: fakt
+  folien: [16]
+  quelle: Kernidee 2 · Skript F. 106
+  deckt: [i2.ziele]
+  frage: |-
+    Welche zwei **Ergebnisziele** hat die Materialwirtschaft, und wie sichert man sie?
+  antwort: |-
+    - **Güterqualität:** Eingangskontrolle, Lieferantenaudits, Qualitätsvereinbarungen
+    - **Lieferbereitschaft:** Lieferanten können vertragsgemäß liefern
+- typ: fakt
+  folien: [16]
+  quelle: Kernidee 2 · Skript F. 106
+  deckt: [i2.konflikt]
+  frage: |-
+    Warum braucht die Materialwirtschaft einen **Ausgleich** zwischen Kosten- und Ergebniszielen?
+  antwort: |-
+    - Wer **nur Kosten senkt**, gefährdet Qualität und Lieferbereitschaft.
+    - Wer **nur die Leistung absichert**, zahlt zu viel.
+
+    {{bild:kap4_zf-ziele|Kosten- und Ergebnisziele im Ausgleich}}
+- typ: verwechslung
+  folien: [17]
+  quelle: Kernidee 3 · Skript F. 107
+  deckt: [i3.beschaffung]
+  frage: |-
+    **Unmittelbare** oder **mittelbare** Beschaffungskosten: Was gehört wohin?
+  antwort: |-
+    - **unmittelbar:** Einkaufspreis plus Fracht, Zoll und Verpackung
+    - **mittelbar:** Aufwand für den Einkauf (Angebote, Bestellung, Kontrolle)
+- typ: aufzaehlung
+  folien: [17]
+  quelle: Kernidee 3 · Skript F. 107
+  deckt: [i3.lager]
+  frage: |-
+    Nenne die vier Arten von **Lagerkosten**.
+  antwort: |-
+    1. Raumkosten
+    2. Zinskosten
+    3. Unterhaltskosten
+    4. Lagerrisiko
+- typ: fakt
+  folien: [17]
+  quelle: Kernidee 3 · Skript F. 107
+  deckt: [i3.lager]
+  frage: |-
+    Lagerkosten: Was gehört zu **Raumkosten** und **Zinskosten**?
+  antwort: |-
+    - **Raumkosten:** Miete oder Abschreibung, Energie, Instandhaltung
+    - **Zinskosten:** Kapital, das in den Beständen gebunden ist
+- typ: fakt
+  folien: [17]
+  quelle: Kernidee 3 · Skript F. 107
+  deckt: [i3.lager]
+  frage: |-
+    Lagerkosten: Was gehört zu **Unterhaltskosten** und **Lagerrisiko**?
+  antwort: |-
+    - **Unterhaltskosten:** Lagerpersonal, Fördermittel, Versicherung
+    - **Lagerrisiko:** Schwund, Verderb, Veralten, Diebstahl
+- typ: anwendung
+  folien: [17]
+  quelle: Kernidee 3 · Skript F. 107
+  deckt: [i3.beschaffung, i3.lager]
+  frage: |-
+    Welche Kostenart? **a)** Gehalt des Gabelstaplerfahrers **b)** Zoll auf Importstahl **c)** veraltete Elektronikteile **d)** Angebote einholen
+  antwort: |-
+    - **a)** Lagerkosten (Unterhalt)
+    - **b)** Beschaffungskosten, unmittelbar
+    - **c)** Lagerkosten (Lagerrisiko)
+    - **d)** Beschaffungskosten, mittelbar
+- typ: definition
+  folien: [17]
+  quelle: Kernidee 3 · Skript F. 107 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i3.fehlmengen]
+  w: W03
+  frage: |-
+    Was sind **Fehlmengenkosten**? Nenne drei Beispiele.
+  antwort: |-
+    Kosten, die entstehen, wenn „benötigtes Material nicht rechtzeitig oder nicht in ausreichender Menge verfügbar ist“.
+
+    Beispiele: Produktionsstillstand, teure Eilbeschaffung, Vertragsstrafe bei Lieferverzug
+- typ: maske
+  folien: [17]
+  quelle: Kernidee 3 · nicht im Skript
+  deckt: [i3.kurve]
+  frage: |-
+    Kosten über dem Lagerbestand: Was zeigen die Kurven **A, B, C** und die Stelle **D**?
+
+    {{bild:kap4_zf-lagerkurve-ohne-kurven|Kostenkurven über dem Lagerbestand, Namen verdeckt}}
+  antwort: |-
+    - **A** Summe
+    - **B** Lagerkosten
+    - **C** Fehlmengenkosten
+    - **D** günstigster Bestand
+- typ: fakt
+  folien: [17]
+  quelle: Kernidee 3 · nicht im Skript
+  deckt: [i3.kurve]
+  frage: |-
+    Wie verändern sich **Lagerkosten** und **Fehlmengenkosten**, wenn der Bestand wächst? Warum?
+  antwort: |-
+    - **Lagerkosten steigen:** mehr Fläche, mehr gebundenes Kapital, mehr Risiko
+    - **Fehlmengenkosten fallen:** Material ist fast immer da
+- typ: fakt
+  folien: [17]
+  quelle: Kernidee 3 · nicht im Skript
+  deckt: [i3.kurve]
+  frage: |-
+    Wo liegt der **günstigste Lagerbestand**?
+  antwort: |-
+    Dort, wo die **Summe** aus Lager- und Fehlmengenkosten am kleinsten ist.
+
+    {{bild:kap4_zf-lagerkurve|Kostenkurven über dem Lagerbestand}}
+- typ: fakt
+  folien: [17]
+  quelle: Kernidee 4 · Skript F. 108
+  stern: true
+  deckt: [i4.block]
+  frage: |-
+    Was ist in den meisten Branchen der **größte Kostenblock**?
+  antwort: |-
+    Das **Material**.
+- typ: rechnen
+  folien: [17]
+  quelle: Kernidee 4 · Skript F. 103
+  deckt: [i4.block]
+  frage: |-
+    Volkswagen kaufte 2016 für **166 Mrd. €** ein, bei Erlösen von **217 Mrd. €**. Welcher Anteil ist das ungefähr?
+  antwort: |-
+    166 / 217 ≈ **76 %**, also gut drei Viertel.
+  rechnung:
+  - {art: formel, formel: 166/217*100, ergebnis: 76 %}
+- typ: maske
+  folien: [17]
+  quelle: Kernidee 4 · Skript F. 108
+  deckt: [i4.anteile]
+  frage: |-
+    Anteile am Bruttoproduktionswert: Welche **Kostenarten** stehen bei A, B und C?
+
+    {{bild:kap4_zf-kostenanteile-ohne-arten|Kostenanteile Maschinenbau und Fahrzeugbau, Kostenarten verdeckt}}
+  antwort: |-
+    - **A** Materialkosten
+    - **B** Personalkosten
+    - **C** Sonstige Kosten
+
+    {{bild:kap4_zf-kostenanteile|Kostenanteile Maschinenbau und Fahrzeugbau}}
+- typ: fakt
+  folien: [17]
+  quelle: Kernidee 4 · Skript F. 108
+  deckt: [i4.anteile]
+  frage: |-
+    Wie hoch ist der Anteil der **Materialkosten** am Bruttoproduktionswert im **Maschinenbau** und im **Fahrzeugbau**?
+  antwort: |-
+    - **Maschinenbau:** 55,8 % (Personal 24,2 %, Sonstige 20,0 %)
+    - **Fahrzeugbau:** 72,1 % (Personal 14,8 %, Sonstige 13,1 %)
+
+    *Merke: gut die Hälfte und fast drei Viertel.*
+- typ: formel
+  folien: [17]
+  quelle: Kernidee 4 · Skript F. 109, 168
+  stern: true
+  deckt: [i4.rendite]
+  frage: |-
+    **Umsatzrendite**: Formel?
+  antwort: |-
+    **Umsatzrendite = Gewinn / Umsatzerlöse · 100 %**
+- typ: rechnen
+  folien: [17]
+  quelle: Kernidee 4 · Skript F. 109
+  deckt: [i4.hebel, i4.rendite]
+  frage: |-
+    Umsatz **2.000.000 €**, Materialkosten **1.200.000 €**, Kosten der Leistungserstellung **700.000 €**. Der Einkauf spart **10 % der Materialkosten**. Gewinn und Umsatzrendite vorher und nachher?
+  antwort: |-
+    | | vorher | nachher |
+    |---|---|---|
+    | Umsatzerlöse | 2.000.000 € | 2.000.000 € |
+    | − Material | 1.200.000 € | 1.080.000 € |
+    | − Leistungserstellung | 700.000 € | 700.000 € |
+    | **= Gewinn** | **100.000 €** | **220.000 €** |
+    | **Umsatzrendite** | **5 %** | **11 %** |
+  rechnung:
+  - {art: formel, formel: 2000000-1200000-700000, ergebnis: 100.000 €}
+  - {art: formel, formel: 1200000*0.9, ergebnis: 1.080.000 €}
+  - {art: formel, formel: 2000000-1080000-700000, ergebnis: 220.000 €}
+  - {art: formel, formel: 100000/2000000*100, ergebnis: 5 %}
+  - {art: formel, formel: 220000/2000000*100, ergebnis: 11 %}
+- typ: rechnen
+  folien: [17]
+  quelle: Kernidee 4 · Skript F. 109
+  deckt: [i4.hebel]
+  frage: |-
+    Der Gewinn steigt von **100.000 € auf 220.000 €**, die Umsatzrendite von **5 % auf 11 %**. Um wie viel Prozent und wie viele Prozentpunkte ist das?
+  antwort: |-
+    - Gewinn: 120.000 / 100.000 = **120 %** mehr
+    - Umsatzrendite: 11 − 5 = **6 Prozentpunkte** mehr
+  rechnung:
+  - {art: formel, formel: (220000-100000)/100000*100, ergebnis: 120 %}
+  - {art: formel, formel: 11-5, ergebnis: 6 Prozentpunkte}
+- typ: rechnen
+  folien: [17]
+  quelle: Kernidee 4 · Skript F. 109
+  deckt: [i4.umsatz]
+  frage: |-
+    Der Einkauf bringt **120.000 € mehr Gewinn**. Wie viel **Mehrumsatz** bräuchte der Verkauf dafür bei 5 % Umsatzrendite?
+  antwort: |-
+    120.000 € / 0,05 = **2.400.000 €**
+
+    Bei bisher 2,0 Mio. € Umsatz ist das mehr als eine Verdopplung.
+  rechnung:
+  - {art: formel, formel: 120000/0.05, ergebnis: 2.400.000 €}
+- typ: klausurfrage
+  folien: [17]
+  quelle: Kernidee 4 · Skript F. 108–109
+  stern: true
+  deckt: [i4.block, i4.hebel, i4.umsatz]
+  w: W05
+  frage: |-
+    Warum wirkt eine **Einsparung im Einkauf** so stark auf den Gewinn?
+  antwort: |-
+    - Material ist in den meisten Branchen der **größte Kostenblock**.
+    - Jeder gesparte Euro wird **direkt zu Gewinn**, weil sich sonst nichts ändert.
+    - Über den Verkauf bräuchte man für denselben Effekt sehr viel mehr Umsatz.
+
+    Beispiel: 10 % weniger Materialkosten → Gewinn +120 %.
+- typ: rechnen
+  folien: [21]
+  quelle: Kernidee 4 · Skript F. 109
+  deckt: [i4.uebung, i4.hebel]
+  frage: |-
+    Umsatz **5.000.000 €**, Materialkosten **3.000.000 €**, Kosten der Leistungserstellung **1.750.000 €**. Der Einkauf senkt die Materialkosten um **4 %**. Wie ändern sich Gewinn und Umsatzrendite?
+  antwort: |-
+    - Ersparnis: 3.000.000 € · 4 % = **120.000 €**
+    - Gewinn: **250.000 €** → **370.000 €** (**48 %** mehr)
+    - Umsatzrendite: **5 %** → **7,4 %**
+  rechnung:
+  - {art: formel, formel: 3000000*0.04, ergebnis: 120.000 €}
+  - {art: formel, formel: 5000000-3000000-1750000, ergebnis: 250.000 €}
+  - {art: formel, formel: 250000+120000, ergebnis: 370.000 €}
+  - {art: formel, formel: 120000/250000*100, ergebnis: 48 %}
+  - {art: formel, formel: 250000/5000000*100, ergebnis: 5 %}
+  - {art: formel, formel: 370000/5000000*100, ergebnis: '7,4 %'}
+- typ: verwechslung
+  folien: [18]
+  quelle: Kernidee 5 · Skript F. 110
+  stern: true
+  deckt: [i5.arten]
+  w: W06
+  frage: |-
+    Worin unterscheiden sich **strategische** und **operative Beschaffung**?
+  antwort: |-
+    - **strategisch:** „Identifikation, Realisierung und Sicherung langfristiger Erfolgspotenziale des Unternehmens“
+    - **operativ:** „Kurz- und mittelfristige Versorgung des Unternehmens“, also die Erfüllung der laufenden Geschäftsbedarfe
+- typ: anwendung
+  folien: [18]
+  quelle: Kernidee 5 · Skript F. 110
+  deckt: [i5.arten]
+  frage: |-
+    Strategische oder operative Beschaffung? **a)** Wann bestellen wir die nächsten 500 Lager? **b)** Was kaufen wir künftig zu, und mit welchen Lieferanten?
+  antwort: |-
+    - **a)** operativ
+    - **b)** strategisch
+- typ: fakt
+  folien: [18]
+  quelle: Kernidee 5 · Skript F. 111
+  deckt: [i5.sourcing]
+  frage: |-
+    Was heißt **Sourcing**, und welche vier Fragen ordnen die Strategien?
+  antwort: |-
+    Sourcing heißt **Beschaffung** (englisch source: Quelle).
+
+    **Wer? Was? Wie viele? Wo?**
+- typ: aufzaehlung
+  folien: [18]
+  quelle: Kernidee 5 · Skript F. 111
+  stern: true
+  deckt: [i5.sourcing]
+  frage: |-
+    Welche **Sourcing-Strategie** gehört zu: Wer? · Was? · Wie viele? · Wo?
+  antwort: |-
+    | Frage | Kriterium | Strategie |
+    |---|---|---|
+    | Wer? | Produzent der Güter | Outsourcing, Insourcing |
+    | Was? | Komplexität der Güter | Systemsourcing |
+    | Wie viele? | Anzahl der Lieferanten | Singlesourcing |
+    | Wo? | Standorte der Lieferanten | Globalsourcing |
+- typ: anwendung
+  folien: [18]
+  quelle: Kernidee 5 · Skript F. 111
+  deckt: [i5.sourcing]
+  frage: |-
+    Welche Sourcing-Strategie ist es? **a)** ein einziger Lieferant **b)** ganze Module statt Einzelteile **c)** Einkauf auf der ganzen Welt **d)** Kantine wird fremd vergeben
+  antwort: |-
+    - **a)** Singlesourcing
+    - **b)** Systemsourcing
+    - **c)** Globalsourcing
+    - **d)** Outsourcing
+- typ: definition
+  folien: [18]
+  quelle: Kernidee 6 · Skript F. 112
+  stern: true
+  deckt: [i6.def]
+  frage: |-
+    Was ist **Outsourcing**? (Wortlaut)
+  antwort: |-
+    „Bislang intern durchgeführte Aufgaben werden aufgrund einer strategischen langfristigen Entscheidung nach außen verlagert.“
+- typ: falle
+  folien: [18]
+  quelle: Kernidee 6 · Skript F. 112
+  deckt: [i6.def]
+  frage: |-
+    Warum ist **Outsourcing** mehr als bloßer **Fremdbezug**?
+  antwort: |-
+    Im Vordergrund stehen die **Auslagerung selbst** und die **Rationalisierung** dahinter. Die Aufgabe wurde vorher intern erledigt.
+- typ: verwechslung
+  folien: [18]
+  quelle: Kernidee 6 · Skript F. 112
+  deckt: [i6.aufgaben]
+  frage: |-
+    Outsourcing: Was sind **indirekte**, was **direkte** Aufgaben? Beispiele?
+  antwort: |-
+    - **indirekt** (ohne Bezug zur Produktion): IT, Logistik, Buchhaltung, Reinigung, Kantine, Werksschutz
+    - **direkt** (mit Bezug zur Produktion): Gießerei, Kunststoffverarbeitung, Lackierung, auch Ingenieurleistungen
+- typ: fakt
+  folien: [18]
+  quelle: Kernidee 6 · Skript F. 112
+  deckt: [i6.aufgaben]
+  frage: |-
+    Warum sind Dienstleister bei **indirekten Aufgaben** oft günstiger? Nenne den Fachbegriff.
+  antwort: |-
+    Sie verteilen ihre Fixkosten auf große Mengen: **Größendegression**.
+- typ: fakt
+  folien: [18]
+  quelle: Kernidee 6 · Skript F. 112
+  deckt: [i6.aufgaben]
+  frage: |-
+    Die Lackierung wird ausgelagert. Wie nennt man diese strategische Entscheidung bei **direkten Aufgaben**?
+  antwort: |-
+    **„Buy“ statt „Make“**
+- typ: klausurfrage
+  folien: [18]
+  quelle: Kernidee 6 · Skript F. 112–113 · Wiederholungsfrage der Vorlesung
+  stern: true
+  deckt: [i6.def, i6.vorteile, i6.nachteile]
+  w: W04
+  frage: |-
+    Erläutere **Outsourcing** mit zwei Vor- und zwei Nachteilen.
+  antwort: |-
+    Bislang intern durchgeführte Aufgaben werden aufgrund einer strategischen langfristigen Entscheidung nach außen verlagert.
+
+    - **+** Konzentration auf das Kerngeschäft
+    - **+** Spezialisten sparen Kosten und steigern Qualität
+    - **−** Know-how geht verloren
+    - **−** Abhängigkeit vom Lieferanten
+- typ: aufzaehlung
+  folien: [18]
+  quelle: Kernidee 6 · Skript F. 113
+  deckt: [i6.vorteile]
+  frage: |-
+    Nenne vier **Vorteile von Outsourcing**.
+  antwort: |-
+    - Konzentration auf das Kerngeschäft
+    - Spezialisten sparen Kosten und steigern Qualität
+    - Lieferanten haben oft niedrigere Faktorkosten, z. B. Löhne
+    - freie Wahl des besten Lieferanten
+- typ: aufzaehlung
+  folien: [18]
+  quelle: Kernidee 6 · Skript F. 113
+  deckt: [i6.nachteile]
+  frage: |-
+    Nenne fünf **Nachteile von Outsourcing**.
+  antwort: |-
+    - Know-how geht verloren
+    - Abhängigkeit vom Lieferanten
+    - Imageverlust durch Mitarbeiterabbau
+    - Spezialwünsche sind schwerer erfüllbar
+    - Schnittstellen verursachen Transaktionskosten
+- typ: fakt
+  folien: [18]
+  quelle: Kernidee 6 · Skript F. 113
+  deckt: [i6.nachteile]
+  frage: |-
+    Outsourcing verursacht **Transaktionskosten**. Wo entstehen sie, und wodurch?
+  antwort: |-
+    An den **Schnittstellen** zum Lieferanten: durch Verträge, Abstimmung und Kontrolle.
+- typ: definition
+  folien: [18]
+  quelle: Kernidee 6 · nicht im Skript
+  deckt: [i6.insourcing]
+  frage: |-
+    Was ist **Insourcing**, und warum macht man es?
+  antwort: |-
+    Der umgekehrte Weg: Bisher zugekaufte Leistungen kommen **ins Unternehmen zurück**, etwa um Know-how zu sichern oder freie Kapazitäten auszulasten.
+- typ: definition
+  folien: [19]
+  quelle: Kernidee 7 · Skript F. 114
+  stern: true
+  deckt: [i7.def]
+  frage: |-
+    Was ist **Systemsourcing** (Modular Sourcing)? (Wortlaut)
+  antwort: |-
+    Es „wird eine Hierarchie unter den Lieferanten aufgebaut. Der Modullieferant erbringt umfangreiche Montageleistungen und zum Teil auch Leistungen in der Entwicklung.“
+- typ: maske
+  folien: [19]
+  quelle: Kernidee 7 · Skript F. 115
+  deckt: [i7.modul, i7.def]
+  frage: |-
+    Systemsourcing: Wer steht bei **A** zwischen Teilelieferanten und Hersteller, und was liefert er (**B**)?
+
+    {{bild:kap4_zf-systemsourcing-ohne-modul|Systemsourcing, Modullieferant verdeckt}}
+  antwort: |-
+    - **A** Modullieferant (hier der bisherige Lieferant 4)
+    - **B** fertiges Modul
+- typ: maske
+  folien: [19]
+  quelle: Kernidee 7 · Skript F. 115
+  deckt: [i7.zahl, i7.def]
+  frage: |-
+    Welche Beschaffungsform zeigt **A**, welche **B**? Wie viele Lieferanten haben jeweils direkten Kontakt zum Hersteller?
+
+    {{bild:kap4_zf-systemsourcing-ohne-titel|Zwei Beschaffungsformen, Titel verdeckt}}
+  antwort: |-
+    - **A** herkömmlich: sechs direkte Lieferanten
+    - **B** Systemsourcing: ein direkter Lieferant
+- typ: falle
+  folien: [19]
+  quelle: Kernidee 7 · Skript F. 114–115
+  stern: true
+  deckt: [i7.zahl]
+  w: W07
+  frage: |-
+    Sinkt beim **Systemsourcing** die Zahl der Lieferanten?
+  antwort: |-
+    **Nicht unbedingt.** „Reduziert wird nur die Zahl der Lieferanten mit direktem Kontakt zum Abnehmer (OEM)“, insgesamt können es gleich viele bleiben.
+
+    {{bild:kap4_zf-systemsourcing|Herkömmliche Beschaffung und Systemsourcing}}
+- typ: fakt
+  folien: [19]
+  quelle: Kernidee 7 · Skript F. 114
+  deckt: [i7.modul]
+  frage: |-
+    Wer kann **Modullieferant** werden, und was muss er können?
+  antwort: |-
+    Ein **bisheriger Teilelieferant** oder ein **neuer Spezialist**. Er braucht hohe Kompetenz in **Integration und Logistik**.
+- typ: rueckwaerts
+  folien: [19]
+  quelle: Kernidee 7 · Skript F. 115
+  deckt: [i7.modul]
+  frage: |-
+    Wofür steht **OEM**, und wer ist damit gemeint?
+  antwort: |-
+    **Original Equipment Manufacturer**, der Hersteller des fertigen Produkts.
+- typ: anwendung
+  folien: [19]
+  quelle: Kernidee 7 · Skript F. 114
+  deckt: [i7.modul, i7.def]
+  frage: |-
+    Der **Autositz** kommt fertig montiert ans Band statt in Einzelteilen. Welche Beschaffungsstrategie ist das?
+  antwort: |-
+    **Systemsourcing** (Modular Sourcing)
+- typ: aufzaehlung
+  folien: [19]
+  quelle: Kernidee 7 · Skript F. 116
+  deckt: [i7.vornach]
+  frage: |-
+    Nenne vier Vorteile und zwei Nachteile von **Systemsourcing**.
+  antwort: |-
+    - **+** schlankere Produktion
+    - **+** weniger Teile in Lager und Disposition
+    - **+** weniger direkte Lieferanten, einfachere Prozesse
+    - **+** spezialisierte Partner, gebündelte Verantwortung
+
+    - **−** gegenseitige Abhängigkeit
+    - **−** Know-how-Verlust
+- typ: definition
+  folien: [19]
+  quelle: Kernidee 8 · Skript F. 117
+  stern: true
+  deckt: [i8.def]
+  frage: |-
+    Was ist **Singlesourcing**? (Wortlaut)
+  antwort: |-
+    „die Fokussierung auf einen einzigen Lieferanten. Sie bedingt eine sehr enge Zusammenarbeit.“
+- typ: fakt
+  folien: [19]
+  quelle: Kernidee 8 · Skript F. 117
+  deckt: [i8.def]
+  frage: |-
+    Bei welchen Materialien ist **Singlesourcing** typisch, und warum?
+  antwort: |-
+    Bei **strategisch wichtigen Materialien**, für die sich hohe Investitionen in die Anbindung des Lieferanten lohnen.
+- typ: aufzaehlung
+  folien: [19]
+  quelle: Kernidee 8 · Skript F. 118
+  deckt: [i8.vornach]
+  frage: |-
+    Nenne vier **Vorteile von Singlesourcing**.
+  antwort: |-
+    - Größendegression senkt die Kosten des Lieferanten
+    - Prozesse lassen sich gemeinsam optimieren
+    - Werkzeuge und Behälter amortisieren sich besser
+    - echte Partnerschaft, konstante Qualität
+- typ: aufzaehlung
+  folien: [19]
+  quelle: Kernidee 8 · Skript F. 118
+  deckt: [i8.vornach]
+  frage: |-
+    Nenne drei **Nachteile von Singlesourcing**.
+  antwort: |-
+    - hohe gegenseitige Abhängigkeit
+    - kurzfristiger Wechsel kaum möglich
+    - weniger Wettbewerb, dadurch fehlt womöglich der Anreiz für Innovationen
+- typ: fakt
+  folien: [19]
+  quelle: Kernidee 8 · Skript F. 117
+  deckt: [i8.risiko]
+  frage: |-
+    Warum braucht **Singlesourcing** eine gründliche Risikoanalyse, und wie läuft sie ab?
+  antwort: |-
+    Fällt der einzige Lieferant aus, **steht die Produktion still**.
+
+    Ablauf: zuerst **Insolvenzfrühwarnung**, später **gemeinsame Teams**.
+- typ: definition
+  folien: [20]
+  quelle: Kernidee 9 · Skript F. 119
+  stern: true
+  deckt: [i9.def]
+  frage: |-
+    Was ist **Globalsourcing**? (Wortlaut)
+  antwort: |-
+    „Ein Abnehmer bearbeitet den Beschaffungsmarkt weltweit.“
+- typ: maske
+  folien: [20]
+  quelle: Kernidee 9 · Skript F. 119
+  deckt: [i9.wege]
+  frage: |-
+    Sechs Wege des **Globalsourcing**, sortiert nach eigenem Engagement: Was steht bei 1 bis 6?
+
+    {{bild:kap4_zf-globalsourcing-ohne-wege|Wege des Globalsourcing, Namen verdeckt}}
+  antwort: |-
+    1. Importeur im Inland
+    2. Exporteur im Ausland
+    3. Einkaufsagentur im Ausland
+    4. Eigenes Büro im Ausland
+    5. Vertragsfertigung
+    6. Eigene Fertigung im Ausland
+
+    {{bild:kap4_zf-globalsourcing|Wege des Globalsourcing}}
+- typ: fakt
+  folien: [20]
+  quelle: Kernidee 9 · Skript F. 119
+  deckt: [i9.wege]
+  frage: |-
+    Globalsourcing: Welcher Weg braucht am **wenigsten**, welcher am **meisten** eigenes Engagement?
+  antwort: |-
+    - **am wenigsten:** Importeur im Inland
+    - **am meisten:** eigene Fertigung im Ausland
+- typ: aufzaehlung
+  folien: [20]
+  quelle: Kernidee 9 · Skript F. 120
+  deckt: [i9.vornach]
+  frage: |-
+    Nenne vier **Vorteile von Globalsourcing**.
+  antwort: |-
+    - Preisvorteil gegenüber Anbietern im Inland
+    - neue Bezugsquellen und Lieferantenmärkte
+    - mehr Auswahl bei Preis, Qualität und Menge
+    - Standortvorteile anderer Länder nutzbar
+- typ: aufzaehlung
+  folien: [20]
+  quelle: Kernidee 9 · Skript F. 120
+  deckt: [i9.vornach]
+  frage: |-
+    Nenne vier **Nachteile von Globalsourcing**.
+  antwort: |-
+    - Termin- und Transportprobleme
+    - politische, rechtliche und Währungsrisiken
+    - Streiks oder fehlende Qualifikation vor Ort
+    - Zuverlässigkeit schwerer sicherzustellen
+- typ: klausurfrage
+  folien: [19, 20]
+  quelle: Kernideen 8, 9 · Skript F. 118, 120
+  deckt: [i8.vornach, i9.vornach]
+  w: W08
+  frage: |-
+    Nenne je zwei Vor- und Nachteile von **Singlesourcing** und **Globalsourcing**.
+  antwort: |-
+    **Singlesourcing**
+
+    - **+** gemeinsame Prozessoptimierung, konstante Qualität
+    - **−** hohe gegenseitige Abhängigkeit, kurzfristiger Wechsel kaum möglich
+
+    **Globalsourcing**
+
+    - **+** Preisvorteil, neue Bezugsquellen
+    - **−** Termin- und Transportprobleme, politische und Währungsrisiken
+- typ: anwendung
+  folien: [20]
+  quelle: Kernidee 9 · Skript F. 120
+  deckt: [i9.rechnung]
+  frage: |-
+    Ein Lieferant in Übersee ist **20 % billiger**. Was muss vor der Entscheidung noch in die Rechnung?
+  antwort: |-
+    **Fracht, Zoll, Wechselkurs und Ausfallrisiko.** Ein niedriger Preis allein reicht nicht.
+- typ: aufzaehlung
+  folien: [20]
+  quelle: Kernidee 10 · Skript F. 122
+  stern: true
+  deckt: [i10.arten]
+  w: W09
+  frage: |-
+    Welche drei **Bedarfsarten** gibt es, was löst sie aus, und wie werden sie ermittelt?
+  antwort: |-
+    | Bedarf | Auslöser | Ermittlung |
+    |---|---|---|
+    | Produktionsprogramm | Stücklistenauflösung | planbar, programmgesteuert |
+    | Lagermaterial | Bestellbestand unterschritten oder Bestellzyklus abgelaufen | planbar, verbrauchsgesteuert |
+    | Einzelbedarf | individueller Bedarf eines Bedarfsträgers | ungeplant, spontan |
+- typ: anwendung
+  folien: [20]
+  quelle: Kernidee 10 · Skript F. 122
+  deckt: [i10.arten]
+  frage: |-
+    Welche Bedarfsart? **a)** Schrauben im Lager werden knapp **b)** Messgerät für einen Versuch **c)** 400 Wälzlager für eine Getriebeserie
+  antwort: |-
+    - **a)** Lagermaterial (verbrauchsgesteuert)
+    - **b)** Einzelbedarf (spontan)
+    - **c)** Produktionsprogramm (programmgesteuert)
+- typ: fakt
+  folien: [20]
+  quelle: Kernidee 10 · Skript F. 122
+  deckt: [i10.arten]
+  frage: |-
+    Für wen beschafft der Einkauf, und was passiert bei der **Stücklistenauflösung**?
+  antwort: |-
+    - Er beschafft für **interne Bedarfsträger**, also Personen und Abteilungen.
+    - Stücklistenauflösung: Geplante Produkte werden in **Teile zerlegt**.
+- typ: verwechslung
+  folien: [20]
+  quelle: Kernidee 10 · Skript F. 122
+  deckt: [i10.blick]
+  frage: |-
+    **Programmgesteuert** oder **verbrauchsgesteuert**: In welche Richtung blickt man jeweils?
+  antwort: |-
+    - **programmgesteuert:** nach vorn. Was wird gebaut?
+    - **verbrauchsgesteuert:** ins Lager. Was wurde entnommen?
+- typ: definition
+  folien: [20]
+  quelle: Kernidee 10 · nicht im Skript
+  deckt: [i10.bestellbestand]
+  frage: |-
+    Was ist der **Bestellbestand**, und was muss er abdecken?
+  antwort: |-
+    Die Menge, **bei der nachbestellt wird**.
+
+    Er deckt den **Verbrauch während der Lieferzeit plus eine Reserve**.
+- typ: rechnen
+  folien: [20]
+  quelle: Kernidee 10 · nicht im Skript
+  deckt: [i10.bestellbestand]
+  frage: |-
+    Verbrauch **50 Stück am Tag**, Lieferzeit **10 Tage**, Reserve **100 Stück**. Wie hoch ist der **Bestellbestand**?
+  antwort: |-
+    50 · 10 + 100 = **600 Stück**
+  rechnung:
+  - {art: formel, formel: 50*10+100, ergebnis: 600 Stück}
+- typ: rechnen
+  folien: [20]
+  quelle: Kernidee 10 · nicht im Skript
+  deckt: [i10.bestellbestand]
+  frage: |-
+    Im Lager liegen noch **380 Dichtungen**. Verbrauch 40 am Tag, Lieferzeit 8 Tage, Reserve 80. Muss jetzt bestellt werden?
+  antwort: |-
+    Bestellbestand = 40 · 8 + 80 = **400 Stück**
+
+    380 < 400 → **Ja**, sofort bestellen.
+  rechnung:
+  - {art: formel, formel: 40*8+80, ergebnis: 400 Stück}
+- typ: aufzaehlung
+  folien: [21]
+  quelle: Kernidee 11 · Skript F. 123
+  stern: true
+  deckt: [i11.schritte]
+  w: W10
+  frage: |-
+    Nenne die **sieben Schritte des Beschaffungsprozesses** in der richtigen Reihenfolge.
+  antwort: |-
+    1. Bedarfsanalyse
+    2. Angebotsanfrage
+    3. Angebotsvergleich
+    4. Verhandlung
+    5. Auftragsvergabe
+    6. Bestellung
+    7. Bestätigung, Lieferung, Kontrolle
+
+    *Merksatz: **B**ald **a**ntworten **a**lle **V**erkäufer **a**uf **B**estellungen **b**rav.*
+- typ: luecke
+  folien: [21]
+  quelle: Kernidee 11 · Skript F. 123
+  deckt: [i11.schritte]
+  frage: |-
+    Beschaffungsprozess: Bedarfsanalyse → **?** → Angebotsvergleich → **?** → Auftragsvergabe → **?** → Bestätigung, Lieferung, Kontrolle
+  antwort: |-
+    Angebotsanfrage · Verhandlung · Bestellung
+- typ: fakt
+  folien: [21]
+  quelle: Kernidee 11 · Skript F. 123
+  deckt: [i11.schritte]
+  frage: |-
+    Wie heißt der **Merksatz** für die sieben Schritte der Beschaffung?
+  antwort: |-
+    **B**ald **a**ntworten **a**lle **V**erkäufer **a**uf **B**estellungen **b**rav.
+
+    (Bedarfsanalyse, Angebotsanfrage, Angebotsvergleich, Verhandlung, Auftragsvergabe, Bestellung, Bestätigung/Lieferung/Kontrolle)
+- typ: fakt
+  folien: [21]
+  quelle: Kernidee 11 · Skript F. 123
+  deckt: [i11.inhalt]
+  frage: |-
+    Beschaffungsprozess: Was passiert in den Schritten 1 bis 3 (**Bedarfsanalyse, Angebotsanfrage, Angebotsvergleich**)?
+  antwort: |-
+    1. Bedarf melden, Qualität, Funktion und Kosten festlegen
+    2. Lieferanten gemeinsam auswählen, Ausschreibung verschicken
+    3. Angebote bewerten, technisch und kaufmännisch freigeben
+- typ: fakt
+  folien: [21]
+  quelle: Kernidee 11 · Skript F. 123
+  deckt: [i11.inhalt]
+  frage: |-
+    Beschaffungsprozess: Was passiert in den Schritten 4 und 5 (**Verhandlung, Auftragsvergabe**)?
+  antwort: |-
+    **Schritt 4:** Strategie und Ablauf gemeinsam vorbereiten, dann verhandeln
+
+    **Schritt 5:** Vertrag schließen, der die Pflichten aller Beteiligten festlegt
+- typ: fakt
+  folien: [21]
+  quelle: Kernidee 11 · Skript F. 123
+  deckt: [i11.inhalt]
+  frage: |-
+    Beschaffungsprozess: Was passiert in den Schritten 6 und 7 (**Bestellung** und **Bestätigung, Lieferung, Kontrolle**)?
+  antwort: |-
+    **Schritt 6:** Bestellung im Einkaufssystem schreiben
+
+    **Schritt 7:** Lieferant bestätigt und liefert, Wareneingang prüft
+- typ: verwechslung
+  folien: [21]
+  quelle: Kernidee 11 · Skript F. 123
+  stern: true
+  deckt: [i11.rollen]
+  frage: |-
+    Angebotsvergleich und Verhandlung: Wer entscheidet **technisch**, wer **kaufmännisch**?
+  antwort: |-
+    - **technisch:** der interne Kunde
+    - **kaufmännisch:** der Einkauf
+- typ: anwendung
+  folien: [21]
+  quelle: Kernidee 11 · Skript F. 123
+  deckt: [i11.inhalt, i11.schritte]
+  frage: |-
+    In welchen Schritt der Beschaffung gehört das? **a)** Ausschreibung verschicken **b)** Ware im Eingang prüfen **c)** Vertrag schließen
+  antwort: |-
+    - **a)** Angebotsanfrage (2)
+    - **b)** Bestätigung, Lieferung, Kontrolle (7)
+    - **c)** Auftragsvergabe (5)

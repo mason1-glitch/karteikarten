@@ -1,0 +1,83 @@
+# Schaubilder aus der Zusammenfassung „BWL: Das Wichtigste aus Kapitel 1 bis 6“ (36 Seiten), im Dunkelmodus.
+# Nur kleine Grafiken; breite Schaubilder zeichnet zusammenfassung_schaubilder.py handybreit neu.
+# Erzeugen: python3 werkzeuge/folienbilder.py bwl/quellen/zusammenfassung_bilder.yaml --skript <zusammenfassung.pdf>
+# folie = Seite der Zusammenfassung; Koordinaten in Pixeln bei 100 dpi.
+fach: bwl
+dpi: 300
+koordinaten_dpi: 100
+max_breite: 1600
+dunkel: true
+bilder:
+  # ---------------- Kapitel 1–2
+  - {name: kap2_zf-oekonomisches-prinzip, folie: 4, ausschnitt: [[115, 206, 550, 392], [555, 206, 770, 392]]}
+  - {name: kap2_zf-prinzip-a, folie: 4, dpi: 600, ausschnitt: [126, 208, 318, 322]}
+  - {name: kap2_zf-prinzip-b, folie: 4, dpi: 600, ausschnitt: [348, 208, 540, 322]}
+  - {name: kap2_zf-prinzip-c, folie: 4, dpi: 600, ausschnitt: [570, 208, 762, 322]}
+  - name: kap2_zf-markt
+    folie: 4
+    dpi: 450
+    ausschnitt: [136, 706, 456, 964]
+    masken:
+      kurven: {A: [374, 747, 436, 768], B: [374, 897, 446, 918], C: [309, 817, 394, 851]}
+      ueberhang: {A: [222, 754, 336, 773], B: [220, 896, 339, 915]}
+  # ---------------- Kapitel 3
+  - name: kap3_zf-preis-absatz-funktion
+    folie: 14
+    dpi: 600
+    ausschnitt: [126, 186, 324, 322]
+    masken:
+      punkte: {A: [154, 198, 238, 216], B: [252, 261, 322, 293]}
+  - {name: kap3_zf-nachfrage-a, folie: 14, dpi: 600, ausschnitt: [344, 186, 546, 322]}
+  - {name: kap3_zf-nachfrage-b, folie: 14, dpi: 600, ausschnitt: [566, 186, 768, 322]}
+
+  # ---------------- Kapitel 4
+  - name: kap4_zf-lagerkurve
+    folie: 17
+    dpi: 450
+    ausschnitt: [122, 344, 436, 556]
+    masken:
+      kurven: {A: [256, 419, 303, 437], B: [311, 451, 384, 469], C: [277, 493, 384, 512], D: [195, 537, 303, 555]}
+  - name: kap4_zf-systemsourcing
+    folie: 19
+    ausschnitt: [[115, 172, 426, 365], [455, 172, 766, 365]]
+    masken:
+      modul: {A: [543, 258, 685, 288], B: [619, 238, 707, 257]}
+      titel: {A: [118, 174, 368, 195], B: [460, 174, 701, 195]}
+  # ---------------- Kapitel 5
+  - name: kap5_zf-make-or-buy
+    folie: 24
+    dpi: 450
+    ausschnitt: [132, 478, 392, 666]
+    masken:
+      kurven: {A: [356, 508, 383, 526], B: [356, 528, 391, 546]}
+      bereiche: {A: [189, 631, 257, 646], B: [281, 631, 354, 646]}
+  - {name: kap5_zf-prinzip-a, folie: 25, dpi: 700, ausschnitt: [256, 662, 390, 716]}
+  - {name: kap5_zf-prinzip-b, folie: 25, dpi: 700, ausschnitt: [256, 725, 390, 782]}
+  - {name: kap5_zf-prinzip-c, folie: 25, dpi: 700, ausschnitt: [256, 789, 390, 848]}
+  - {name: kap5_zf-prinzip-d, folie: 25, dpi: 700, ausschnitt: [256, 854, 390, 913]}
+  - {name: kap5_zf-prinzip-e, folie: 25, dpi: 700, ausschnitt: [256, 926, 390, 972]}
+  - {name: kap5_zf-durchlaufzeit, folie: 25, dpi: 450, ausschnitt: [112, 1014, 434, 1040]}
+  - name: kap5_zf-bedarfsrechnung
+    folie: 27
+    dpi: 500
+    ausschnitt: [112, 604, 374, 842]
+    masken:
+      namen: {A: [130, 612, 223, 630], B: [130, 680, 291, 698], C: [130, 747, 216, 765]}
+      werte: {A: [318, 683, 361, 708], B: [318, 750, 361, 776]}
+  # ---------------- Kapitel 6
+  - {name: kap6_zf-abschreibung-a, folie: 32, dpi: 600, ausschnitt: [120, 316, 268, 408]}
+  - {name: kap6_zf-abschreibung-b, folie: 32, dpi: 600, ausschnitt: [286, 316, 434, 408]}
+  - {name: kap6_zf-abschreibung-c, folie: 32, dpi: 600, ausschnitt: [451, 316, 599, 408]}
+  - {name: kap6_zf-abschreibung-d, folie: 32, dpi: 600, ausschnitt: [616, 316, 764, 408]}
+  - {name: kap6_zf-kosten-a, folie: 33, dpi: 700, ausschnitt: [120, 446, 236, 530]}
+  - {name: kap6_zf-kosten-b, folie: 33, dpi: 700, ausschnitt: [249, 446, 365, 530]}
+  - {name: kap6_zf-kosten-c, folie: 33, dpi: 700, ausschnitt: [379, 446, 495, 530]}
+  - {name: kap6_zf-kosten-d, folie: 33, dpi: 700, ausschnitt: [519, 446, 635, 530]}
+  - {name: kap6_zf-kosten-e, folie: 33, dpi: 700, ausschnitt: [648, 446, 764, 530]}
+  - {name: kap6_zf-kostenverlaeufe, folie: 33, ausschnitt: [[115, 445, 500, 613], [510, 445, 770, 613]]}
+  - name: kap6_zf-deckungsbeitrag
+    folie: 36
+    dpi: 500
+    ausschnitt: [498, 100, 768, 282]
+    masken:
+      felder: {A: [559, 143, 602, 182], B: [610, 219, 655, 261], C: [662, 219, 707, 245], D: [716, 263, 756, 279]}

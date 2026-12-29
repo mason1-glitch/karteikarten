@@ -33,6 +33,13 @@ Aufrufe (aus dem Repo-Wurzelordner):
 `pruefen` vergleicht zusätzlich jedes „Zitat“ per difflib mit dem Folientext (pdftotext, bei
 Bildfolien Tesseract-OCR) und testet mit --urls, ob alle Bild-Links erreichbar sind.
 
+Karten aus einer Zusammenfassung (z. B. bwl/quellen/kap3_zusammenfassung_karten.yaml): zusätzliche Schlüssel
+    folien_praefix: "Zsf. S."   Fußzeile nennt Seiten statt Folien (folien = Seitenzahl im PDF aus --skript)
+    fragen_titel: "Selbsttest"  Überschrift der Wiederholungsfragen in der Abdeckungsmatrix
+  je Karte:
+    stern: true                 „★“ vor der Frage: Inhalt ist gelb markiert, muss auswendig sitzen
+    rechnung: [{art: formel, formel: "4.1/39*100", ergebnis: "10,5 %"}]   beliebige Grundrechnung
+
 Programmier-Karten (z. B. ingenieurinformatik1/quellen/): zusätzliche Schlüssel
     id_praefix: "K01."          Karten-IDs K01.001, K01.002 … (eindeutig über mehrere Kapitel)
     min_typen: 2                jedes Inhalt/Konzept braucht Karten von mind. 2 verschiedenen Typen
@@ -57,10 +64,12 @@ Programmier-Karten (z. B. ingenieurinformatik1/quellen/): zusätzliche Schlüsse
     python3 werkzeuge/karten.py code <yaml> [--python /pfad/python3.9 --python /pfad/python3.13]
 """
 import argparse
+import ast
 import collections
 import csv
 import difflib
 import io
+import operator
 import os
 import re
 import shutil
@@ -119,13 +128,14 @@ def lade(pfad):
     praefix = q.get("id_praefix", "K")
     for i, k in enumerate(q["karten"], 1):
         k["id"] = f"{praefix}{i:03d}"
+        k["_folien_praefix"] = q.get("folien_praefix", "F.")
     return q
 
 
 def fusszeile(k):
     teile = []
     if k.get("folien"):
-        teile.append(folien_text(k["folien"]))
+        teile.append(folien_text(k["folien"], k.get("_folien_praefix", "F.")))
     if k.get("aufgaben"):
         teile.append("Aufg. " + ", ".join(str(a) for a in k["aufgaben"]))
     if k.get("quelle"):
@@ -133,13 +143,13 @@ def fusszeile(k):
     return " · ".join(teile)
 
 
-def folien_text(folien):
+def folien_text(folien, praefix="F."):
     f = sorted(set(folien))
     if len(f) == 1:
-        return f"F. {f[0]}"
+        return f"{praefix} {f[0]}"
     if f == list(range(f[0], f[-1] + 1)) and len(f) > 2:
-        return f"F. {f[0]}–{f[-1]}"
-    return "F. " + ", ".join(str(x) for x in f)
+        return f"{praefix} {f[0]}–{f[-1]}"
+    return f"{praefix} " + ", ".join(str(x) for x in f)
 
 
 def bilder_einsetzen(text, fach):
@@ -152,6 +162,8 @@ def bilder_einsetzen(text, fach):
 def felder(q, k):
     frage = code_einsetzen(bilder_einsetzen(k["frage"].strip(), q["fach"]), q["fach"])
     antwort = code_einsetzen(bilder_einsetzen(k["antwort"].strip(), q["fach"]), q["fach"])
+    if k.get("stern"):
+        frage = "★ " + frage
     antwort += f"\n\n*{fusszeile(k)}*"
     return frage, antwort
 
@@ -285,7 +297,27 @@ def mitbestimmung(b, montan=False, rechtsform="AG"):
     return "keine"
 
 
+_OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv,
+        ast.USub: operator.neg}
+
+
+def rechne(ausdruck):
+    """Grundrechnung mit Zahlen und + − * / ( ) auswerten, z. B. "2500/150 + 9.7"."""
+    def wert(k):
+        if isinstance(k, ast.Expression):
+            return wert(k.body)
+        if isinstance(k, ast.Constant) and isinstance(k.value, (int, float)):
+            return k.value
+        if isinstance(k, ast.BinOp) and type(k.op) in _OPS:
+            return _OPS[type(k.op)](wert(k.left), wert(k.right))
+        if isinstance(k, ast.UnaryOp) and type(k.op) in _OPS:
+            return _OPS[type(k.op)](wert(k.operand))
+        raise ValueError(f"nicht erlaubt in Formel: {ausdruck}")
+    return wert(ast.parse(ausdruck, mode="eval"))
+
+
 RECHNER = {
+    "formel": lambda r: rechne(str(r["formel"])),
     "effizienz": lambda r: r["erfolg"] / r["aufwand"],
     "produktivitaet": lambda r: r["output"] / r["input"],
     "wirtschaftlichkeit": lambda r: r["ertrag"] / r["aufwand"],
@@ -315,7 +347,7 @@ def pruefe_rechnung(k):
         else:
             stellen = nachkommastellen(soll)
             ok = abs(round(ist, stellen) - zahl(soll)) < 1e-9
-            protokoll.append(f"{k['id']} {art}: Code = {ist:.6g} | Karte = {soll} → {'OK' if ok else 'FEHLER'}")
+            protokoll.append(f"{k['id']} {r.get('formel', art)}: Code = {ist:.10g} | Karte = {soll} → {'OK' if ok else 'FEHLER'}")
         if not ok:
             fehler.append(f"{k['id']}: Rechnung {art} ergibt {ist}, Karte sagt {soll}")
         if soll not in antwort:
@@ -465,7 +497,7 @@ def matrix_text(q, gedeckt):
     z += ["", f"Karten mit Bild: {mit_bild}.", ""]
 
     if q["wiederholungsfragen"]:
-        z += ["## Wiederholungsfragen (F. 22, F. 51)", "",
+        z += [f"## {q.get('fragen_titel', 'Wiederholungsfragen (F. 22, F. 51)')}", "",
               "| Nr. | Folie | Frage | Musterantwort | benötigte Inhalte | abgedeckt durch |", "|---|---|---|---|---|---|"]
     for w in q["wiederholungsfragen"]:
         muster = ", ".join(k["id"] for k in q["karten"] if k.get("w") == w["id"])
@@ -486,7 +518,8 @@ def matrix_text(q, gedeckt):
             z.append(f"| {i['text']} | {i['gewicht']} | {quelle} | {', '.join(gedeckt[i['id']]) or '**fehlt**'} | "
                      f"{len(typen)} |")
     else:
-        z += ["", "## Inhalte je Folie", "", "| Folie | Inhalt | Karten |", "|---|---|---|"]
+        wo = "Folie" if q.get("folien_praefix", "F.") == "F." else "Seite"
+        z += ["", f"## Inhalte je {wo}", "", f"| {wo} | Inhalt | Karten |", "|---|---|---|"]
         for i in inhalte:
             z.append(f"| {i['folie']} | {i['text']} | {', '.join(gedeckt[i['id']]) or '**fehlt**'} |")
 
